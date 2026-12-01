@@ -15,7 +15,7 @@ export const pageHero = {
   quote: "जिन्हें भाग्य ने कम दिया, उन्हें समाज के हाथ थाम लें।",
   translation: "Where fortune has given less, let the hands of the community hold on.",
   body: "Swavalamban Yojana is our coming scheme for members of the Jain community who need a helping hand. It is rooted in Sadharmik Vatsalya, the loving care we owe one another, and it offers what lasts longest: a skill, a livelihood and an education.",
-  image: { src: `${P}lamp.png`, alt: "Illustration of one large lamp lighting many small lamps" },
+  image: { src: `${P}lamp-arch.png`, alt: "Illustration of one large lamp lighting many small lamps" },
   badge: "Launching soon",
 } as const;
 
