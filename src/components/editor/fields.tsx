@@ -571,6 +571,7 @@ function addNoun(path: Path): string {
   const schema = schemaPath(path);
   if (schema.endsWith("trustees.trustees")) return "a trustee";
   if (schema.endsWith("trustees.advisors")) return "an advisor";
+  if (schema.endsWith("team.members")) return "a team member";
   if (schema.endsWith("board.members")) return "a board member";
   if (schema.endsWith("camps")) return "a health camp";
   if (schema.endsWith("stats")) return "a figure";
