@@ -38,13 +38,13 @@ export default async function SwavalambanPage() {
               </blockquote>
               <p className="mt-6 max-w-[50ch] text-[1.125rem] leading-[1.6] text-ink">{pageHero.body}</p>
             </div>
-            <figure className="relative mx-auto w-full max-w-[24rem]">
-              <div className="relative aspect-[5/6]">
-                <Image src={pageHero.image.src} alt={pageHero.image.alt} fill priority sizes="24rem" className="object-contain" />
+            <figure className="relative min-w-0">
+              <div className="relative aspect-[1200/904] overflow-hidden rounded-lg bg-leaf-deep shadow-[0_18px_34px_-24px_rgb(0_0_0/0.65)]">
+                <Image src={pageHero.image.src} alt={pageHero.image.alt} fill priority sizes="(min-width: 1024px) 34rem, 92vw" className="object-cover" />
               </div>
               {pageHero.badge ? (
-                <figcaption className="absolute inset-x-0 bottom-[8%] text-center">
-                  <span className="rounded-full bg-cinnabar px-4 py-1.5 font-mono text-[0.8rem] text-leaf">{pageHero.badge}</span>
+                <figcaption className="absolute -bottom-3 left-4">
+                  <span className="rounded-full bg-cinnabar px-4 py-1.5 font-mono text-[0.8rem] text-leaf shadow">{pageHero.badge}</span>
                 </figcaption>
               ) : null}
             </figure>
