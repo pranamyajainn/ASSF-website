@@ -67,10 +67,17 @@ export default async function GuidingLightsPage() {
             </div>
             <ul className="divide-y divide-ink/15 border-b border-ink/15">
               {team.members.map((member) => (
-                <li key={member.name} className="py-4 first:pt-0">
-                  <h3 className="font-display text-[1.3rem] font-semibold leading-tight text-ink">{member.name}</h3>
-                  <p className="mt-1 font-mono text-[0.75rem] text-cinnabar">{member.rank}</p>
-                  <p className="mt-2 text-[1.02rem] leading-snug text-ink-soft">{member.body}</p>
+                <li key={member.name} className="flex items-start gap-4 py-4 first:pt-0">
+                  {member.image ? (
+                    <div className="relative aspect-[4/5] w-[4.5rem] shrink-0 overflow-hidden rounded-t-full rounded-b-md bg-leaf-deep">
+                      <Image src={member.image} alt={member.name} fill sizes="4.5rem" className="object-cover" />
+                    </div>
+                  ) : null}
+                  <div className="min-w-0">
+                    <h3 className="font-display text-[1.3rem] font-semibold leading-tight text-ink">{member.name}</h3>
+                    <p className="mt-1 font-mono text-[0.75rem] text-cinnabar">{member.rank}</p>
+                    <p className="mt-2 text-[1.02rem] leading-snug text-ink-soft">{member.body}</p>
+                  </div>
                 </li>
               ))}
             </ul>

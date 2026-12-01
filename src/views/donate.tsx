@@ -106,11 +106,9 @@ export default async function DonatePage() {
               <h3 className="mt-3 font-display text-[1.7rem] font-semibold leading-tight">{ways.upi.title}</h3>
               <p className="mt-2 text-[1.05rem]">{ways.upi.body}</p>
               <div className="mt-6 w-[13.5rem] rounded-xl border-4 border-orpiment bg-white p-3">
-                <Image src={qrGiving.image} alt={`${ways.upi.title}: UPI QR code, ${qrGiving.upi}`} width={720} height={720} unoptimized className="block h-auto w-full" />
+                <Image src={qrGiving.image} alt={`${ways.upi.title}: UPI QR code, ${org.displayName}`} width={720} height={720} unoptimized className="block h-auto w-full" />
               </div>
-              <p className="mt-6 font-mono text-[0.75rem] uppercase tracking-[0.12em] text-board-soft">{t.qrUpi}</p>
-              <p className="mt-1 break-all font-mono text-[1.2rem] text-orpiment">{qrGiving.upi}</p>
-              <p className="mt-3 text-[0.98rem] text-board-soft">{org.displayName}</p>
+              <p className="mt-5 text-[0.98rem] text-board-soft">{org.displayName}</p>
             </div>
             <div className="min-w-0 rounded-xl border border-leaf-edge border-t-4 border-t-orpiment bg-leaf-deep/70 px-5 py-8 sm:px-7">
               <p className="font-mono text-register uppercase tracking-[0.12em] text-cinnabar">{ways.bank.eyebrow}</p>

@@ -131,9 +131,9 @@ export const team = {
   heading: "The Hands That Carry the Work",
   image: { src: "/images/pages/guiding-lights/team.jpg", alt: "The ASSF conservation team at Karanja Lad" },
   members: [
-    { name: "Alka Mehta", rank: "Manager, Foundation Operations", body: "Holds the Foundation's operations together, from people and programmes to partners and sites." },
-    { name: "Kartick Kayal", rank: "Conservation Project Lead", body: "Leads our conservation work across sites, from the first condition survey to the final archival box." },
-    { name: "Dipanjan Modak", rank: "Site Lead, Shravanabelagola", body: "Guides the daily work of our palm-leaf laboratory at Bahubali Prakrit Bhawan." },
+    { name: "Alka Mehta", rank: "Manager, Foundation Operations", body: "Holds the Foundation's operations together, from people and programmes to partners and sites.", image: "/images/team/alka-mehta.jpg" },
+    { name: "Kartick Kayal", rank: "Conservation Project Lead", body: "Leads our conservation work across sites, from the first condition survey to the final archival box.", image: "/images/team/kartick-kayal.jpg" },
+    { name: "Dipanjan Modak", rank: "Site Lead, Shravanabelagola", body: "Guides the daily work of our palm-leaf laboratory at Bahubali Prakrit Bhawan.", image: "/images/team/dipanjan-modak.jpg" },
   ],
   thanks: "Behind every folio made whole and every family served stand many more hands: our conservators, assistant conservators, interns, volunteers, doctors and the colleagues who walk alongside us. To each of them, our heartfelt gratitude. This work is theirs as much as ours.",
   invite: "Would you like to bring your skill to this work?",

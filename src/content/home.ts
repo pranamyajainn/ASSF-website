@@ -93,8 +93,7 @@ export const hero = {
       fact: "For women · For men · For students",
       link: { label: "Discover Swavalamban Yojana", href: "/swavalamban-yojana" },
       images: [
-        { src: "/images/pages/home/swavalamban-art.jpg", alt: "Illustration of one large lamp lighting many small lamps, with the words Swavalamban Yojana", caption: "" },
-        { src: "/images/pages/home/swavalamban-icons.jpg", alt: "Illustrations for skills, livelihood and education", caption: "" },
+        { src: "/images/pages/home/swavalamban-photo.jpg", alt: "A woman at her sewing machine, a man at his trade and a student at his graduation: for women, for men, for students", caption: "" },
       ],
     },
     {

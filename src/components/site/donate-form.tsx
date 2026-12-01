@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { Lang } from "@/i18n/config";
 import { fill, type UI } from "@/i18n/ui";
+import { folioPrice, granthaPrice } from "@/content/shared";
 import { MIN_GIFT, PAYMENT_READY_HOSTS, qrGiving, type Category } from "@/lib/donate/config";
 import { EMAIL, giftTotal, MOBILE, newTransactionId, outcomeOf, readPending, startPayment, taxIdKind, writePending } from "@/lib/donate/checkout";
 
@@ -23,6 +24,8 @@ type Field = "category" | "amount" | "name" | "mobile" | "email" | "taxId";
 
 /** Counts offered as one tap, for gifts priced per unit (pages). */
 const QUICK = [1, 5, 10, 25];
+/** A whole manuscript, as one more tap: the grantha price in folios (₹37,000 = 100 × ₹370). */
+const WHOLE = Math.round(granthaPrice / folioPrice);
 
 const subscribeNothing = () => () => {};
 const inr = (n: number) => n.toLocaleString("en-IN", { maximumFractionDigits: 2 });
@@ -65,7 +68,6 @@ export function DonateForm({
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState<string | null>(null);
   const [qr, setQr] = useState<{ ref: string; amount: number } | null>(null);
-  const [copied, setCopied] = useState(false);
   // Only where Apna Dharm will serve its payment script (see PAYMENT_READY_HOSTS); a QR code works anywhere.
   const ready = useSyncExternalStore(
     subscribeNothing,
@@ -98,7 +100,7 @@ export function DonateForm({
           setCategoryId(unit.id);
           const n = pages >= unit.min ? pages : unit.min;
           setQuantity(unit.max ? Math.min(unit.max, n) : n);
-          setCustom(pages > 0 && !QUICK.includes(pages));
+          setCustom(pages > 0 && !QUICK.includes(pages) && pages !== WHOLE);
         } else if (list.length === 1) setCategoryId(list[0].id);
       })
       .catch(() => live && setCategories(null));
@@ -232,7 +234,7 @@ export function DonateForm({
       <div className="grid items-start gap-x-14 gap-y-8 md:grid-cols-[minmax(0,17rem)_minmax(0,1fr)]">
         <figure className="mx-auto w-full max-w-[17rem] md:mx-0">
           <div className="border border-ink/20 bg-white p-3">
-            <Image src={qrGiving.image} alt={`UPI QR code: ${qrGiving.upi}`} width={720} height={720} unoptimized className="block h-auto w-full" />
+            <Image src={qrGiving.image} alt={`UPI QR code: ${payee}`} width={720} height={720} unoptimized className="block h-auto w-full" />
           </div>
           <a
             href={qrGiving.image}
@@ -249,34 +251,13 @@ export function DonateForm({
           <p className="mt-2 font-mono text-register text-ink-faint">{fill(t.qrPayee, { name: payee })}</p>
           <p className="mt-5 max-w-[52ch] text-[1.0625rem] leading-relaxed text-ink">{fill(t.qrHow, { amount: inr(qr.amount) })}</p>
           <p className="mt-3 max-w-[52ch] text-[1rem] leading-relaxed text-ink-soft">{t.qrPhone}</p>
-          <div className="mt-5 flex max-w-md items-stretch border border-ink/25 bg-white/50">
-            <span className="min-w-0 flex-1 px-3.5 py-2.5">
-              <span className="block font-mono text-[0.72rem] text-ink-faint">{t.qrUpi}</span>
-              <span className="block break-all font-mono text-[1.05rem] text-ink">{qrGiving.upi}</span>
-            </span>
-            <button
-              type="button"
-              onClick={() =>
-                navigator.clipboard
-                  ?.writeText(qrGiving.upi)
-                  .then(() => setCopied(true))
-                  .catch(() => {})
-              }
-              className="shrink-0 border-l border-ink/25 px-4 text-[0.95rem] text-cinnabar hover:bg-white/70"
-            >
-              <span aria-live="polite">{copied ? t.qrCopied : t.qrCopy}</span>
-            </button>
-          </div>
           <p className="mt-6 max-w-[56ch] border-l-2 border-cinnabar/60 pl-4 text-[1rem] leading-relaxed text-ink">{t.qrAfter}</p>
           <p className="mt-4 font-mono text-register text-ink-faint">
             {t.reference}: {qr.ref}
           </p>
           <button
             type="button"
-            onClick={() => {
-              setQr(null);
-              setCopied(false);
-            }}
+            onClick={() => setQr(null)}
             className={`${more} mt-6`}
           >
             <span className={moreText}>{t.qrBack}</span>
@@ -322,6 +303,23 @@ export function DonateForm({
                     </button>
                   );
                 })}
+                {!perUnit.max || WHOLE <= perUnit.max ? (
+                  <button
+                    type="button"
+                    role="radio"
+                    aria-checked={category === perUnit && !custom && quantity === WHOLE}
+                    onClick={() => {
+                      setCustom(false);
+                      choose(perUnit, WHOLE);
+                    }}
+                    className={`${tile(category === perUnit && !custom && quantity === WHOLE)} col-span-2 !min-h-[3.75rem] !flex-row flex-wrap !justify-between gap-x-4 gap-y-1 text-left sm:col-span-4`}
+                  >
+                    <span className="font-display text-[1.05rem] font-medium leading-tight">{t.wholeManuscript}</span>
+                    <span className={`font-display text-[1.2rem] font-semibold leading-none ${category === perUnit && !custom && quantity === WHOLE ? "text-orpiment" : "text-cinnabar"}`}>
+                      ₹{inr(perUnit.amount * WHOLE)} · {fill(t.wholeNote, { n: WHOLE })}
+                    </span>
+                  </button>
+                ) : null}
               </div>
               {custom && category === perUnit ? (
                 <p className="mt-3 font-mono text-register text-ink">

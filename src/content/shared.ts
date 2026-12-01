@@ -46,7 +46,7 @@ export const granthaPrice = 37000;
 
 /**
  * The menu, as the Foundation's brief of 27 Nov 2026 groups it: About Us ▾ ·
- * Our Work ▾ (with Swavalamban Yojana) · Gallery · Reports & Newsletter ·
+ * Our Work ▾ (with Swavalamban Yojana) · Impact (Alka, 1 Dec 2026: on the main row) · Gallery · Reports & Newsletter ·
  * Careers, with Donate beside it. On wide screens the pages sharing a
  * `menu` open together under one name (ui.header.menus), and the one marked
  * `highlight` is set apart; the phone menu and the footer list every page.
@@ -54,11 +54,11 @@ export const granthaPrice = 37000;
 export const nav = [
   { label: "About Us", href: "/about", menu: "about" },
   { label: "Our Guiding Lights", href: "/our-guiding-lights", menu: "about" },
-  { label: "Impact", href: "/impact", menu: "about" },
   { label: "Manuscript Conservation", href: "/manuscript-conservation", menu: "work" },
   { label: "Community Services", href: "/community-services", menu: "work" },
   { label: "Rural Infrastructure", href: "/rural-infrastructure", menu: "work" },
   { label: "Swavalamban Yojana", href: "/swavalamban-yojana", menu: "work" },
+  { label: "Impact", href: "/impact" },
 ] as const;
 
 /** The menu's later pages, after the work and the people. */
