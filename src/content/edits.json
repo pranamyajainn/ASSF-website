@@ -1,6 +1,6 @@
 {
-  "revision": 7,
-  "updatedAt": "2026-12-09T06:56:13.940Z",
+  "revision": 8,
+  "updatedAt": "2026-12-09T07:25:32.688Z",
   "ops": [
     {
       "path": [
@@ -184,6 +184,1142 @@
       ],
       "scope": "hi",
       "value": "हमारी प्रयोगशाला में सुना गया"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "progress",
+        "label"
+      ],
+      "scope": "en",
+      "value": "2 of 4 repositories completed · Sengan Temple at work since November 2026"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "progress",
+        "label"
+      ],
+      "scope": "hi",
+      "value": "4 में से 2 भंडार पूर्ण · सेनगण मंदिर कार्यरत नवंबर 2026 से"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "progress",
+        "label"
+      ],
+      "scope": "kn",
+      "value": "4ರಲ್ಲಿ 2 ಭಂಡಾರಗಳು ಪೂರ್ಣ · ಸೇನಗಣ ಮಂದಿರ ಕೆಲಸದಲ್ಲಿ ನವೆಂಬರ್ 2026ರಿಂದ"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Karanja Lad holds four historic manuscript repositories. Our laboratory has made two of them whole: the Gurukul Ashram, and the Balatkar Gan Mandir with its 940 manuscripts and 76,761 folios, where only its 30 large illustrated paintings are now receiving their final care. In October 2026, we signed an MoU for the Sengan Temple collection, and our conservators began work there in November."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "कारंजा लाड में पांडुलिपियों के चार ऐतिहासिक भंडार हैं। हमारी प्रयोगशाला इनमें से दो का संरक्षण पूरा कर चुकी है: गुरुकुल आश्रम, और 940 पांडुलिपियों तथा 76,761 पत्रों वाला बलात्कारगण मंदिर, जहाँ अब केवल उसके 30 बड़े सचित्र चित्रों की अंतिम देखभाल चल रही है। अक्टूबर 2026 में हमने सेनगण मंदिर के संग्रह के संरक्षण के लिए समझौता‑पत्र (MoU) पर हस्ताक्षर किए, और हमारे संरक्षक ने नवंबर में वहाँ कार्य शुरू किया।"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಹಸ್ತಪ್ರತಿ ಭಂಡಾರಗಳಿವೆ. ನಮ್ಮ ಪ್ರಯೋಗಾಲಯ ಅವುಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ: ಗುರುಕುಲ ಆಶ್ರಮ, ಮತ್ತು 940 ಹಸ್ತಪ್ರತಿಗಳು ಹಾಗೂ 76,761 ಪತ್ರಗಳಿರುವ ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಅಲ್ಲಿ ಈಗ ಅದರ 30 ದೊಡ್ಡ ಚಿತ್ರಗಳ ಅಂತಿಮ ಆರೈಕೆ ನಡೆಯುತ್ತಿದೆ. ಅಕ್ಟೋಬರ್ 2026ರಲ್ಲಿ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣೆಗಾಗಿ ನಾವು ಒಡಂಬಡಿಕೆಗೆ (MoU) ಸಹಿ ಹಾಕಿದೆವು, ಮತ್ತು ನಮ್ಮ ಸಂರಕ್ಷಕರು ನವೆಂಬರ್‌ನಲ್ಲಿ ಅಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭಿಸಿದರು."
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "badge"
+      ],
+      "scope": "en",
+      "value": "At work now"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "The third of the town's four repositories. Our MoU was signed on 24 October 2026, and our conservators began work here in November 2026."
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "badge"
+      ],
+      "scope": "hi",
+      "value": "अब काम पर"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "badge"
+      ],
+      "scope": "kn",
+      "value": "ಈಗ ಕೆಲಸದಲ್ಲಿ"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "नगर के चार ग्रंथ-भंडारों में से तीसरा। हमारा MoU 24 अक्टूबर 2026 को हस्ताक्षरित हुआ, और हमारे संरक्षक नवंबर 2026 में यहाँ काम शुरू किया।"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "next",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಪಟ್ಟಣದ ನಾಲ್ಕು ಗ್ರಂಥ ಭಂಡಾರಗಳಲ್ಲಿ ಮೂರನೆಯದು. ನಮ್ಮ MoU 24 ಅಕ್ಟೋಬರ್ 2026 ರಂದು ಸಹಿ ಮಾಡಲಾಗಿದೆ, ಮತ್ತು ನಮ್ಮ ಸಂರಕ್ಷಕರು ನವೆಂಬರ್ 2026ರಲ್ಲಿ ಇಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭಿಸಿದರು."
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "paragraphs",
+        0
+      ],
+      "scope": "en",
+      "value": "At Shravanabelagola, our laboratory will carry all 2,695 palm-leaf granthas through to safety. At Karanja Lad, our conservators have been at work on the Sengan Temple collection since November 2026, under an MoU signed on 24 October. At Moodbidri and Karkala, where our journey first began, 4,472 granthas are ready for care."
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "paragraphs",
+        0
+      ],
+      "scope": "hi",
+      "value": "श्रवणबेलगोला में हमारी प्रयोगशाला सभी 2,695 ताड़पत्र ग्रंथों को सुरक्षित करेगी। कारंजा लाड में हमारे संरक्षक नवंबर 2026 से सेनगण मंदिर के संग्रह पर कार्य कर रहे हैं, 24 अक्टूबर को हस्ताक्षरित MoU के अंतर्गत। मूडबिद्री और कारकल में, जहाँ से हमारी यात्रा शुरू हुई थी, 4,472 ग्रंथ देखरेख के लिए तैयार हैं।"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "paragraphs",
+        0
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರವಣಬೆಳಗೊಳದಲ್ಲಿ ನಮ್ಮ ಪ್ರಯೋಗಾಲಯವು ಎಲ್ಲ 2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಲಿದೆ. ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಮ್ಮ ಸಂರಕ್ಷಕರು ನವೆಂಬರ್ 2026ರಿಂದ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದಾರೆ, 24 ಅಕ್ಟೋಬರ್‌ಗೆ ಸಹಿ ಮಾಡಿದ MoU ಅಡಿಯಲ್ಲಿ. ನಮ್ಮ ಪಯಣ ಮೊದಲು ಆರಂಭವಾದ ಮೂಡುಬಿದಿರೆ ಮತ್ತು ಕಾರ್ಕಳದಲ್ಲಿ 4,472 ಗ್ರಂಥಗಳು ಆರೈಕೆಗಾಗಿ ಸಿದ್ಧವಾಗಿವೆ."
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "en",
+      "value": "Karanja Lad's third repository, our laboratory at work since November 2026"
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "कारंजा लाड का तीसरा ग्रंथ-भंडार, हमारा प्रयोगशाला नवंबर 2026 से कार्यरत है"
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನ ಮೂರನೇ ಗ್ರಂಥ ಭಂಡಾರ, ನಮ್ಮ ಪ್ರಯೋಗಾಲಯ ನವೆಂಬರ್ 2026ರಿಂದ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆ"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,560"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,399 · Karanja Lad 1,161, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,399 · कारंजा लाड 1,161, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,399 · ಕಾರಂಜಾ ಲಾಡ್ 1,161, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "en",
+      "value": "Folios conserved by hand"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,49,896+"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,06,277 · Karanja Lad 1,05,029 · Shravanabelagola 38,590"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "हाथ से संरक्षित पत्र"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಹಸ್ತದಿಂದ ಸಂರಕ್ಷಿಸಿದ ಪತ್ರಗಳು"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,06,277 · कारंजा लाड 1,05,029 · श्रवणबेलगोला 38,590"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,06,277 · ಕಾರಂಜಾ ಲಾಡ್ 1,05,029 · ಶ್ರವಣಬೆಲಗೋಲ 38,590"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "en",
+      "value": "Manuscripts and archival books conserved"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,560"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,399 · Karanja Lad 1,161"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "संरक्षित पांडुलिपियाँ और अभिलेखीय पुस्तकें"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಸಂರಕ್ಷಿಸಲಾದ ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,399 · कारंजा लाड 1,161"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,399 · ಕಾರಂಜಾ ಲಾಡ್ 1,161"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        5,
+        "value"
+      ],
+      "scope": "all",
+      "value": "620+"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        5,
+        "note"
+      ],
+      "scope": "en",
+      "value": "500 given books and stationery at 3 Yarnal schools, and 120 supported through six years of schooling"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        5,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "500 दी गई पुस्तकें और लेखन‑सामग्री 3 यरनाल स्कूलों में, और 120 का समर्थन छह वर्षों की पढ़ाई में"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        5,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "500 ನೀಡಿದ ಪುಸ್ತಕಗಳು ಮತ್ತು ಲೇಖನ ಸಾಮಗ್ರಿಗಳು 3 ಯರನಾಳ ಶಾಲೆಗಳಲ್ಲಿ, ಮತ್ತು 120 ಅನ್ನು ಆರು ವರ್ಷಗಳ ಶಿಕ್ಷಣದಲ್ಲಿ ಬೆಂಬಲಿಸಲಾಗಿದೆ"
+    },
+    {
+      "path": [
+        "rural",
+        "give",
+        "tiers",
+        1,
+        "label"
+      ],
+      "scope": "en",
+      "value": "towards a hall, a resting space or clean sanitation"
+    },
+    {
+      "path": [
+        "rural",
+        "give",
+        "tiers",
+        1,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "किसी भवन, विश्राम स्थान या स्वच्छ स्वच्छता के लिए"
+    },
+    {
+      "path": [
+        "rural",
+        "give",
+        "tiers",
+        1,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಒಂದು ಭವನ, ವಿಶ್ರಾಂತಿ ಸ್ಥಳ ಅಥವಾ ಶುದ್ಧ ಸ್ವಚ್ಛತೆಗಾಗಿ"
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "feature",
+        "paragraphs",
+        0
+      ],
+      "scope": "en",
+      "value": "In February 2019, the Hosur Gram Panchayat wrote to us asking for a larger place where the village could gather. Three community members gave 27 guntas of their own land, and on it rose the Samudaya Bhavan, with a community hall, a dining hall, a kitchen and a dharamshala for visitors."
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "feature",
+        "paragraphs",
+        0
+      ],
+      "scope": "hi",
+      "value": "फ़रवरी 2019 में होसूर ग्राम पंचायत ने हमें लिखा कि गाँव के लिए एक बड़ी जगह चाहिए जहाँ वह इकट्ठा हो सके। समुदाय के तीन सदस्यों ने अपनी 27 गुंठा भूमि दी, और उस पर समुदाय भवन खड़ा हुआ, जिसमें सामुदायिक हॉल, भोजनशाला, रसोई और अतिथियों के लिए धर्मशाला है।"
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "feature",
+        "paragraphs",
+        0
+      ],
+      "scope": "kn",
+      "value": "ಫೆಬ್ರವರಿ 2019ರಲ್ಲಿ ಹೊಸೂರು ಗ್ರಾಮ ಪಂಚಾಯತ್ ನಮಗೆ ಬರೆಯಿತು: ಹಳ್ಳಿಗೆ ಒಟ್ಟುಗೂಡಲು ದೊಡ್ಡ ಸ್ಥಳ ಬೇಕು ಎಂದು. ಸಮುದಾಯದ ಮೂವರು ಸದಸ್ಯರು ತಮ್ಮ ಸ್ವಂತ 27 ಗುಂಟೆ ಜಮೀನನ್ನು ನೀಡಿದರು; ಅದರ ಮೇಲೆ ಸಮುದಾಯ ಭವನ ಎದ್ದು ನಿಂತಿತು — ಸಮುದಾಯ ಸಭಾಂಗಣ, ಭೋಜನ ಶಾಲೆ, ಅಡುಗೆಮನೆ ಮತ್ತು ಅತಿಥಿಗಳಿಗಾಗಿ ಧರ್ಮಶಾಲೆಯೊಂದಿಗೆ."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "institution"
+      ],
+      "scope": "en",
+      "value": "Laboratory at Shri Mahaveer Brahmacharyashram, Jain Gurukul"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "institution"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्याश्रम, जैन गुरुकुल में प्रयोगशाला"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "institution"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯಾಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲದಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "items",
+        0,
+        "role"
+      ],
+      "scope": "en",
+      "value": "At Shri Mahaveer Brahmacharyashram, Jain Gurukul, Karanja Lad"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "items",
+        0,
+        "role"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्याश्रम, जैन गुरुकुल, कारंजा लाड में"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "items",
+        0,
+        "role"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯಾಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ, ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "meta"
+      ],
+      "scope": "en",
+      "value": "Shri Mahaveer Brahmacharyashram, Jain Gurukul · October 2024 to August 2025"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "meta"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्याश्रम, जैन गुरुकुल · अक्टूबर 2024 से अगस्त 2025"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "meta"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯಾಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ · ಅಕ್ಟೋಬರ್ 2024ರಿಂದ ಆಗಸ್ಟ್ 2025ರವರೆಗೆ"
+    },
+    {
+      "path": [
+        "careers",
+        "locations",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Our laboratory at Shri Mahaveer Brahmacharyashram, Jain Gurukul, caring for the town's historic temple collections."
+    },
+    {
+      "path": [
+        "careers",
+        "locations",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्याश्रम, जैन गुरुकुल में हमारी प्रयोगशाला, जहाँ नगर के ऐतिहासिक मंदिर‑संग्रहों की देखभाल होती है।"
+    },
+    {
+      "path": [
+        "careers",
+        "locations",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯಾಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲದಲ್ಲಿ ನಮ್ಮ ಪ್ರಯೋಗಾಲಯ, ಪಟ್ಟಣದ ಐತಿಹಾಸಿಕ ಮಂದಿರ ಸಂಗ್ರಹಗಳ ಕಾಳಜಿ ವಹಿಸುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "en",
+      "value": "Shri Mahaveer Brahmacharyashram, Jain Gurukul, Karanja Lad"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्य आश्रम, जैन गुरुकुल, कारंजा लाड"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯ ಆಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ, ಕಾರಂಜಾ ಲಾಡ್"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "photos",
+        0,
+        "alt"
+      ],
+      "scope": "en",
+      "value": "Shri Mahaveer Brahmacharyashram, Jain Gurukul, Karanja Lad"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "photos",
+        0,
+        "alt"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्य आश्रम, जैन गुरुकुल, कारंजा लाड"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "photos",
+        0,
+        "alt"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯ ಆಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ, ಕಾರಂಜಾ ಲಾಡ್"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        0,
+        "image",
+        "alt"
+      ],
+      "scope": "en",
+      "value": "Shri Mahaveer Brahmacharyashram, Jain Gurukul, Karanja Lad"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        0,
+        "image",
+        "alt"
+      ],
+      "scope": "hi",
+      "value": "श्री महावीर ब्रह्मचर्य आश्रम, जैन गुरुकुल, कारंजा लाड"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        0,
+        "image",
+        "alt"
+      ],
+      "scope": "kn",
+      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯ ಆಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ, ಕಾರಂಜಾ ಲಾಡ್"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Many of Them One of a Kind"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "उनमें से कई एक ही प्रकार की हैं"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಅವರಲ್ಲಿ ಅನೇಕರು ಒಂದೇ ರೀತಿಯವರು"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "Many manuscripts survive in a single handwritten copy, so every folio we save keeps its words alive in the world."
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "कई पांडुलिपियाँ एक ही हस्तलिखित प्रति में बची रहती हैं, इसलिए हम जो भी पत्र बचाते हैं, वह अपने शब्दों को दुनिया में जीवित रखता है।"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ಬಹು ಪಾಂಡುಲಿಪಿಗಳು ಒಂದೇ ಕೈಬರಹದ ಪ್ರತಿಯಲ್ಲಿ ಉಳಿದಿವೆ, ಆದ್ದರಿಂದ ನಾವು ಉಳಿಸುವ ಪ್ರತಿ ಪತ್ರವೂ ಅದರ ಪದಗಳನ್ನು ಜಗತ್ತಿನಲ್ಲಿ ಜೀವಂತವಾಗಿರಿಸುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ हमारे कार्य का हृदय हैं, क्योंकि वे प्रतीक्षा नहीं कर सकतीं। सदियों पहले हाथ से लिखी गई कई पांडुलिपियाँ अपनी तरह की अकेली प्रतियाँ हैं, और समय, नमी और कीड़े हर दिन उन पर कार्य करते हैं। तीन राज्यों के जैन संग्रहों का हमारा क्षेत्र सर्वेक्षण दिखाता है कि अभी कितना कुछ बचाना हमारे हाथ में है।"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ಹಸ್ತಪ್ರತಿಗಳು ನಮ್ಮ ಕೆಲಸದ ಹೃದಯ, ಏಕೆಂದರೆ ಅವು ಕಾಯಲಾರವು. ಶತಮಾನಗಳ ಹಿಂದೆ ಕೈಯಿಂದ ಬರೆದ ಅನೇಕ ಹಸ್ತಪ್ರತಿಗಳು ತಮ್ಮಂತಹ ಏಕೈಕ ಪ್ರತಿಗಳು, ಮತ್ತು ಕಾಲ, ತೇವ ಮತ್ತು ಕೀಟಗಳು ಪ್ರತಿದಿನ ಅವುಗಳ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಿವೆ. ಮೂರು ರಾಜ್ಯಗಳ ಜೈನ ಸಂಗ್ರಹಗಳ ನಮ್ಮ ಕ್ಷೇತ್ರ ಸಮೀಕ್ಷೆ, ಉಳಿಸಲು ಇನ್ನೂ ಎಷ್ಟು ನಮ್ಮ ಕೈಯಲ್ಲಿದೆ ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "Manuscripts are the heart of our work because they cannot wait. Written by hand centuries ago, many are the only copy of their kind, and time, damp and insects work on them every day. Our field survey of Jain collections across three states shows how much is still in our hands to save."
+    },
+    {
+      "path": [
+        "conservation",
+        "give",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "कई हाथों की जरूरत होती है लाइब्रेरी बचाने के लिए। जब हम में से बहुत से लोग जुड़ते हैं, तो पन्ना‑दर‑पन्ना पूरे संग्रह फिर से जी उठते हैं।"
+    },
+    {
+      "path": [
+        "conservation",
+        "give",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಬಹು ಕೈಗಳ ಅಗತ್ಯವಿದೆ ಗ್ರಂಥಾಲಯವನ್ನು ಉಳಿಸಲು. ನಮ್ಮಲ್ಲಿ ಅನೇಕರು ಜೊತೆಯಾದಾಗ, ಪುಟ ಪುಟವಾಗಿ ಇಡೀ ಸಂಗ್ರಹಗಳು ಮತ್ತೆ ಜೀವ ಪಡೆಯುತ್ತವೆ."
+    },
+    {
+      "path": [
+        "donate",
+        "pageHero",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "कई हाथों की जरूरत होती है लाइब्रेरी बचाने के लिए। जब हम में से कई लोग पृष्ठ‑दर‑पृष्ठ दान करते हैं, तो पूरे संग्रह फिर से जीवित हो उठते हैं, और साथ‑साथ समुदायों की देखभाल होती है।"
+    },
+    {
+      "path": [
+        "donate",
+        "pageHero",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಲೈಬ್ರರಿಯನ್ನು ಉಳಿಸಲು ಅನೇಕ ಕೈಗಳ ಅಗತ್ಯವಿದೆ. ನಮ್ಮಲ್ಲಿ ಅನೇಕರು ಪುಟ ಪುಟವಾಗಿ ದಾನ ಮಾಡಿದಾಗ, ಸಂಪೂರ್ಣ ಸಂಗ್ರಹಗಳು ಮತ್ತೆ ಜೀವ ಪಡೆಯುತ್ತವೆ, ಮತ್ತು ಸಮುದಾಯಗಳ ಆರೈಕೆ ಕೂಡ ಆಗುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "donate",
+        "ways",
+        "questions",
+        "body"
+      ],
+      "scope": "en",
+      "value": "We are glad to talk through any gift."
+    },
+    {
+      "path": [
+        "donate",
+        "ways",
+        "questions",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "हमें किसी भी दान के बारे में बात करके प्रसन्नता होगी।"
+    },
+    {
+      "path": [
+        "donate",
+        "ways",
+        "questions",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ನಮಗೆ ಯಾವುದೇ ದಾನದ ಬಗ್ಗೆ ಮಾತನಾಡಲು ಸಂತೋಷ."
+    },
+    {
+      "path": [
+        "conservation",
+        "give",
+        "body"
+      ],
+      "scope": "en",
+      "value": "It takes many hands to save a library. When we join together, page by page, whole collections come back to life."
+    },
+    {
+      "path": [
+        "donate",
+        "pageHero",
+        "body"
+      ],
+      "scope": "en",
+      "value": "It takes many hands to save a library. When we give together, page by page, whole collections come back to life, and communities are cared for along the way."
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "items",
+        0,
+        "transcriptTranslation"
+      ],
+      "scope": "en",
+      "value": "Karanja, in Maharashtra: the Kashi of the Jain community. The Mahavir Digambar Jain Gurukul, founded by Acharya Samantabhadra. Here, the restoration of ancient Jain literature, its recopying, recording and ordering, is being done by the Shri Shanti Sagar Foundation, Bangalore. Our secretary, […] ji, son of Dhanyakumar ji, showed us all of the restoration work. Seeing it brought great joy. And to the Jain community across India, and to all who keep ancient granthas, I say: have this kind of restoration done too, so that the granthas come back to life for hundreds of years and our dharma and culture are preserved. For this, my many, many blessings to the whole community and to the Foundation."
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "items",
+        1,
+        "transcriptTranslation"
+      ],
+      "scope": "en",
+      "value": "So, how great Karanja's importance is. And this heritage, five hundred, five hundred and fifty years old: keeping it safe the way it is today… and with time, it does break apart. So, to carry it further forward, this team is at it, without a break. What you're seeing now, like this, it isn't like this. When the work is going on here, that is worth seeing: how they handle each single leaf […], how they work on it. […] the ink has thinned, so they make up a proper solution for it… every single process is done in such a controlled way, because done any other way, it would come apart and be ruined. And once a grantha has passed through here, its life grows by another 100 to 150 years, because it is strengthened with a fine tissue lining, and you won't even see that it has been lined. And the biggest thing: this whole process is reversible. Nowhere is any chemical used that would damage it, or […] ruin it. If you want to take it back to the original, you can reverse it completely. That is the kind of work done here. Honestly, however much I say, it falls short. How much time you give to every single thing says it all: there is pride in it, and involvement."
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        3,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Bengaluru, 1 April to 3 May 2020"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        5,
+        "manuscripts",
+        0
+      ],
+      "scope": "en",
+      "value": "MoU with the Shravanabelagola Matha trust"
+    },
+    {
+      "path": [
+        "donate",
+        "gift",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "Tadpatra Restoration · ₹{folioPrice} a folio. Give by UPI from any UPI app."
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "en",
+      "value": "Kumbhoj completed: 1,399 manuscripts and archival books, fully digitised"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "hi",
+      "value": "कुंभोज पूर्ण: 1,399 पांडुलिपियाँ और अभिलेखीय पुस्तकें, पूरी तरह डिजिटल"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ ಪೂರ್ಣ: 1,399 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು, ಸಂಪೂರ್ಣ ಡಿಜಿಟಲೀಕರಣ"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "items",
+        2,
+        "body"
+      ],
+      "scope": "en",
+      "value": "An MoU with the Shravanabelagola Matha trust strengthens our shared care for 2,695 palm-leaf granthas."
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "items",
+        2,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "श्रवणबेलगोला मठ न्यास के साथ हुए समझौता‑पत्र (MoU) से 2,695 ताड़पत्र ग्रंथों की हमारी साझा देखभाल और मज़बूत हुई है।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "tab"
+      ],
+      "scope": "en",
+      "value": "Relief"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "eyebrow"
+      ],
+      "scope": "en",
+      "value": "Relief"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "tab"
+      ],
+      "scope": "hi",
+      "value": "राहत"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "tab"
+      ],
+      "scope": "kn",
+      "value": "ರಾಹತ್"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "eyebrow"
+      ],
+      "scope": "hi",
+      "value": "राहत"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "eyebrow"
+      ],
+      "scope": "kn",
+      "value": "ರಾಹತ್"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Through the 2019 floods and the 2020 lockdown, we reached families at their doorsteps when they needed it most."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "2019 की बाढ़ और 2020 के लॉकडाउन में, हमने परिवारों को उनके द्वार पर पहुँचा जब उन्हें सबसे अधिक आवश्यकता थी।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "2019ರ ಪ್ರವಾಹ ಮತ್ತು 2020ರ ಲಾಕ್‌ಡೌನ್‌ನಲ್ಲಿ, ನಾವು ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಬಾಗಿಲಿಗೇ ತಲುಪಿದ್ದೇವೆ, ಅವರಿಗೆ ಅತ್ಯಂತ ಅಗತ್ಯವಿದ್ದಾಗ."
     }
   ],
   "applied": []
