@@ -1,5 +1,190 @@
 {
-  "revision": 6,
-  "updatedAt": "2026-09-25T17:33:32.673Z",
-  "ops": []
+  "revision": 7,
+  "updatedAt": "2026-12-09T06:56:13.940Z",
+  "ops": [
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Samudaya Bhavan and community hall, Yarnal; teachers' resting space, Hosur"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "समुदाय भवन और सामुदायिक हॉल, यरनाल; शिक्षकों का विश्राम स्थान, होसूर"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯ ಭವನ ಮತ್ತು ಸಮುದಾಯ ಸಭಾಂಗಣ, ಯರನಾಳ; ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೊಸೂರು"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        7,
+        "label"
+      ],
+      "scope": "en",
+      "value": "Rooms of the teachers' resting space"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        7,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "शिक्षकों के विश्राम स्थल के कमरे"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        7,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳದ ಕೊಠಡಿಗಳು"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "nameAwaited"
+      ],
+      "scope": "en",
+      "value": "Heard at our laboratory"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "nameAwaited"
+      ],
+      "scope": "kn",
+      "value": "ನಮ್ಮ ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ ಕೇಳಲಾಗಿದೆ"
+    },
+    {
+      "path": [
+        "trustees",
+        "trustees",
+        6,
+        "bio",
+        0
+      ],
+      "scope": "en",
+      "value": "FCA and FCS; expertise in insolvency, valuation and corporate governance. He manages the finances of the Foundation: budgets, financial controls, statutory accounts and audit, and the utilisation reporting that accompanies grant-supported work."
+    },
+    {
+      "path": [
+        "trustees",
+        "trustees",
+        6,
+        "bio",
+        0
+      ],
+      "scope": "kn",
+      "value": "FCA ಮತ್ತು FCS; ದಿವಾಳಿತನ, ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಕಾರ್ಪೊರೇಟ್ ಆಡಳಿತದಲ್ಲಿ ಪರಿಣತಿ. ಅವರು ಫೌಂಡೇಶನ್‌ನ ಹಣಕಾಸನ್ನು ನಿರ್ವಹಿಸುತ್ತಾರೆ: ಬಜೆಟ್‌ಗಳು, ಹಣಕಾಸು ನಿಯಂತ್ರಣ, ಶಾಸನಬದ್ಧ ಲೆಕ್ಕಪತ್ರ ಮತ್ತು ಲೆಕ್ಕಪರಿಶೋಧನೆ, ಹಾಗೂ ಅನುದಾನ‑ಸಹಾಯಿತ ಕೆಲಸದೊಂದಿಗೆ ಸೇರಿರುವ ಬಳಕೆ ವರದಿಗಳು."
+    },
+    {
+      "path": [
+        "ui",
+        "donate",
+        "noTaxNote"
+      ],
+      "scope": "en",
+      "value": "Share your PAN or Aadhaar and your address, and the Foundation will send your receipt promptly."
+    },
+    {
+      "path": [
+        "ui",
+        "donate",
+        "noTaxNote"
+      ],
+      "scope": "hi",
+      "value": "अपना PAN या Aadhaar और अपना पता साझा करें, और फ़ाउंडेशन शीघ्र ही आपकी रसीद भेजेगा।"
+    },
+    {
+      "path": [
+        "ui",
+        "donate",
+        "noTaxNote"
+      ],
+      "scope": "kn",
+      "value": "ನಿಮ್ಮ PAN ಅಥವಾ Aadhaar ಮತ್ತು ನಿಮ್ಮ ವಿಳಾಸವನ್ನು ಹಂಚಿಕೊಳ್ಳಿ, ಮತ್ತು ಫೌಂಡೇಶನ್ ನಿಮ್ಮ ರಸೀದಿಯನ್ನು ತಕ್ಷಣ ಕಳುಹಿಸುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "ui",
+        "footer",
+        "colophon"
+      ],
+      "scope": "en",
+      "value": "About the Foundation"
+    },
+    {
+      "path": [
+        "ui",
+        "footer",
+        "colophon"
+      ],
+      "scope": "hi",
+      "value": "फाउंडेशन के बारे में"
+    },
+    {
+      "path": [
+        "ui",
+        "footer",
+        "colophon"
+      ],
+      "scope": "kn",
+      "value": "ಫೌಂಡೇಶನ್ ಬಗ್ಗೆ"
+    },
+    {
+      "path": [
+        "trustees",
+        "trustees",
+        6,
+        "bio",
+        0
+      ],
+      "scope": "hi",
+      "value": "FCA और FCS; दिवाला, मूल्यांकन और कॉर्पोरेट शासन में विशेषज्ञता। वे फ़ाउंडेशन के वित्त का प्रबंधन करते हैं: बजट, वित्तीय नियंत्रण, वैधानिक लेखा और लेखा-परीक्षा, तथा अनुदान-समर्थित कार्य से जुड़ी उपयोगिता-रिपोर्टिंग।"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heard",
+        "nameAwaited"
+      ],
+      "scope": "hi",
+      "value": "हमारी प्रयोगशाला में सुना गया"
+    }
+  ],
+  "applied": []
 }
