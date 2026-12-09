@@ -1,6 +1,6 @@
 {
-  "revision": 8,
-  "updatedAt": "2026-12-09T07:25:32.688Z",
+  "revision": 9,
+  "updatedAt": "2026-12-09T11:24:41.276Z",
   "ops": [
     {
       "path": [
@@ -864,51 +864,6 @@
     },
     {
       "path": [
-        "photos",
-        "gallery",
-        "folders",
-        1,
-        "subs",
-        1,
-        "photos",
-        0,
-        "alt"
-      ],
-      "scope": "en",
-      "value": "Shri Mahaveer Brahmacharyashram, Jain Gurukul, Karanja Lad"
-    },
-    {
-      "path": [
-        "photos",
-        "gallery",
-        "folders",
-        1,
-        "subs",
-        1,
-        "photos",
-        0,
-        "alt"
-      ],
-      "scope": "hi",
-      "value": "श्री महावीर ब्रह्मचर्य आश्रम, जैन गुरुकुल, कारंजा लाड"
-    },
-    {
-      "path": [
-        "photos",
-        "gallery",
-        "folders",
-        1,
-        "subs",
-        1,
-        "photos",
-        0,
-        "alt"
-      ],
-      "scope": "kn",
-      "value": "ಶ್ರೀ ಮಹಾವೀರ ಬ್ರಹ್ಮಚರ್ಯ ಆಶ್ರಮ, ಜೈನ್ ಗುರುಕುಲ, ಕಾರಂಜಾ ಲಾಡ್"
-    },
-    {
-      "path": [
         "reports",
         "list",
         "items",
@@ -1320,6 +1275,1788 @@
       ],
       "scope": "kn",
       "value": "2019ರ ಪ್ರವಾಹ ಮತ್ತು 2020ರ ಲಾಕ್‌ಡೌನ್‌ನಲ್ಲಿ, ನಾವು ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಬಾಗಿಲಿಗೇ ತಲುಪಿದ್ದೇವೆ, ಅವರಿಗೆ ಅತ್ಯಂತ ಅಗತ್ಯವಿದ್ದಾಗ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "name": "Shravanabelagola",
+          "line": "Our largest palm-leaf effort at Bahubali Prakrit Bhawan: 2,695 granthas, cared for leaf by leaf since July 2025.",
+          "subs": [
+            {
+              "name": "Inauguration of the Laboratory",
+              "sub": "July 2025",
+              "note": "The day our Shravanabelagola laboratory opened its doors.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+                  "alt": "The inauguration at Shravanabelagola"
+                },
+                {
+                  "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+                  "alt": "Palm-leaf granthas laid out at the start"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Visits by Revered Swamijis and Guests",
+              "sub": "2025 to 2026",
+              "note": "Revered Swamijis and guests who came to see the work.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+                  "alt": "A Swamiji visits the laboratory"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Trustees' Visit",
+              "sub": "",
+              "note": "Our trustees at the laboratory, beside the conservators.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+                  "alt": "Shri Ashok Patni at the laboratory"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "The Laboratory at Work",
+              "sub": "",
+              "note": "Cleaning, mending and recording, one palm leaf at a time.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+                  "alt": "Conservators at work"
+                },
+                {
+                  "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+                  "alt": "Mending a palm leaf with Japanese tissue"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+                  "alt": "Cleaning a palm leaf, line by line"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+                  "alt": "Surface cleaning of a palm leaf"
+                },
+                {
+                  "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+                  "alt": "The laboratory at Bahubali Prakrit Bhawan"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Karanja Lad",
+          "line": "Our laboratory at Shri Mahaveer Brahmacharyashram, Jain Gurukul, since October 2024: two of the town's four historic collections conserved, and the Sengan Temple collection now in our care.",
+          "subs": [
+            {
+              "name": "Gurukul Ashram Collection",
+              "sub": "October 2024 to August 2025",
+              "note": "221 manuscripts and archival books, brought back to health.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/karanja-ashram-dd932ee415.jpg",
+                  "alt": "Shri Mahaveer Brahmacharyashram, Jain Gurukul"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-damaged-e205835044.jpg",
+                  "alt": "A paper manuscript before conservation"
+                },
+                {
+                  "src": "/images/uploads/2026/treatment-bath-63b3d31fb8.jpg",
+                  "alt": "A folio in treatment"
+                },
+                {
+                  "src": "/images/uploads/2026/repair-tear-5fdf614e9f.jpg",
+                  "alt": "Mending a tear with fine tissue"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Balatkar Gan Mandir Collection",
+              "sub": "2025 to 2026",
+              "note": "940 manuscripts and 76,761 folios, with its painted pages in their final care.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/painted-folio-fe646d3eec.jpg",
+                  "alt": "A painted motif within the collection"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "The Laboratory at Work",
+              "sub": "",
+              "note": "The team at their tables, and how a manuscript is checked when it arrives.",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/team-karanja.jpg",
+                  "alt": "Our conservation team at Karanja Lad"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "The lab at work",
+                  "caption": "Conservators at their tables, each working on a manuscript.",
+                  "url": "/videos/gallery/the-lab-at-work.mp4",
+                  "poster": "/videos/gallery/the-lab-at-work.jpg",
+                  "duration": "0:41",
+                  "captions": ""
+                },
+                {
+                  "title": "Arriving at the conservation lab",
+                  "caption": "Visitors walk into the conservation lab reciting the Namokar Mantra.",
+                  "url": "/videos/gallery/arriving-at-the-lab.mp4",
+                  "poster": "/videos/gallery/arriving-at-the-lab.jpg",
+                  "duration": "2:18",
+                  "captions": ""
+                },
+                {
+                  "title": "To a visiting group",
+                  "caption": "Recorded at Karanja Lad, where the Foundation's conservation work is under way.",
+                  "url": "/videos/voices/karanja-visit.mp4",
+                  "poster": "/videos/voices/karanja-visit.jpg",
+                  "duration": "1:46",
+                  "captions": "/videos/voices/karanja-visit"
+                },
+                {
+                  "title": "A talk in the lab",
+                  "caption": "In Hindi: how a manuscript is checked when it reaches the lab, and treated if insects or fungus have reached it.",
+                  "url": "/videos/gallery/talk-in-the-lab.mp4",
+                  "poster": "/videos/gallery/talk-in-the-lab.jpg",
+                  "duration": "1:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "Visits and Blessings",
+              "sub": "",
+              "note": "Revered Munis and visitors who came to see the work and bless it.",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/munis-lab.jpg",
+                  "alt": "Revered Munis at our laboratory"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "A blessing from Muni Shri 108 Subrat Sagar Ji Maharaj",
+                  "caption": "A blessing, recorded at Karanja",
+                  "url": "/videos/voices/maharaj-ji.mp4",
+                  "poster": "/videos/voices/maharaj-ji.jpg",
+                  "duration": "1:24",
+                  "captions": "/videos/voices/maharaj-ji"
+                },
+                {
+                  "title": "A puja beside the manuscripts",
+                  "caption": "A puja around a manuscript bundle in the conservation lab, followed by a short address in Marathi.",
+                  "url": "/videos/gallery/puja-in-the-lab.mp4",
+                  "poster": "/videos/gallery/puja-in-the-lab.jpg",
+                  "duration": "1:18",
+                  "captions": ""
+                },
+                {
+                  "title": "Munis visit the lab",
+                  "caption": "Jain munis watch as a conservator shows them a bundle of palm-leaf manuscripts.",
+                  "url": "/videos/gallery/munis-visit-the-lab.mp4",
+                  "poster": "/videos/gallery/munis-visit-the-lab.jpg",
+                  "duration": "0:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "Inside Our Laboratory: How a Manuscript Is Cared For",
+              "sub": "Ten films, in the order of the work",
+              "note": "Watch a manuscript cared for from start to finish, from the first look at a damaged page to its archival board.",
+              "photos": [],
+              "videos": [
+                {
+                  "title": "1 · Damaged pages, before treatment",
+                  "caption": "Paper manuscript pages with torn and missing edges, laid out before conservation.",
+                  "url": "/videos/gallery/damaged-pages-before-treatment.mp4",
+                  "poster": "/videos/gallery/damaged-pages-before-treatment.jpg",
+                  "duration": "1:09",
+                  "captions": ""
+                },
+                {
+                  "title": "2 · Separating the pages of an archival book",
+                  "caption": "Conservators lift and clean the pages of a printed book in Devanagari, one leaf at a time.",
+                  "url": "/videos/gallery/book-pages-separated.mp4",
+                  "poster": "/videos/gallery/book-pages-separated.jpg",
+                  "duration": "1:07",
+                  "captions": ""
+                },
+                {
+                  "title": "3 · Dry-cleaning a page",
+                  "caption": "A page of archival book AB-017, cleaned with a soft brush and an air blower.",
+                  "url": "/videos/gallery/dry-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/dry-cleaning-a-page.jpg",
+                  "duration": "0:27",
+                  "captions": ""
+                },
+                {
+                  "title": "4 · Brushing a long folio clean",
+                  "caption": "A soft brush run along a long paper folio with a painted border.",
+                  "url": "/videos/gallery/brushing-a-long-folio.mp4",
+                  "poster": "/videos/gallery/brushing-a-long-folio.jpg",
+                  "duration": "0:16",
+                  "captions": ""
+                },
+                {
+                  "title": "5 · Cleaning a stain with a swab",
+                  "caption": "A cotton swab worked along the water-stained edge of a paper manuscript page.",
+                  "url": "/videos/gallery/swab-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/swab-cleaning-a-page.jpg",
+                  "duration": "1:08",
+                  "captions": ""
+                },
+                {
+                  "title": "6 · Solvent cleaning and cellotape removal",
+                  "caption": "Old cellotape lifted from palm leaf PL/598 with solvent, cotton swabs, tweezers and a scalpel.",
+                  "url": "/videos/gallery/cellotape-removal-palm-leaf.mp4",
+                  "poster": "/videos/gallery/cellotape-removal-palm-leaf.jpg",
+                  "duration": "3:26",
+                  "captions": ""
+                },
+                {
+                  "title": "7 · Washing a paper page",
+                  "caption": "A paper manuscript page washed in a shallow water bath.",
+                  "url": "/videos/gallery/washing-a-paper-page.mp4",
+                  "poster": "/videos/gallery/washing-a-paper-page.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                },
+                {
+                  "title": "8 · Brushing paste over pages",
+                  "caption": "Paper pages laid out under a thin sheet and brushed over with paste.",
+                  "url": "/videos/gallery/brushing-paste-over-pages.mp4",
+                  "poster": "/videos/gallery/brushing-paste-over-pages.jpg",
+                  "duration": "0:31",
+                  "captions": ""
+                },
+                {
+                  "title": "9 · Cutting board to size",
+                  "caption": "A strip of board cut to size on a board cutter in the lab.",
+                  "url": "/videos/gallery/cutting-archival-board.mp4",
+                  "poster": "/videos/gallery/cutting-archival-board.jpg",
+                  "duration": "0:17",
+                  "captions": ""
+                },
+                {
+                  "title": "10 · An illustrated manuscript, leaf by leaf",
+                  "caption": "The painted leaves of an illustrated paper manuscript, turned one by one.",
+                  "url": "/videos/gallery/illustrated-manuscript.mp4",
+                  "poster": "/videos/gallery/illustrated-manuscript.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kumbhoj",
+          "line": "Our first laboratory at Kumbhoj Bahubali, Kolhapur, where 1,399 manuscripts and archival books were brought back to health.",
+          "subs": [
+            {
+              "name": "The Laboratory at Work",
+              "sub": "2022 to 2024",
+              "note": "Paper and palm-leaf folios, cleaned and mended by hand.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+                  "alt": "A conservator at work"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+                  "alt": "Cleaning a paper folio"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+                  "alt": "Paper folios after conservation"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Visits and Blessings",
+              "sub": "2022 to 2024",
+              "note": "Guests at the conservation table.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+                  "alt": "Visitors at the conservation table"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Completion and Handover",
+              "sub": "September 2024",
+              "note": "The collection, safe in archival boxes, back with its custodians.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+                  "alt": "Conserved manuscripts in archival boxes"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+                  "alt": "A conserved manuscript in its wrapper"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+                  "alt": "Kumbhoj Bahubali"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Free Health Camps",
+          "line": "Five camps with specialist doctors cared for more than 3,500 people.",
+          "subs": [
+            {
+              "name": "Heart Check-up and Blood Donation, Bengaluru",
+              "sub": "17 April 2019",
+              "note": "178 heart screenings and 78 units of blood, on Mahaveer Jayanti.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+                  "alt": "Blood donation, Bengaluru"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Dadagadapura, Mandya",
+              "sub": "30 June 2019",
+              "note": "1,100 people cared for in a single day.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+                  "alt": "Children at the camp"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+                  "alt": "The Mandya camp"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Yarnal, Belagavi",
+              "sub": "11 July 2019",
+              "note": "1,800 people cared for, and 78 cataract surgeries given free.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+                  "alt": "Our camp team"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "At the Camps",
+              "sub": "2019",
+              "note": "Doctors and families, face to face.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+                  "alt": "A doctor checks the youngest"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+                  "alt": "A consultation at the camp"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Relief in Hard Times",
+          "line": "Survival kits through the 2019 floods, and meals and grain through the 2020 lockdown.",
+          "subs": [
+            {
+              "name": "Flood Relief, Belagavi District",
+              "sub": "August 2019",
+              "note": "Kits for six villages, and help for 262 families to rebuild their homes.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/flood-village-7a76285185.jpg",
+                  "alt": "Relief reaches a flood-hit village"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-kit-0d414a6d24.jpg",
+                  "alt": "A relief kit reaches an elder"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-sacks-becd5c0528.jpg",
+                  "alt": "Kits ready for families"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "Lockdown Relief, Bengaluru",
+              "sub": "April to May 2020",
+              "note": "With 15 fellow organisations, 7,77,534 meals and 2,795 grain kits reached families across the city.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/relief-2-49989475ec.jpg",
+                  "alt": "A meal at the doorstep"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kits-5e305c02a5.jpg",
+                  "alt": "Grain kits for families"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-1-96a1f128d8.jpg",
+                  "alt": "Food packets for families"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-3-4bf1060ab0.jpg",
+                  "alt": "Volunteers in the neighbourhood"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kitchen-74ed48aaa2.jpg",
+                  "alt": "Meals being prepared"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Education Support",
+          "line": "Books and stationery for 500 students, and support for children through their schooling.",
+          "subs": [
+            {
+              "name": "Books and Stationery, Yarnal Schools",
+              "sub": "2019",
+              "note": "Books and stationery handed to every child in three village schools.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/books-yarnal-2-5516529662.jpg",
+                  "alt": "Books handed over by our team"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-5e14cdb0f0.jpg",
+                  "alt": "Schoolchildren with their new books"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-3-ef5ce4432f.jpg",
+                  "alt": "Distribution at a village school"
+                },
+                {
+                  "src": "/images/uploads/2026/education-5abb0f2e2a.jpg",
+                  "alt": "Young students and their books"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Samudaya Bhavan, Yarnal",
+          "line": "A community hall, dining hall, kitchen and dharamshala, on land given by three community members.",
+          "subs": [
+            {
+              "name": "Construction",
+              "sub": "",
+              "note": "The Bhavan rising on land given by the community.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+                  "alt": "The Bhavan under construction"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "The Bhavan Today",
+              "sub": "",
+              "note": "Ready for the village's gatherings, discourses and guests.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+                  "alt": "The Samudaya Bhavan, Yarnal"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Teachers' Resting Space, Hosur",
+          "line": "An old building turned into 14 rooms where the teachers of two schools can rest.",
+          "subs": [
+            {
+              "name": "Renovation",
+              "sub": "",
+              "note": "The old building turned into rooms.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/quarters-room-f71901a9b9.jpg",
+                  "alt": "Rooms being partitioned inside"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "The Resting Space Today",
+              "sub": "",
+              "note": "Fourteen rooms where teachers can rest.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hosur-1-490947234c.jpg",
+                  "alt": "The teachers' resting space, Hosur"
+                },
+                {
+                  "src": "/images/uploads/2026/hosur-2-c4a72480c1.jpg",
+                  "alt": "The Hosur building"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "Clean Sanitation",
+          "line": "Toilet blocks for schools and villages, and public blocks at Yarnal built with the Zilla Panchayat.",
+          "subs": [
+            {
+              "name": "Public Blocks, Yarnal",
+              "sub": "",
+              "note": "Built with the Zilla Panchayat, on land given by the Mandir Committee.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sanitation-1-75d17fbcce.jpg",
+                  "alt": "Public sanitation block, Yarnal"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "School Toilet Blocks",
+              "sub": "",
+              "note": "Clean, safe sanitation for children.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/toilet-block-b5cae1225f.jpg",
+                  "alt": "A new toilet block"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "name": "श्रवणबेलगोल",
+          "line": "बाहुबली प्राकृत भवन में हमारा सबसे बड़ा ताड़पत्र प्रयास: 2,695 ग्रंथ, पत्ती दर पत्ती देखभाल जुलाई 2025 से।",
+          "subs": [
+            {
+              "name": "प्रयोगशाला का उद्घाटन",
+              "sub": "जुलाई 2025",
+              "note": "जब हमारा श्रवणबेलगोला प्रयोगशाला ने अपने द्वार खोले।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+                  "alt": "श्रावणबेलगोल में उद्घाटन"
+                },
+                {
+                  "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+                  "alt": "ताड़पत्र ग्रंथ प्रारम्भ में रखे गए"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "आदरणीय स्वामियों और मेहमानों के दौरे",
+              "sub": "2025 से 2026",
+              "note": "काम को देखने आए पूज्य स्वामीजी और अतिथि।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+                  "alt": "स्वामीजी प्रयोगशाला का दौरा करते हैं"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "न्यासी यात्रा",
+              "sub": "",
+              "note": "हमारे न्यासी प्रयोगशाला में, संरक्षकों के बगल में।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+                  "alt": "श्री अशोक पाटनी प्रयोगशाला में"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "कार्यस्थल पर प्रयोगशाला",
+              "sub": "",
+              "note": "सफाई, मरम्मत और अभिलेखन, एक ताड़पत्र में एक बार।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+                  "alt": "संरक्षक कार्य में"
+                },
+                {
+                  "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+                  "alt": "जापानी टिश्यू से ताड़पत्र की मरम्मत"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+                  "alt": "ताड़पत्र की सफ़ाई, पंक्ति दर पंक्ति"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+                  "alt": "ताड़पत्र की सतह सफ़ाई"
+                },
+                {
+                  "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+                  "alt": "बहुबली प्राकृत भवन में प्रयोगशाला"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "पांडुलिपि संरक्षण",
+          "line": "हमारी प्रयोगशालाएँ, स्थल-दर-स्थल।",
+          "subs": [
+            {
+              "name": "गुरुकुल आश्रम संग्रह",
+              "sub": "अक्टूबर 2024 से अगस्त 2025",
+              "note": "221 पांडुलिपियाँ और अभिलेखीय पुस्तकें, स्वस्थ की गईं।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/karanja-ashram-dd932ee415.jpg",
+                  "alt": "श्री महावीर ब्रह्मचर्याश्रम, जैन गुरुकुल"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-damaged-e205835044.jpg",
+                  "alt": "संरक्षण से पहले एक पत्र"
+                },
+                {
+                  "src": "/images/uploads/2026/treatment-bath-63b3d31fb8.jpg",
+                  "alt": "उपचार में पत्र"
+                },
+                {
+                  "src": "/images/uploads/2026/repair-tear-5fdf614e9f.jpg",
+                  "alt": "बारीक कागज़ से फाड़ को ठीक करना"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "बालत्कार गण मंदिर संग्रह",
+              "sub": "2025 से 2026",
+              "note": "940 पांडुलिपियाँ और 76,761 पत्र, उनके रंगीन पृष्ठों के अंतिम देखभाल में।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/painted-folio-fe646d3eec.jpg",
+                  "alt": "संग्रह में एक चित्रित मोटिफ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "कारंजा लाड",
+              "sub": "गुरुकुल आश्रम, बलात्कारगण मंदिर, सेनगण मंदिर · 2024 से",
+              "note": "नगर के चार ऐतिहासिक ग्रंथ-भंडारों में से दो का संरक्षण पूरा हुआ; अब सेनगण मंदिर के संग्रह की बारी है।",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/team-karanja.jpg",
+                  "alt": "कारंजा लाड में हमारा संरक्षण दल"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "प्रयोगशाला में कार्य",
+                  "caption": "अपनी-अपनी मेज़ पर संरक्षक, हर एक किसी पांडुलिपि पर कार्य करते हुए।",
+                  "url": "/videos/gallery/the-lab-at-work.mp4",
+                  "poster": "/videos/gallery/the-lab-at-work.jpg",
+                  "duration": "0:41",
+                  "captions": ""
+                },
+                {
+                  "title": "संरक्षण प्रयोगशाला में आगमन",
+                  "caption": "णमोकार मंत्र का पाठ करते हुए संरक्षण प्रयोगशाला में प्रवेश करते आगंतुक।",
+                  "url": "/videos/gallery/arriving-at-the-lab.mp4",
+                  "poster": "/videos/gallery/arriving-at-the-lab.jpg",
+                  "duration": "2:18",
+                  "captions": ""
+                },
+                {
+                  "title": "आगंतुकों के एक दल से",
+                  "caption": "कारंजा लाड में रिकॉर्ड किया गया, जहाँ फ़ाउंडेशन का संरक्षण कार्य चल रहा है।",
+                  "url": "/videos/voices/karanja-visit.mp4",
+                  "poster": "/videos/voices/karanja-visit.jpg",
+                  "duration": "1:46",
+                  "captions": "/videos/voices/karanja-visit"
+                },
+                {
+                  "title": "प्रयोगशाला में एक वार्ता",
+                  "caption": "हिन्दी में: प्रयोगशाला में पहुँचने पर पांडुलिपि की जाँच कैसे होती है, और कीड़े या फफूँद लगी हो तो उसका उपचार कैसे किया जाता है।",
+                  "url": "/videos/gallery/talk-in-the-lab.mp4",
+                  "poster": "/videos/gallery/talk-in-the-lab.jpg",
+                  "duration": "1:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "आगमन और आशीर्वाद",
+              "sub": "हमारी प्रयोगशालाओं में",
+              "note": "पूज्य मुनि, स्वामीजी और आगंतुक, जो इस कार्य को आशीर्वाद देने आए।",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/munis-lab.jpg",
+                  "alt": "हमारी प्रयोगशाला में पूज्य मुनि"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "मुनि श्री 108 सुब्रत सागर जी महाराज का आशीर्वाद",
+                  "caption": "आशीर्वचन, कारंजा में रिकॉर्ड किया गया",
+                  "url": "/videos/voices/maharaj-ji.mp4",
+                  "poster": "/videos/voices/maharaj-ji.jpg",
+                  "duration": "1:24",
+                  "captions": "/videos/voices/maharaj-ji"
+                },
+                {
+                  "title": "पांडुलिपियों के पास पूजा",
+                  "caption": "संरक्षण प्रयोगशाला में पांडुलिपियों के एक गट्ठर के चारों ओर पूजा, उसके बाद मराठी में एक छोटा संबोधन।",
+                  "url": "/videos/gallery/puja-in-the-lab.mp4",
+                  "poster": "/videos/gallery/puja-in-the-lab.jpg",
+                  "duration": "1:18",
+                  "captions": ""
+                },
+                {
+                  "title": "प्रयोगशाला में मुनियों का आगमन",
+                  "caption": "एक संरक्षक जैन मुनियों को ताड़पत्र पांडुलिपियों का एक गट्ठर दिखाते हैं, और मुनि ध्यान से देखते हैं।",
+                  "url": "/videos/gallery/munis-visit-the-lab.mp4",
+                  "poster": "/videos/gallery/munis-visit-the-lab.jpg",
+                  "duration": "0:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "पांडुलिपि का उपचार कैसे होता है",
+              "sub": "हमारी प्रयोगशालाओं में, चरण-दर-चरण",
+              "note": "संरक्षण की मेज़ पर होने वाले कार्य की छोटी फ़िल्में, क्षतिग्रस्त पृष्ठों से लेकर तैयार पत्रों तक।",
+              "photos": [],
+              "videos": [
+                {
+                  "title": "उपचार से पहले, क्षतिग्रस्त पृष्ठ",
+                  "caption": "फटे और टूटे किनारों वाले कागज़ी पांडुलिपि के पृष्ठ, संरक्षण से पहले सजाकर रखे गए।",
+                  "url": "/videos/gallery/damaged-pages-before-treatment.mp4",
+                  "poster": "/videos/gallery/damaged-pages-before-treatment.jpg",
+                  "duration": "1:09",
+                  "captions": ""
+                },
+                {
+                  "title": "एक अभिलेखीय पुस्तक के पृष्ठ अलग करना",
+                  "caption": "संरक्षक देवनागरी में छपी एक पुस्तक के पृष्ठ एक-एक करके उठाते और साफ़ करते हैं।",
+                  "url": "/videos/gallery/book-pages-separated.mp4",
+                  "poster": "/videos/gallery/book-pages-separated.jpg",
+                  "duration": "1:07",
+                  "captions": ""
+                },
+                {
+                  "title": "पृष्ठ की सूखी सफ़ाई",
+                  "caption": "अभिलेखीय पुस्तक AB-017 का एक पृष्ठ, मुलायम ब्रश और एयर ब्लोअर से साफ़ किया गया।",
+                  "url": "/videos/gallery/dry-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/dry-cleaning-a-page.jpg",
+                  "duration": "0:27",
+                  "captions": ""
+                },
+                {
+                  "title": "एक लंबे पत्र की ब्रश से सफ़ाई",
+                  "caption": "चित्रित किनारी वाले एक लंबे कागज़ी पत्र पर चलता मुलायम ब्रश।",
+                  "url": "/videos/gallery/brushing-a-long-folio.mp4",
+                  "poster": "/videos/gallery/brushing-a-long-folio.jpg",
+                  "duration": "0:16",
+                  "captions": ""
+                },
+                {
+                  "title": "रुई के फाहे से दाग़ की सफ़ाई",
+                  "caption": "कागज़ी पांडुलिपि के पृष्ठ के, पानी से दाग़दार हुए किनारे पर चलाया जाता रुई का फाहा।",
+                  "url": "/videos/gallery/swab-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/swab-cleaning-a-page.jpg",
+                  "duration": "1:08",
+                  "captions": ""
+                },
+                {
+                  "title": "विलायक से सफ़ाई और सेलोटेप हटाना",
+                  "caption": "विलायक, रुई के फाहों, चिमटी और स्कैल्पल की मदद से ताड़पत्र PL/598 से पुराना सेलोटेप हटाया जाता है।",
+                  "url": "/videos/gallery/cellotape-removal-palm-leaf.mp4",
+                  "poster": "/videos/gallery/cellotape-removal-palm-leaf.jpg",
+                  "duration": "3:26",
+                  "captions": ""
+                },
+                {
+                  "title": "कागज़ी पृष्ठ की धुलाई",
+                  "caption": "पानी के एक उथले टब में धोया जाता कागज़ी पांडुलिपि का पृष्ठ।",
+                  "url": "/videos/gallery/washing-a-paper-page.mp4",
+                  "poster": "/videos/gallery/washing-a-paper-page.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                },
+                {
+                  "title": "पृष्ठों पर लेई लगाना",
+                  "caption": "एक पतली शीट के नीचे रखे कागज़ी पृष्ठ, जिन पर ब्रश से लेई लगाई जाती है।",
+                  "url": "/videos/gallery/brushing-paste-over-pages.mp4",
+                  "poster": "/videos/gallery/brushing-paste-over-pages.jpg",
+                  "duration": "0:31",
+                  "captions": ""
+                },
+                {
+                  "title": "बोर्ड को नाप से काटना",
+                  "caption": "प्रयोगशाला में बोर्ड कटर पर नाप से काटी जाती बोर्ड की एक पट्टी।",
+                  "url": "/videos/gallery/cutting-archival-board.mp4",
+                  "poster": "/videos/gallery/cutting-archival-board.jpg",
+                  "duration": "0:17",
+                  "captions": ""
+                },
+                {
+                  "title": "एक सचित्र पांडुलिपि, पत्र-दर-पत्र",
+                  "caption": "एक सचित्र कागज़ी पांडुलिपि के चित्रित पत्र, एक-एक करके पलटे जाते हुए।",
+                  "url": "/videos/gallery/illustrated-manuscript.mp4",
+                  "poster": "/videos/gallery/illustrated-manuscript.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "कुंभोज",
+          "line": "कुंभोज बहुबली, कोल्हापुर में हमारा पहला प्रयोगशाला, जहाँ 1,399 पांडुलिपियाँ और अभिलेखीय पुस्तकें पुनः स्वस्थ की गईं।",
+          "subs": [
+            {
+              "name": "कार्य में प्रयोगशाला",
+              "sub": "2022 से 2024",
+              "note": "पेपर और ताड़पत्र पत्र, हाथ से साफ़ और मरम्मत किए गए।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+                  "alt": "संरक्षक कार्य में"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+                  "alt": "पत्र की सफ़ाई"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+                  "alt": "संरक्षण के बाद पत्र"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "दर्शन और आशीर्वाद",
+              "sub": "2022 से 2024",
+              "note": "संरक्षण तालिका पर अतिथि।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+                  "alt": "संरक्षण टेबल पर आगंतुक"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "समाप्ति और हस्तांतरण",
+              "sub": "सितंबर 2024",
+              "note": "संग्रह, अभिलेखीय बक्सों में सुरक्षित, अपने संरक्षकों के साथ वापस।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+                  "alt": "अभिलेखीय बक्सों में संरक्षित ग्रंथ"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+                  "alt": "संरक्षित ग्रंथ अपने आवरण में"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+                  "alt": "कुम्भोज बहुबली"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "सामुदायिक सेवाएँ",
+          "line": "स्वास्थ्य, शिक्षा और राहत, जहाँ भी आवश्यकता पड़ी।",
+          "subs": [
+            {
+              "name": "हृदय जांच और रक्तदान, बेंगलुरु",
+              "sub": "17 अप्रैल 2019",
+              "note": "178 हृदय स्क्रीनिंग और 78 रक्त इकाइयाँ, महावीर जयंती पर।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+                  "alt": "रक्तदान, बेंगलुरु"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "दादागडापुरा, ಮಂಡ्य",
+              "sub": "30 जून 2019",
+              "note": "1,100 लोगों की एक ही दिन में देखभाल की गई।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+                  "alt": "शिबिर में बच्चे"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+                  "alt": "मंड्या शिविर"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "यार्नाल, बेलगावी",
+              "sub": "11 जुलाई 2019",
+              "note": "1,800 लोगों की देखभाल की गई, और 78 मोतियाबिंद सर्जरी मुफ्त में दी गईं।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+                  "alt": "हमारी शिविर टीम"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "कैंपों पर",
+              "sub": "2019",
+              "note": "डॉक्टर और परिवार, आमने‑सामने।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+                  "alt": "एक डॉक्टर सबसे छोटे की जाँच करता है"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+                  "alt": "कैंप में परामर्श"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "कठिन समय में राहत",
+          "line": "2019 के बाढ़ में जीवनरक्षक किट, और 2020 के लॉकडाउन में भोजन व अनाज।",
+          "subs": [
+            {
+              "name": "बाढ़ राहत, बेलगावी जिला",
+              "sub": "अगस्त 2019",
+              "note": "छह गांवों के लिए किट, और 262 परिवारों की मदद उनके घरों को पुनर्निर्माण करने में।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/flood-village-7a76285185.jpg",
+                  "alt": "बाढ़‑पीड़ित गाँव में राहत पहुँचती है"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-kit-0d414a6d24.jpg",
+                  "alt": "एक राहत किट बुजुर्ग तक पहुँचती है"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-sacks-becd5c0528.jpg",
+                  "alt": "परिवारों के लिए किट तैयार हैं"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "लॉकडाउन राहत, बेंगलुरु",
+              "sub": "अप्रैल से मई 2020",
+              "note": "15 साथी संगठनों, 7,77,534 भोजन और 2,795 अनाज किट्स ने शहर भर में परिवारों तक पहुँचाया।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/relief-2-49989475ec.jpg",
+                  "alt": "दरवाज़े पर भोजन"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kits-5e305c02a5.jpg",
+                  "alt": "परिवारों के लिए अनाज किट"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-1-96a1f128d8.jpg",
+                  "alt": "परिवारों के लिए भोजन पैकेट"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-3-4bf1060ab0.jpg",
+                  "alt": "पड़ोस में स्वयंसेवक"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kitchen-74ed48aaa2.jpg",
+                  "alt": "भोजन तैयार हो रहा है"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "शिक्षा समर्थन",
+          "line": "500 छात्रों के लिए किताबें और स्टेशनरी, और उनके स्कूलिंग के माध्यम से बच्चों को समर्थन।",
+          "subs": [
+            {
+              "name": "पुस्तकें और स्टेशनरी, यार्नाल स्कूल्स",
+              "sub": "2019",
+              "note": "तीन गाँव के स्कूलों में हर बच्चे को किताबें और स्टेशनरी दी जाती हैं।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/books-yarnal-2-5516529662.jpg",
+                  "alt": "हमारी टीम द्वारा सौंपे गए पुस्तकें"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-5e14cdb0f0.jpg",
+                  "alt": "स्कूल के बच्चों के साथ उनकी नई किताबें"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-3-ef5ce4432f.jpg",
+                  "alt": "गाँव के स्कूल में वितरण"
+                },
+                {
+                  "src": "/images/uploads/2026/education-5abb0f2e2a.jpg",
+                  "alt": "युवा छात्र और उनकी पुस्तकें"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ग्रामीण अवसंरचना",
+          "line": "गाँवों के साथ मिलकर बनाए गए स्थान, उन्हीं के अनुरोध पर।",
+          "subs": [
+            {
+              "name": "निर्माण",
+              "sub": "",
+              "note": "समुदाय द्वारा दी गई भूमि पर उभरता भवन।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+                  "alt": "निर्माणाधीन भवन"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "समुदाय भवन, यरनाल",
+              "sub": "यरनाल, बेलगावी ज़िला",
+              "note": "सामुदायिक हॉल, भोजन कक्ष, रसोई और धर्मशाला, समुदाय के सदस्यों द्वारा दी गई भूमि पर।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+                  "alt": "समुदाय भवन, यरनाल"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "शिक्षकों का विश्राम स्थल, होसुर",
+          "line": "एक पुरानी इमारत को 14 कमरों में बदल दिया गया जहाँ दो स्कूलों के शिक्षक विश्राम कर सकते हैं।",
+          "subs": [
+            {
+              "name": "नवीनीकरण",
+              "sub": "",
+              "note": "पुरानी इमारत को कमरों में बदल दिया गया।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/quarters-room-f71901a9b9.jpg",
+                  "alt": "अंदर कमरों को विभाजित किया जा रहा है"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "आज का विश्राम स्थान",
+              "sub": "",
+              "note": "शिक्षकों के विश्राम के लिए चौदह कमरे।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hosur-1-490947234c.jpg",
+                  "alt": "शिक्षकों का विश्राम स्थल, होसुर"
+                },
+                {
+                  "src": "/images/uploads/2026/hosur-2-c4a72480c1.jpg",
+                  "alt": "होसूर बिल्डिंग"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "स्वच्छ स्वच्छता",
+          "line": "स्कूलों और गांवों के लिए टॉयलेट ब्लॉक्स, तथा यारनाल में ज़िला पंचायत द्वारा निर्मित सार्वजनिक ब्लॉक्स।",
+          "subs": [
+            {
+              "name": "सार्वजनिक ब्लॉक्स, यार्नाल",
+              "sub": "",
+              "note": "ज़िला पंचायत के साथ निर्मित, मंदिर समिति द्वारा दी गई भूमि पर।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sanitation-1-75d17fbcce.jpg",
+                  "alt": "सार्वजनिक स्वच्छता ब्लॉक, Yarnal"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "स्कूल टॉयलेट ब्लॉक्स",
+              "sub": "",
+              "note": "बच्चों के लिए स्वच्छ, सुरक्षित स्वच्छता।",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/toilet-block-b5cae1225f.jpg",
+                  "alt": "एक नया शौचालय ब्लॉक"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "name": "ಶ್ರವಣಬೆಲಗೋಲ",
+          "line": "ಬಾಹುಬಲಿ ಪ್ರಾಕೃತ ಭವನದಲ್ಲಿ ನಮ್ಮ ಅತಿ ದೊಡ್ಡ ತಾಳೆಗರಿ ಪ್ರಯತ್ನ: 2,695 ಗ್ರಂಥ, ಎಲೆ ಎಲೆ ಸಂರಕ್ಷಣೆ ಜುಲೈ 2025ರಿಂದ.",
+          "subs": [
+            {
+              "name": "ಲ್ಯಾಬೊರೇಟರಿಯ ಉದ್ಘಾಟನೆ",
+              "sub": "ಜುಲೈ 2025",
+              "note": "ಶ್ರವಣಬೆಲಗೋಳ ಪ್ರಯೋಗಶಾಲೆ ತನ್ನ ಬಾಗಿಲುಗಳನ್ನು ತೆರೆಯಿದ ದಿನ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+                  "alt": "ಶ್ರಾವಣಬೆಲಗೋಲದಲ್ಲಿ ಉದ್ಘಾಟನೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+                  "alt": "ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು ಆರಂಭದಲ್ಲಿ ಇಡಲಾಗಿದೆ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಆದರಣೀಯ ಸ್ವಾಮಿಗಳ ಮತ್ತು ಅತಿಥಿಗಳ ಭೇಟಿ",
+              "sub": "2025 ರಿಂದ 2026",
+              "note": "ಕೆಲಸವನ್ನು ನೋಡುವುದಕ್ಕಾಗಿ ಬಂದ ಪೂಜ್ಯ ಸ್ವಾಮೀಜಿ ಮತ್ತು ಅತಿಥಿಗಳು.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+                  "alt": "ಸ್ವಾಮೀಜಿ ಪ್ರಯೋಗಶಾಲೆಗೆ ಭೇಟಿ ನೀಡುತ್ತಾರೆ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಟ್ರಸ್ಟಿ ಭೇಟಿ",
+              "sub": "",
+              "note": "ನಮ್ಮ ಟ್ರಸ್ಟಿಗಳು ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ, ಸಂರಕ್ಷಕರ ಪಕ್ಕದಲ್ಲಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+                  "alt": "ಶ್ರೀ ಅಶೋಕ್ ಪಾಟ್ನಿ ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಕೆಲಸದ ಸ್ಥಳದಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ",
+              "sub": "",
+              "note": "ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ದುರಸ್ತಿಗೊಳಿಸುವುದು ಮತ್ತು ದಾಖಲಿಸುವುದು, ಒಂದು ತಾಳೆಗರಿಯಲ್ಲಿ ಒಂದೇ ಬಾರಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+                  "alt": "ರಕ್ಷಕರು ಕೆಲಸದಲ್ಲಿ"
+                },
+                {
+                  "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+                  "alt": "ಜಪಾನಿ ಟಿಶ್ಯೂ ಬಳಸಿ ತಾಳೆಗರಿ ಮರುಸೇರಿಸುವುದು"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+                  "alt": "ತಾಳೆಗರಿ ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ಸಾಲು ಪ್ರತಿ ಸಾಲು"
+                },
+                {
+                  "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+                  "alt": "ತಾಳೆಗರಿಯ ಮೇಲ್ಮೈ ಸ್ವಚ್ಛತೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+                  "alt": "ಬಹುಬಲಿ ಪ್ರಾಕೃತ ಭವನದಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಹಸ್ತಪ್ರತಿ ಸಂರಕ್ಷಣೆ",
+          "line": "ನಮ್ಮ ಪ್ರಯೋಗಾಲಯಗಳು, ಸ್ಥಳದಿಂದ ಸ್ಥಳಕ್ಕೆ.",
+          "subs": [
+            {
+              "name": "ಗುರುಕುಲ ಆಶ್ರಮ ಸಂಗ್ರಹ",
+              "sub": "ಅಕ್ಟೋಬರ್ 2024 ರಿಂದ ಆಗಸ್ಟ್ 2025",
+              "note": "221 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು, ಆರೋಗ್ಯಕ್ಕೆ ಮರಳಿ ತಂದವು.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/karanja-ashram-dd932ee415.jpg",
+                  "alt": "ಶ್ರೀ ಮಹಾವೀರ್ ಬ್ರಹ್ಮಚರ್ಯಾಶ್ರಮ, ಜೈನ ಗುರುಕುಲ್"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-damaged-e205835044.jpg",
+                  "alt": "ಸಂರಕ್ಷಣೆಗೆ ಮುನ್ನ ಒಂದು ಪತ್ರ"
+                },
+                {
+                  "src": "/images/uploads/2026/treatment-bath-63b3d31fb8.jpg",
+                  "alt": "ಚಿಕಿತ್ಸೆಯಲ್ಲಿ ಪತ್ರ"
+                },
+                {
+                  "src": "/images/uploads/2026/repair-tear-5fdf614e9f.jpg",
+                  "alt": "ಸೂಕ್ಷ್ಮ ಕಾಗದದಿಂದ ಕಿತ್ತುಕೊಂಡನ್ನು ಸರಿಪಡಿಸುವುದು"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಬಾಲತ್ಕರ್ ಗಣ ಮಂದಿರ ಸಂಗ್ರಹ",
+              "sub": "2025 ರಿಂದ 2026",
+              "note": "940 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು 76,761 ಪತ್ರಗಳು, ಅವುಗಳ ಬಣ್ಣಿಸಿದ ಪುಟಗಳ ಅಂತಿಮ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/painted-folio-fe646d3eec.jpg",
+                  "alt": "ಸಂಗ್ರಹದಲ್ಲಿ ಚಿತ್ರಿತ ಮಾದರಿ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಕಾರಂಜಾ ಲಾಡ್",
+              "sub": "ಗುರುಕುಲ ಆಶ್ರಮ, ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಸೇನಗಣ ಮಂದಿರ · 2024ರಿಂದ",
+              "note": "ಪಟ್ಟಣದ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಗ್ರಂಥ ಭಂಡಾರಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆ ಪೂರ್ಣಗೊಂಡಿದೆ; ಮುಂದಿನದು ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹ.",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/team-karanja.jpg",
+                  "alt": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಮ್ಮ ಸಂರಕ್ಷಣಾ ತಂಡ"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಕೆಲಸ",
+                  "caption": "ತಮ್ಮ ತಮ್ಮ ಮೇಜುಗಳ ಬಳಿ ಸಂರಕ್ಷಕರು, ಪ್ರತಿಯೊಬ್ಬರೂ ಒಂದು ಹಸ್ತಪ್ರತಿಯ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಾ.",
+                  "url": "/videos/gallery/the-lab-at-work.mp4",
+                  "poster": "/videos/gallery/the-lab-at-work.jpg",
+                  "duration": "0:41",
+                  "captions": ""
+                },
+                {
+                  "title": "ಸಂರಕ್ಷಣಾ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಆಗಮನ",
+                  "caption": "ಣಮೋಕಾರ ಮಂತ್ರವನ್ನು ಪಠಿಸುತ್ತಾ ಸಂರಕ್ಷಣಾ ಪ್ರಯೋಗಾಲಯದೊಳಗೆ ಬರುತ್ತಿರುವ ಸಂದರ್ಶಕರು.",
+                  "url": "/videos/gallery/arriving-at-the-lab.mp4",
+                  "poster": "/videos/gallery/arriving-at-the-lab.jpg",
+                  "duration": "2:18",
+                  "captions": ""
+                },
+                {
+                  "title": "ಸಂದರ್ಶಕರ ತಂಡವೊಂದಕ್ಕೆ",
+                  "caption": "ಫೌಂಡೇಶನ್‌ನ ಸಂರಕ್ಷಣಾ ಕಾರ್ಯ ನಡೆಯುತ್ತಿರುವ ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ಧ್ವನಿಮುದ್ರಿಸಲಾಗಿದೆ.",
+                  "url": "/videos/voices/karanja-visit.mp4",
+                  "poster": "/videos/voices/karanja-visit.jpg",
+                  "duration": "1:46",
+                  "captions": "/videos/voices/karanja-visit"
+                },
+                {
+                  "title": "ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಒಂದು ಮಾತು",
+                  "caption": "ಹಿಂದಿಯಲ್ಲಿ: ಹಸ್ತಪ್ರತಿ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಬಂದಾಗ ಅದನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ಕೀಟ ಅಥವಾ ಶಿಲೀಂಧ್ರ ತಗುಲಿದ್ದರೆ ಹೇಗೆ ಉಪಚರಿಸಲಾಗುತ್ತದೆ.",
+                  "url": "/videos/gallery/talk-in-the-lab.mp4",
+                  "poster": "/videos/gallery/talk-in-the-lab.jpg",
+                  "duration": "1:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "ಭೇಟಿಗಳು ಮತ್ತು ಆಶೀರ್ವಾದ",
+              "sub": "ನಮ್ಮ ಪ್ರಯೋಗಾಲಯಗಳಲ್ಲಿ",
+              "note": "ಈ ಕೆಲಸವನ್ನು ಆಶೀರ್ವದಿಸಲು ಬಂದ ಪೂಜ್ಯ ಮುನಿಗಳು, ಸ್ವಾಮೀಜಿಗಳು ಮತ್ತು ಸಂದರ್ಶಕರು.",
+              "photos": [
+                {
+                  "src": "/images/pages/gallery/munis-lab.jpg",
+                  "alt": "ನಮ್ಮ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪೂಜ್ಯ ಮುನಿಗಳು"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "ಮುನಿ ಶ್ರೀ 108 ಸುಬ್ರತ ಸಾಗರಜೀ ಮಹಾರಾಜರ ಆಶೀರ್ವಾದ",
+                  "caption": "ಆಶೀರ್ವಚನ, ಕಾರಂಜಾದಲ್ಲಿ ಧ್ವನಿಮುದ್ರಿಸಲಾಗಿದೆ",
+                  "url": "/videos/voices/maharaj-ji.mp4",
+                  "poster": "/videos/voices/maharaj-ji.jpg",
+                  "duration": "1:24",
+                  "captions": "/videos/voices/maharaj-ji"
+                },
+                {
+                  "title": "ಹಸ್ತಪ್ರತಿಗಳ ಬಳಿ ಪೂಜೆ",
+                  "caption": "ಸಂರಕ್ಷಣಾ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಹಸ್ತಪ್ರತಿಗಳ ಕಟ್ಟಿನ ಸುತ್ತ ಪೂಜೆ, ನಂತರ ಮರಾಠಿಯಲ್ಲಿ ಒಂದು ಕಿರು ಭಾಷಣ.",
+                  "url": "/videos/gallery/puja-in-the-lab.mp4",
+                  "poster": "/videos/gallery/puja-in-the-lab.jpg",
+                  "duration": "1:18",
+                  "captions": ""
+                },
+                {
+                  "title": "ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಮುನಿಗಳ ಭೇಟಿ",
+                  "caption": "ಸಂರಕ್ಷಕರೊಬ್ಬರು ತಾಳೆಗರಿ ಹಸ್ತಪ್ರತಿಗಳ ಕಟ್ಟನ್ನು ತೋರಿಸುವಾಗ ಗಮನಿಸುತ್ತಿರುವ ಜೈನ ಮುನಿಗಳು.",
+                  "url": "/videos/gallery/munis-visit-the-lab.mp4",
+                  "poster": "/videos/gallery/munis-visit-the-lab.jpg",
+                  "duration": "0:28",
+                  "captions": ""
+                }
+              ]
+            },
+            {
+              "name": "ಹಸ್ತಪ್ರತಿಯನ್ನು ಹೇಗೆ ಉಪಚರಿಸಲಾಗುತ್ತದೆ",
+              "sub": "ನಮ್ಮ ಪ್ರಯೋಗಾಲಯಗಳಲ್ಲಿ, ಹಂತ ಹಂತವಾಗಿ",
+              "note": "ಸಂರಕ್ಷಣಾ ಮೇಜಿನ ಮೇಲಿನ ಕೆಲಸದ ಕಿರುಚಿತ್ರಗಳು, ಹಾನಿಗೊಂಡ ಪುಟಗಳಿಂದ ಸಿದ್ಧವಾದ ಪತ್ರಗಳವರೆಗೆ.",
+              "photos": [],
+              "videos": [
+                {
+                  "title": "ಉಪಚಾರಕ್ಕೆ ಮೊದಲು, ಹಾನಿಗೊಂಡ ಪುಟಗಳು",
+                  "caption": "ಹರಿದ ಮತ್ತು ಕಳೆದುಹೋದ ಅಂಚುಗಳಿರುವ ಕಾಗದದ ಹಸ್ತಪ್ರತಿಯ ಪುಟಗಳು, ಸಂರಕ್ಷಣೆಗೆ ಮೊದಲು ಜೋಡಿಸಿಟ್ಟಿರುವುದು.",
+                  "url": "/videos/gallery/damaged-pages-before-treatment.mp4",
+                  "poster": "/videos/gallery/damaged-pages-before-treatment.jpg",
+                  "duration": "1:09",
+                  "captions": ""
+                },
+                {
+                  "title": "ಹಳೆಯ ದಾಖಲೆ ಪುಸ್ತಕದ ಪುಟಗಳನ್ನು ಬೇರ್ಪಡಿಸುವುದು",
+                  "caption": "ದೇವನಾಗರಿಯಲ್ಲಿ ಮುದ್ರಿತ ಪುಸ್ತಕದ ಪುಟಗಳನ್ನು ಸಂರಕ್ಷಕರು ಒಂದೊಂದಾಗಿ ಎತ್ತಿ ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತಾರೆ.",
+                  "url": "/videos/gallery/book-pages-separated.mp4",
+                  "poster": "/videos/gallery/book-pages-separated.jpg",
+                  "duration": "1:07",
+                  "captions": ""
+                },
+                {
+                  "title": "ಪುಟದ ಒಣ ಶುಚಿಗೊಳಿಸುವಿಕೆ",
+                  "caption": "ದಾಖಲೆ ಪುಸ್ತಕ AB-017ರ ಒಂದು ಪುಟ, ಮೃದುವಾದ ಬ್ರಷ್ ಮತ್ತು ಏರ್ ಬ್ಲೋವರ್‌ನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಲಾಗಿದೆ.",
+                  "url": "/videos/gallery/dry-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/dry-cleaning-a-page.jpg",
+                  "duration": "0:27",
+                  "captions": ""
+                },
+                {
+                  "title": "ಉದ್ದನೆಯ ಪತ್ರವನ್ನು ಬ್ರಷ್‌ನಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸುವುದು",
+                  "caption": "ಚಿತ್ರಿತ ಅಂಚಿರುವ ಉದ್ದನೆಯ ಕಾಗದದ ಪತ್ರದ ಮೇಲೆ ಮೃದುವಾದ ಬ್ರಷ್ ಆಡಿಸುವುದು.",
+                  "url": "/videos/gallery/brushing-a-long-folio.mp4",
+                  "poster": "/videos/gallery/brushing-a-long-folio.jpg",
+                  "duration": "0:16",
+                  "captions": ""
+                },
+                {
+                  "title": "ಹತ್ತಿಯ ಉಂಡೆಯಿಂದ ಕಲೆ ತೆಗೆಯುವುದು",
+                  "caption": "ಕಾಗದದ ಹಸ್ತಪ್ರತಿಯ ಪುಟದ, ನೀರಿನಿಂದ ಕಲೆಯಾದ ಅಂಚಿನ ಮೇಲೆ ಹತ್ತಿಯ ಉಂಡೆಯನ್ನು ಆಡಿಸುವುದು.",
+                  "url": "/videos/gallery/swab-cleaning-a-page.mp4",
+                  "poster": "/videos/gallery/swab-cleaning-a-page.jpg",
+                  "duration": "1:08",
+                  "captions": ""
+                },
+                {
+                  "title": "ದ್ರಾವಕದಿಂದ ಶುಚಿಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಸೆಲ್ಲೋಟೇಪ್ ತೆಗೆಯುವುದು",
+                  "caption": "ದ್ರಾವಕ, ಹತ್ತಿಯ ಉಂಡೆಗಳು, ಚಿಮುಟ ಮತ್ತು ಸ್ಕಾಲ್ಪೆಲ್ ಬಳಸಿ ತಾಳೆಗರಿ PL/598ರಿಂದ ಹಳೆಯ ಸೆಲ್ಲೋಟೇಪ್ ತೆಗೆಯಲಾಗುತ್ತದೆ.",
+                  "url": "/videos/gallery/cellotape-removal-palm-leaf.mp4",
+                  "poster": "/videos/gallery/cellotape-removal-palm-leaf.jpg",
+                  "duration": "3:26",
+                  "captions": ""
+                },
+                {
+                  "title": "ಕಾಗದದ ಪುಟವನ್ನು ತೊಳೆಯುವುದು",
+                  "caption": "ಆಳವಿಲ್ಲದ ನೀರಿನ ತೊಟ್ಟಿಯಲ್ಲಿ ತೊಳೆಯಲಾಗುತ್ತಿರುವ ಕಾಗದದ ಹಸ್ತಪ್ರತಿಯ ಪುಟ.",
+                  "url": "/videos/gallery/washing-a-paper-page.mp4",
+                  "poster": "/videos/gallery/washing-a-paper-page.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                },
+                {
+                  "title": "ಪುಟಗಳ ಮೇಲೆ ಅಂಟು ಹಚ್ಚುವುದು",
+                  "caption": "ತೆಳುವಾದ ಹಾಳೆಯ ಕೆಳಗೆ ಇಟ್ಟ ಕಾಗದದ ಪುಟಗಳ ಮೇಲೆ ಬ್ರಷ್‌ನಿಂದ ಅಂಟು ಹಚ್ಚಲಾಗುತ್ತದೆ.",
+                  "url": "/videos/gallery/brushing-paste-over-pages.mp4",
+                  "poster": "/videos/gallery/brushing-paste-over-pages.jpg",
+                  "duration": "0:31",
+                  "captions": ""
+                },
+                {
+                  "title": "ಬೋರ್ಡ್ ಅನ್ನು ಅಳತೆಗೆ ಕತ್ತರಿಸುವುದು",
+                  "caption": "ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಬೋರ್ಡ್ ಕಟರ್‌ನಲ್ಲಿ ಅಳತೆಗೆ ಕತ್ತರಿಸಲಾಗುತ್ತಿರುವ ಬೋರ್ಡ್‌ನ ಪಟ್ಟಿ.",
+                  "url": "/videos/gallery/cutting-archival-board.mp4",
+                  "poster": "/videos/gallery/cutting-archival-board.jpg",
+                  "duration": "0:17",
+                  "captions": ""
+                },
+                {
+                  "title": "ಚಿತ್ರಸಹಿತ ಹಸ್ತಪ್ರತಿ, ಪತ್ರ ಪತ್ರವಾಗಿ",
+                  "caption": "ಚಿತ್ರಸಹಿತ ಕಾಗದದ ಹಸ್ತಪ್ರತಿಯ ಚಿತ್ರಿತ ಪತ್ರಗಳನ್ನು ಒಂದೊಂದಾಗಿ ತಿರುಗಿಸುವುದು.",
+                  "url": "/videos/gallery/illustrated-manuscript.mp4",
+                  "poster": "/videos/gallery/illustrated-manuscript.jpg",
+                  "duration": "1:44",
+                  "captions": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ಕುಂಭೋಜ",
+          "line": "ಕುಂಭೋಜ್ ಬಹುಬಲಿ, ಕೊಲ್ಹಾಪುರ್‌ನಲ್ಲಿ ನಮ್ಮ ಮೊದಲ ಪ್ರಯೋಗಾಲಯ, ಅಲ್ಲಿ 1,399 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳನ್ನು ಪುನಃ ಆರೋಗ್ಯಕರವಾಗಿಸಲಾಯಿತು.",
+          "subs": [
+            {
+              "name": "ಕೆಲಸದಲ್ಲಿನ ಪ್ರಯೋಗಶಾಲೆ",
+              "sub": "2022 ರಿಂದ 2024",
+              "note": "ಪೇಪರ್ ಮತ್ತು ತಾಳೆಗರಿ ಪತ್ರಗಳು, ಕೈಯಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮತ್ತು ಸರಿಪಡಿಸಲಾಗಿದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+                  "alt": "ಸಂರಕ್ಷಕ ಕೆಲಸದಲ್ಲಿ"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+                  "alt": "ಪತ್ರದ ಸ್ವಚ್ಛತೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+                  "alt": "ಸಂರಕ್ಷಣೆಯ ನಂತರ ಪತ್ರ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ದರ್ಶನೆ ಮತ್ತು ಆಶೀರ್ವಾದ",
+              "sub": "2022 ರಿಂದ 2024",
+              "note": "ಸಂರಕ್ಷಣಾ ಮೇಜಿನಲ್ಲಿರುವ ಅತಿಥಿಗಳು.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+                  "alt": "ಸಂರಕ್ಷಣಾ ಟೇಬಲ್‌ನಲ್ಲಿ ಭೇಟಿ ದಾರರು"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಹಸ್ತಾಂತರ",
+              "sub": "ಸೆಪ್ಟೆಂಬರ್ 2024",
+              "note": "ಸಂಗ್ರಹ, ಸಂರಕ್ಷಣಾ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಸುರಕ್ಷಿತ, ಅದರ ಸಂರಕ್ಷಕರೊಂದಿಗೆ ಹಿಂತಿರುಗಿದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+                  "alt": "ಅಭಿಲೇಖ ಬಾಕ್ಸ್‌ಗಳಲ್ಲಿ ಸಂರಕ್ಷಿತ ಗ್ರಂಥಗಳು"
+                },
+                {
+                  "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+                  "alt": "ಸಂರಕ್ಷಿತ ಗ್ರಂಥ ಅದರ ಆವರಣದಲ್ಲಿ"
+                },
+                {
+                  "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+                  "alt": "ಕುಂಭೋಜ್ ಬಹುಬಲಿ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಸಮುದಾಯ ಸೇವೆಗಳು",
+          "line": "ಆರೋಗ್ಯ, ಶಿಕ್ಷಣ ಮತ್ತು ಪರಿಹಾರ, ಎಲ್ಲಿ ಅಗತ್ಯ ಬಂದರೂ ಅಲ್ಲಿ.",
+          "subs": [
+            {
+              "name": "ಹೃದಯ ಪರೀಕ್ಷೆ ಮತ್ತು ರಕ್ತ ದಾನ, ಬೆಂಗಳೂರು",
+              "sub": "17 ಏಪ್ರಿಲ್ 2019",
+              "note": "178 ಹೃದಯ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು 78 ರಕ್ತ ಘಟಕಗಳು, ಮಹಾವೀರ ಜಯಂತಿ ದಿನದಲ್ಲಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+                  "alt": "ರಕ್ತದಾನ, ಬೆಂಗಳೂರು"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ದಾದಾಗಡಾಪುರ, ಮಂಡ್ಯ",
+              "sub": "30 ಜೂನ್ 2019",
+              "note": "1,100 ಜನರನ್ನು ಒಂದು ದಿನದಲ್ಲಿ ನೋಡಿಕೊಳ್ಳಲಾಗಿದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+                  "alt": "ಕ್ಯಾಂಪಿನಲ್ಲಿ ಮಕ್ಕಳು"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+                  "alt": "ಮಂಡ್ಯಾ ಶಿಬಿರ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಯಾರ್ನಾಲ್, ಬೆಳಗಾವಿ",
+              "sub": "11 ಜುಲೈ 2019",
+              "note": "1,800 ಜನರಿಗೆ ಆರೈಕೆ ನೀಡಲಾಗಿದೆ, ಮತ್ತು 78 ಕಟರಾಕ್ಟ್ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗಳು ಉಚಿತವಾಗಿ ನೀಡಲಾಗಿದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+                  "alt": "ನಮ್ಮ ಶಿಬಿರ ತಂಡ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಕ್ಯಾಂಪುಗಳಲ್ಲಿ",
+              "sub": "2019",
+              "note": "ಡಾಕ್ಟರ್‌ಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು, ಮುಖಾಮುಖಿಯಾಗಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+                  "alt": "ಒಬ್ಬ ವೈದ್ಯರು ಅತೀ ಚಿಕ್ಕವನನ್ನು ಪರೀಕ್ಷಿಸುತ್ತಾರೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+                  "alt": "ಕ್ಯಾಂಪಿನಲ್ಲಿ ಸಲಹೆ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಕಷ್ಟಕರ ಸಮಯದಲ್ಲಿ ಪರಿಹಾರ",
+          "line": "2019ರ ಪ್ರವಾಹದಲ್ಲಿ ಜೀವಿತರಕ್ಷಣಾ ಕಿಟ್‌ಗಳು, ಮತ್ತು 2020ರ ಲಾಕ್‌ಡೌನ್‌ನಲ್ಲಿ ಊಟ ಮತ್ತು ಧಾನ್ಯಗಳು.",
+          "subs": [
+            {
+              "name": "ಪ್ರವಾಹ ಸಹಾಯ, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ",
+              "sub": "ಆಗಸ್ಟ್ 2019",
+              "note": "ಆರು ಗ್ರಾಮಗಳಿಗಾಗಿ ಕಿಟ್‌ಗಳು, ಮತ್ತು 262 ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಗಳನ್ನು ಮರುನಿರ್ಮಿಸಲು ಸಹಾಯ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/flood-village-7a76285185.jpg",
+                  "alt": "ಮಳೆ ಪ್ರವಾಹದಿಂದ ಪ್ರಭಾವಿತ ಗ್ರಾಮಕ್ಕೆ ಸಹಾಯ ತಲುಪುತ್ತದೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-kit-0d414a6d24.jpg",
+                  "alt": "ಒಂದು ಸಹಾಯ ಕಿಟ್ ವೃದ್ಧರಿಗೆ ತಲುಪುತ್ತದೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/flood-sacks-becd5c0528.jpg",
+                  "alt": "ಕುಟುಂಬಗಳಿಗಾಗಿ ಕಿಟ್‌ಗಳು ಸಿದ್ಧವಾಗಿವೆ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಲಾಕ್‌ಡೌನ್ ರಿಲೀಫ್, ಬೆಂಗಳೂರು",
+              "sub": "ಏಪ್ರಿಲ್ ರಿಂದ ಮೇ 2020",
+              "note": "15 ಸಹಭಾಗಿ ಸಂಸ್ಥೆಗಳು, 7,77,534 ಊಟಗಳು ಮತ್ತು 2,795 ಧಾನ್ಯ ಕಿಟ್‌ಗಳು ನಗರದಲ್ಲಿನ ಕುಟುಂಬಗಳಿಗೆ ತಲುಪಿವೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/relief-2-49989475ec.jpg",
+                  "alt": "ಬಾಗಿಲಿನ ಬಳಿ ಊಟ"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kits-5e305c02a5.jpg",
+                  "alt": "ಕುಟುಂಬಗಳಿಗಾಗಿ ಧಾನ್ಯ ಕಿಟ್‌ಗಳು"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-1-96a1f128d8.jpg",
+                  "alt": "ಕುಟುಂಬಗಳಿಗೆ ಆಹಾರ ಪ್ಯಾಕೆಟ್‌ಗಳು"
+                },
+                {
+                  "src": "/images/uploads/2026/relief-3-4bf1060ab0.jpg",
+                  "alt": "ಪರಿಸರದಲ್ಲಿ ಸ್ವಯಂಸೇವಕರು"
+                },
+                {
+                  "src": "/images/uploads/2026/covid-kitchen-74ed48aaa2.jpg",
+                  "alt": "ಆಹಾರ ತಯಾರಿಸಲಾಗುತ್ತಿದೆ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಶಿಕ್ಷಣ ಬೆಂಬಲ",
+          "line": "500 ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಪುಸ್ತಕಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ, ಮತ್ತು ಅವರ ಶಾಲಾ ಶಿಕ್ಷಣದ ಮೂಲಕ ಮಕ್ಕಳಿಗೆ ಬೆಂಬಲ.",
+          "subs": [
+            {
+              "name": "ಪುಸ್ತಕಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ, ಯಾರ್ನಾಲ್ ಶಾಲೆಗಳು",
+              "sub": "2019",
+              "note": "ಮೂರು ಗ್ರಾಮ ಶಾಲೆಗಳಲ್ಲಿ ಪ್ರತಿ ಮಕ್ಕಳಿಗೆ ಪುಸ್ತಕಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ ನೀಡಲಾಗುತ್ತದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/books-yarnal-2-5516529662.jpg",
+                  "alt": "ನಮ್ಮ ತಂಡದಿಂದ ಹಸ್ತಾಂತರಿಸಲಾದ ಪುಸ್ತಕಗಳು"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-5e14cdb0f0.jpg",
+                  "alt": "ಪಾಠಶಾಲಾ ಮಕ್ಕಳ ಹೊಸ ಪುಸ್ತಕಗಳೊಂದಿಗೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/books-yarnal-3-ef5ce4432f.jpg",
+                  "alt": "ಗ್ರಾಮ ಶಾಲೆಯಲ್ಲಿ ವಿತರಣೆ"
+                },
+                {
+                  "src": "/images/uploads/2026/education-5abb0f2e2a.jpg",
+                  "alt": "ಯುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಅವರ ಪುಸ್ತಕಗಳು"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯ",
+          "line": "ಕೇಳಿಕೊಂಡ ಹಳ್ಳಿಗಳೊಂದಿಗೆ ಸೇರಿ ನಿರ್ಮಿಸಿದ ಸ್ಥಳಗಳು.",
+          "subs": [
+            {
+              "name": "ನಿರ್ಮಾಣ",
+              "sub": "",
+              "note": "ಸಮುದಾಯದಿಂದ ನೀಡಿದ ಜಮೀನಿನಲ್ಲಿ ಉದಯಿಸುತ್ತಿರುವ ಭವನ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+                  "alt": "ನಿರ್ಮಾಣದಲ್ಲಿರುವ ಭವನ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ",
+              "sub": "ಯರನಾಳ, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ",
+              "note": "ಸಮುದಾಯದ ಸದಸ್ಯರು ನೀಡಿದ ಜಮೀನಿನಲ್ಲಿ ಸಮುದಾಯ ಸಭಾಂಗಣ, ಭೋಜನ ಶಾಲೆ, ಅಡುಗೆಮನೆ ಮತ್ತು ಧರ್ಮಶಾಲೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+                  "alt": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೋಸೂರು",
+          "line": "ಒಂದು ಹಳೆಯ ಕಟ್ಟಡವನ್ನು 14 ಕೊಠಡಿಗಳಾಗಿ ಪರಿವರ್ತಿಸಲಾಗಿದೆ, ಅಲ್ಲಿ ಎರಡು ಶಾಲೆಗಳ ಶಿಕ್ಷಕರು ವಿಶ್ರಾಂತಿ ಪಡೆಯಬಹುದು.",
+          "subs": [
+            {
+              "name": "ನವೀಕರಣ",
+              "sub": "",
+              "note": "ಹಳೆಯ ಕಟ್ಟಡವನ್ನು ಕೊಠಡಿಗಳಾಗಿ ಪರಿವರ್ತಿಸಲಾಗಿದೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/quarters-room-f71901a9b9.jpg",
+                  "alt": "ಒಳಗೆ ಕೊಠಡಿಗಳನ್ನು ವಿಭಾಗಿಸಲಾಗುತ್ತಿದೆ"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಇಂದಿನ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ",
+              "sub": "",
+              "note": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿಯಿಗಾಗಿ ಹದಿನಾಲ್ಕು ಕೊಠಡಿಗಳು.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/hosur-1-490947234c.jpg",
+                  "alt": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೋಸೂರು"
+                },
+                {
+                  "src": "/images/uploads/2026/hosur-2-c4a72480c1.jpg",
+                  "alt": "ಹೋಸೂರು ಕಟ್ಟಡ"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "name": "ಸ್ವಚ್ಛ ಸ್ವಚ್ಛತೆ",
+          "line": "ಶಾಲೆಗಳು ಮತ್ತು ಗ್ರಾಮಗಳಿಗಾಗಿ ಟಾಯ್ಲೆಟ್ ಬ್ಲಾಕ್ಸ್, ಹಾಗೂ ಯಾರ್ನಾಲಿನಲ್ಲಿ ಜಿಲ್ಲಾ ಪಂಚಾಯತ್ ನಿರ್ಮಿಸಿದ ಸಾರ್ವಜನಿಕ ಬ್ಲಾಕ್ಸ್.",
+          "subs": [
+            {
+              "name": "ಸಾರ್ವಜನಿಕ ಬ್ಲಾಕ್ಸ್, ಯಾರ್ನಾಲ್",
+              "sub": "",
+              "note": "ಜಿಲ್ಲಾ ಪಂಚಾಯತ್ ಜೊತೆ ನಿರ್ಮಿಸಲಾಗಿದೆ, ಮಂದಿರ ಸಮಿತಿಯಿಂದ ನೀಡಲಾದ ಭೂಮಿಯಲ್ಲಿ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/sanitation-1-75d17fbcce.jpg",
+                  "alt": "ಸಾರ್ವಜನಿಕ ಸ್ವಚ್ಛತೆ ಬ್ಲಾಕ್, Yarnal"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "name": "ಸ್ಕೂಲ್ ಟಾಯ್ಲೆಟ್ ಬ್ಲಾಕ್ಸ್",
+              "sub": "",
+              "note": "ಮಕ್ಕಳಿಗಾಗಿ ಸ್ವಚ್ಛ, ಸುರಕ್ಷಿತ ಸ್ವಚ್ಛತೆ.",
+              "photos": [
+                {
+                  "src": "/images/uploads/2026/toilet-block-b5cae1225f.jpg",
+                  "alt": "ಒಂದು ಹೊಸ ಶೌಚಾಲಯ ಬ್ಲಾಕ್"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "applied": []
