@@ -1,6 +1,6 @@
 {
-  "revision": 9,
-  "updatedAt": "2026-12-09T11:24:41.276Z",
+  "revision": 10,
+  "updatedAt": "2026-12-11T07:37:20.484Z",
   "ops": [
     {
       "path": [
@@ -3057,6 +3057,110 @@
           ]
         }
       ]
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Institutional collaboration with custodial institutions, hospitals, schools, community organisations and public authorities."
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "en",
+      "value": "Bhandars, mandirs, mathas and families across Karnataka, Maharashtra and Tamil Nadu hold folios that are waiting for care. For a collection of around 1,000 shastras (70,000 to 1,00,000 pages), we set up the laboratory right where the manuscripts live, in the care of their own custodians. Send us a few photographs from a phone, or call."
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "भंडारों, मंदिरों, मठों और परिवारों के पास कर्नाटक, महाराष्ट्र और तमिलनाडु में ऐसे पत्र हैं जो देखभाल की प्रतीक्षा में हैं। जहाँ संग्रह लगभग 1,000 शास्त्रों (70,000‑to‑1,00,000 पृष्ठ) का हो, हम प्रयोगशाला को उसी स्थान पर स्थापित करते हैं जहाँ पांडुलिपियाँ रहती हैं, उनके अभिरक्षकों की देखरेख में। फ़ोन से कुछ तस्वीरें भेजें, या फ़ोन करें।"
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಭಂಡಾರಗಳು, ಮಂದಿರಗಳು, ಮಠಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು ಕರ್ನಾಟಕ, ಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ತಮಿಳುನಾಡಿನಲ್ಲಿ ಹಸ್ತಪ್ರತಿಗಳ ಕಾಯುವಿಕೆಗೆ ಕಾಯುತ್ತಿವೆ. ಸಂಗ್ರಹವು ಸುಮಾರು 1,000 ಶಾಸ್ತ್ರಗಳಷ್ಟಿದ್ದರೆ (70,000 to 1,00,000 ಪುಟಗಳು), ನಾವು ಪ್ರಯೋಗಾಲಯವನ್ನು ಪಾಂಡುಲಿಪಿಗಳು ಇರುವ ಸ್ಥಳದಲ್ಲೇ, ಅವರ ಸ್ವಂತ ಪಾಲಕರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ ಸ್ಥಾಪಿಸುತ್ತೇವೆ. ಫೋನ್‌ನಿಂದ ಕೆಲವು ಚಿತ್ರಗಳನ್ನು ಕಳುಹಿಸಿ, ಅಥವಾ ಕರೆ ಮಾಡಿ."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "2,695 palm-leaf granthas holding 3,65,520 folios: one of the largest collections we have ever cared for. Every month, thousands more folios are cleaned, mended and safely housed."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "2,695 ताड़पत्र ग्रंथ, जिनमें 3,65,520 पत्र हैं: अब तक हमारे हाथ आए सबसे बड़े संग्रहों में से एक। हर महीने हजारों और पत्र साफ़ किए जाते हैं, उनकी मरम्मत होती है और उन्हें सुरक्षित रखा जाता है।"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, 3,65,520 ಪತ್ರಗಳನ್ನು ಹೊಂದಿವೆ: ನಾವು ಇದುವರೆಗೆ ಆರೈಕೆ ಮಾಡಿದ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಒಂದು. ಪ್ರತಿ ತಿಂಗಳು ಸಾವಿರಾರು ಹೆಚ್ಚುವರಿ ಪತ್ರಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ, ದುರಸ್ತಿ ಮಾಡಿ, ಸುರಕ್ಷಿತವಾಗಿ ಇಡಲಾಗುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "items",
+        1,
+        "quote"
+      ],
+      "scope": "en",
+      "value": "Seeing the restoration work of more than 1000 granths of our Jainism, filled me with immense pride and happiness. … Thank you for reviving the gems of Jainism."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "संस्थागत सहभागिता: अभिरक्षक संस्थाओं, अस्पतालों, विद्यालयों, सामुदायिक संगठनों और सार्वजनिक प्राधिकरणों के साथ।"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಸಾಂಸ್ಥಿಕ ಸಹಯೋಗ: ಹಸ್ತಪ್ರತಿ ಪಾಲಕ ಸಂಸ್ಥೆಗಳು, ಆಸ್ಪತ್ರೆಗಳು, ಶಾಲೆಗಳು, ಸಮುದಾಯ ಸಂಘಟನೆಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಪ್ರಾಧಿಕಾರಗಳೊಂದಿಗೆ."
     }
   ],
   "applied": []
