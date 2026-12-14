@@ -1,6 +1,6 @@
 {
-  "revision": 10,
-  "updatedAt": "2026-12-11T07:37:20.484Z",
+  "revision": 11,
+  "updatedAt": "2026-12-14T06:24:59.336Z",
   "ops": [
     {
       "path": [
@@ -220,39 +220,6 @@
       ],
       "scope": "kn",
       "value": "4ರಲ್ಲಿ 2 ಭಂಡಾರಗಳು ಪೂರ್ಣ · ಸೇನಗಣ ಮಂದಿರ ಕೆಲಸದಲ್ಲಿ ನವೆಂಬರ್ 2026ರಿಂದ"
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "en",
-      "value": "Karanja Lad holds four historic manuscript repositories. Our laboratory has made two of them whole: the Gurukul Ashram, and the Balatkar Gan Mandir with its 940 manuscripts and 76,761 folios, where only its 30 large illustrated paintings are now receiving their final care. In October 2026, we signed an MoU for the Sengan Temple collection, and our conservators began work there in November."
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "hi",
-      "value": "कारंजा लाड में पांडुलिपियों के चार ऐतिहासिक भंडार हैं। हमारी प्रयोगशाला इनमें से दो का संरक्षण पूरा कर चुकी है: गुरुकुल आश्रम, और 940 पांडुलिपियों तथा 76,761 पत्रों वाला बलात्कारगण मंदिर, जहाँ अब केवल उसके 30 बड़े सचित्र चित्रों की अंतिम देखभाल चल रही है। अक्टूबर 2026 में हमने सेनगण मंदिर के संग्रह के संरक्षण के लिए समझौता‑पत्र (MoU) पर हस्ताक्षर किए, और हमारे संरक्षक ने नवंबर में वहाँ कार्य शुरू किया।"
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "kn",
-      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಹಸ್ತಪ್ರತಿ ಭಂಡಾರಗಳಿವೆ. ನಮ್ಮ ಪ್ರಯೋಗಾಲಯ ಅವುಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ: ಗುರುಕುಲ ಆಶ್ರಮ, ಮತ್ತು 940 ಹಸ್ತಪ್ರತಿಗಳು ಹಾಗೂ 76,761 ಪತ್ರಗಳಿರುವ ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಅಲ್ಲಿ ಈಗ ಅದರ 30 ದೊಡ್ಡ ಚಿತ್ರಗಳ ಅಂತಿಮ ಆರೈಕೆ ನಡೆಯುತ್ತಿದೆ. ಅಕ್ಟೋಬರ್ 2026ರಲ್ಲಿ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣೆಗಾಗಿ ನಾವು ಒಡಂಬಡಿಕೆಗೆ (MoU) ಸಹಿ ಹಾಕಿದೆವು, ಮತ್ತು ನಮ್ಮ ಸಂರಕ್ಷಕರು ನವೆಂಬರ್‌ನಲ್ಲಿ ಅಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭಿಸಿದರು."
     },
     {
       "path": [
@@ -1242,39 +1209,6 @@
       ],
       "scope": "kn",
       "value": "ರಾಹತ್"
-    },
-    {
-      "path": [
-        "home",
-        "hero",
-        "banners",
-        3,
-        "body"
-      ],
-      "scope": "en",
-      "value": "Through the 2019 floods and the 2020 lockdown, we reached families at their doorsteps when they needed it most."
-    },
-    {
-      "path": [
-        "home",
-        "hero",
-        "banners",
-        3,
-        "body"
-      ],
-      "scope": "hi",
-      "value": "2019 की बाढ़ और 2020 के लॉकडाउन में, हमने परिवारों को उनके द्वार पर पहुँचा जब उन्हें सबसे अधिक आवश्यकता थी।"
-    },
-    {
-      "path": [
-        "home",
-        "hero",
-        "banners",
-        3,
-        "body"
-      ],
-      "scope": "kn",
-      "value": "2019ರ ಪ್ರವಾಹ ಮತ್ತು 2020ರ ಲಾಕ್‌ಡೌನ್‌ನಲ್ಲಿ, ನಾವು ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಬಾಗಿಲಿಗೇ ತಲುಪಿದ್ದೇವೆ, ಅವರಿಗೆ ಅತ್ಯಂತ ಅಗತ್ಯವಿದ್ದಾಗ."
     },
     {
       "path": [
@@ -3061,77 +2995,6 @@
     {
       "path": [
         "home",
-        "join",
-        "ways",
-        1,
-        "body"
-      ],
-      "scope": "en",
-      "value": "Institutional collaboration with custodial institutions, hospitals, schools, community organisations and public authorities."
-    },
-    {
-      "path": [
-        "home",
-        "survey",
-        "body"
-      ],
-      "scope": "en",
-      "value": "Bhandars, mandirs, mathas and families across Karnataka, Maharashtra and Tamil Nadu hold folios that are waiting for care. For a collection of around 1,000 shastras (70,000 to 1,00,000 pages), we set up the laboratory right where the manuscripts live, in the care of their own custodians. Send us a few photographs from a phone, or call."
-    },
-    {
-      "path": [
-        "home",
-        "survey",
-        "body"
-      ],
-      "scope": "hi",
-      "value": "भंडारों, मंदिरों, मठों और परिवारों के पास कर्नाटक, महाराष्ट्र और तमिलनाडु में ऐसे पत्र हैं जो देखभाल की प्रतीक्षा में हैं। जहाँ संग्रह लगभग 1,000 शास्त्रों (70,000‑to‑1,00,000 पृष्ठ) का हो, हम प्रयोगशाला को उसी स्थान पर स्थापित करते हैं जहाँ पांडुलिपियाँ रहती हैं, उनके अभिरक्षकों की देखरेख में। फ़ोन से कुछ तस्वीरें भेजें, या फ़ोन करें।"
-    },
-    {
-      "path": [
-        "home",
-        "survey",
-        "body"
-      ],
-      "scope": "kn",
-      "value": "ಭಂಡಾರಗಳು, ಮಂದಿರಗಳು, ಮಠಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು ಕರ್ನಾಟಕ, ಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ತಮಿಳುನಾಡಿನಲ್ಲಿ ಹಸ್ತಪ್ರತಿಗಳ ಕಾಯುವಿಕೆಗೆ ಕಾಯುತ್ತಿವೆ. ಸಂಗ್ರಹವು ಸುಮಾರು 1,000 ಶಾಸ್ತ್ರಗಳಷ್ಟಿದ್ದರೆ (70,000 to 1,00,000 ಪುಟಗಳು), ನಾವು ಪ್ರಯೋಗಾಲಯವನ್ನು ಪಾಂಡುಲಿಪಿಗಳು ಇರುವ ಸ್ಥಳದಲ್ಲೇ, ಅವರ ಸ್ವಂತ ಪಾಲಕರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ ಸ್ಥಾಪಿಸುತ್ತೇವೆ. ಫೋನ್‌ನಿಂದ ಕೆಲವು ಚಿತ್ರಗಳನ್ನು ಕಳುಹಿಸಿ, ಅಥವಾ ಕರೆ ಮಾಡಿ."
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        0,
-        "body"
-      ],
-      "scope": "en",
-      "value": "2,695 palm-leaf granthas holding 3,65,520 folios: one of the largest collections we have ever cared for. Every month, thousands more folios are cleaned, mended and safely housed."
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        0,
-        "body"
-      ],
-      "scope": "hi",
-      "value": "2,695 ताड़पत्र ग्रंथ, जिनमें 3,65,520 पत्र हैं: अब तक हमारे हाथ आए सबसे बड़े संग्रहों में से एक। हर महीने हजारों और पत्र साफ़ किए जाते हैं, उनकी मरम्मत होती है और उन्हें सुरक्षित रखा जाता है।"
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        0,
-        "body"
-      ],
-      "scope": "kn",
-      "value": "2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, 3,65,520 ಪತ್ರಗಳನ್ನು ಹೊಂದಿವೆ: ನಾವು ಇದುವರೆಗೆ ಆರೈಕೆ ಮಾಡಿದ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಒಂದು. ಪ್ರತಿ ತಿಂಗಳು ಸಾವಿರಾರು ಹೆಚ್ಚುವರಿ ಪತ್ರಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ, ದುರಸ್ತಿ ಮಾಡಿ, ಸುರಕ್ಷಿತವಾಗಿ ಇಡಲಾಗುತ್ತದೆ."
-    },
-    {
-      "path": [
-        "home",
         "voices",
         "items",
         1,
@@ -3148,8 +3011,270 @@
         1,
         "body"
       ],
-      "scope": "hi",
-      "value": "संस्थागत सहभागिता: अभिरक्षक संस्थाओं, अस्पतालों, विद्यालयों, सामुदायिक संगठनों और सार्वजनिक प्राधिकरणों के साथ।"
+      "scope": "kn",
+      "value": "ಸಾಂಸ್ಥಿಕ ಸಹಯೋಗ: ಹಸ್ತಪ್ರತಿ ಪಾಲಕ ಸಂಸ್ಥೆಗಳು, ಆಸ್ಪತ್ರೆಗಳು, ಶಾಲೆಗಳು, ಸಮುದಾಯ ಸಂಘಟನೆಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಪ್ರಾಧಿಕಾರಗಳೊಂದಿಗೆ."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "body"
+      ],
+      "scope": "en",
+      "value": "Pratham Acharya Shri Shanti Sagar Ji Maharaj had the sacred Dhavala texts engraved on copper plates, so that this treasure of knowledge would endure for ages. Inspired by his vision, Acharya Shanti Sagar Foundation began in Bengaluru in 2019 to serve in the same spirit of compassion: conserving the written heritage of the Jain tradition, and caring for the people and villages around it."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "registration"
+      ],
+      "scope": "en",
+      "value": "A Public Charitable Trust · Bengaluru · NGO DARPAN KA/2021/0292288"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "body"
+      ],
+      "scope": "en",
+      "value": "The Foundation sets up a laboratory beside each collection and conserves every folio by hand, so the manuscripts stay with their custodians."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Through the 2019 floods and the 2020 lockdown, the Foundation reached families at their doorsteps when they needed it most."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        4,
+        "body"
+      ],
+      "scope": "en",
+      "value": "The Foundation's coming scheme for members of the Jain community who need a helping hand: skills and small-business support for women and men, and education loans for deserving students."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "One compassion, three ways of serving"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "body"
+      ],
+      "scope": "en",
+      "value": "Manuscript conservation is the Foundation's first commitment. Community service and rural infrastructure carry the same care to people and villages."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Palm leaves and handwritten pages carry centuries of thought, art and science. In laboratories set up beside each collection, the Foundation's conservators clean, mend and document every folio by hand."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Free health camps, support for schoolchildren, and relief through floods and the lockdown, offered with dignity to every family."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Standing With Families in Need"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "body"
+      ],
+      "scope": "en",
+      "value": "A community hall, a resting space for rural teachers and clean sanitation, each planned with the community it serves."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Strong Foundations for Village Life"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Seven Years of Service"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "survey",
+        "text"
+      ],
+      "scope": "en",
+      "value": "in 12,681 manuscripts, documented by the Foundation's survey of 18 repositories, mark the work ahead."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Conserved Where They Belong"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "The Foundation takes the laboratory to the manuscripts. Each collection stays with its custodians, and every folio is cleaned, mended and documented by hand."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "2,695 palm-leaf granthas holding 3,65,520 folios, among the largest collections in the Foundation's care. Every month, thousands more folios are cleaned, mended and safely housed."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Karanja Lad holds four historic manuscript repositories. The Foundation's laboratory has completed two of them: the Gurukul Ashram, and the Balatkar Gan Mandir with its 940 manuscripts and 76,761 folios, where its 30 large illustrated paintings are now receiving their final care. In October 2026, the Foundation signed an MoU for the Sengan Temple collection, and work there began in November."
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Blessings and Words of Trust"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "The blessings of revered Munis, and the words of those who have seen the work at first hand."
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "News from the Foundation"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "The latest from the Foundation's laboratories, partners and community."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Be Part of This Seva"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Ask for a survey of your collection. For a collection of around 1,000 shastras, the Foundation sets up its laboratory at your own premises."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "link",
+        "label"
+      ],
+      "scope": "en",
+      "value": "Request a survey"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Custodians of manuscripts"
     },
     {
       "path": [
@@ -3159,8 +3284,856 @@
         1,
         "body"
       ],
+      "scope": "en",
+      "value": "Collaboration with custodial institutions, hospitals, schools, community organisations and public authorities."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Institutional partners"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Conservators, interns and field staff who bring their skill to the Foundation's work."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Careers"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Fund the conservation of a folio or a whole grantha, or support the Foundation's programmes."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "title"
+      ],
+      "scope": "en",
+      "value": "Restore a folio"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "link",
+        "label"
+      ],
+      "scope": "en",
+      "value": "Support the mission"
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "en",
+      "value": "Bhandars, mandirs, mathas and families across Karnataka, Maharashtra and Tamil Nadu hold folios that are waiting for care. For a collection of around 1,000 shastras (70,000 to 1,00,000 pages), the Foundation sets up its laboratory right where the manuscripts live, in the care of their own custodians. Send us a few photographs from a phone, or call."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "image",
+        "src"
+      ],
+      "scope": "all",
+      "value": "/images/uploads/2026/flood-kit-f87b8b9454.jpg"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "en",
+      "value": "An elderly woman receives a relief kit from ASSF volunteers after the 2019 floods"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "image",
+        "src"
+      ],
+      "scope": "all",
+      "value": "/images/uploads/2026/samudaya-bhavan-33961f492e.jpg"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "image",
+        "alt"
+      ],
+      "scope": "en",
+      "value": "The Samudaya Bhavan at Yarnal, built by ASSF for the village"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "प्रथमाचार्य श्री शांति सागर जी महाराज ने पवित्र धवल ग्रंथों को तांबे की प्लेटों पर उत्कीर्ण किया, ताकि यह ज्ञान का खजाना युगों तक बना रहे। उनकी दृष्टि से प्रेरित होकर, आचार्य शांति सागर फाउंडेशन ने 2019 में बेंगलुरु में उसी करुणा के भाव से सेवा आरंभ की: जैन परम्परा की लिखित विरासत को संरक्षित करना, और उसके आसपास के लोगों व गाँवों की देखभाल करना।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "body"
+      ],
       "scope": "kn",
-      "value": "ಸಾಂಸ್ಥಿಕ ಸಹಯೋಗ: ಹಸ್ತಪ್ರತಿ ಪಾಲಕ ಸಂಸ್ಥೆಗಳು, ಆಸ್ಪತ್ರೆಗಳು, ಶಾಲೆಗಳು, ಸಮುದಾಯ ಸಂಘಟನೆಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಪ್ರಾಧಿಕಾರಗಳೊಂದಿಗೆ."
+      "value": "ಪ್ರಥಮ ಆಚಾರ್ಯ ಶ್ರೀ ಶಾಂತಿ ಸಾಗರ ಮಹಾರಾಜರು ಪವಿತ್ರ ಧವಲ ಗ್ರಂಥಗಳನ್ನು ತಾಮ್ರ ಫಲಕಗಳ ಮೇಲೆ ಕೆತ್ತಿದರು, ಇದರಿಂದ ಈ ಜ್ಞಾನ ಖಜಾನೆ ಯುಗಗಳವರೆಗೆ ಉಳಿಯುತ್ತದೆ. ಅವರ ದೃಷ್ಟಿಯಿಂದ ಪ್ರೇರಿತವಾಗಿ, ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್ 2019ರಲ್ಲಿ ಬೆಂಗಳೂರಿನಲ್ಲಿ ಅದೇ ಕರುಣೆಯ ಭಾವದಿಂದ ಸೇವೆ ಆರಂಭಿಸಿತು: ಜೈನ ಪರಂಪರೆಯ ಬರಹಿತ ಪರಂಪರೆಯನ್ನು ಸಂರಕ್ಷಿಸುವುದು, ಮತ್ತು ಅದರ ಸುತ್ತಲಿನ ಜನರು ಹಾಗೂ ಗ್ರಾಮಗಳ ಆರೈಕೆ ಮಾಡುವುದು."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "registration"
+      ],
+      "scope": "hi",
+      "value": "एक सार्वजनिक धर्मार्थ न्यास · बेंगलुरु · NGO दर्पण KA/2021/0292288"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "registration"
+      ],
+      "scope": "kn",
+      "value": "ಒಂದು ಸಾರ್ವಜನಿಕ ಧಾರ್ಮಿಕ ಟ್ರಸ್ಟ್ · ಬೆಂಗಳೂರು · NGO ದರ್ಪಣ KA/2021/0292288"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "आचार्य शांति सागर फाउंडेशन हर संग्रह के पास ही एक प्रयोगशाला स्थापित करता है और हर पत्र का संरक्षण हाथ से करता है, ताकि ग्रंथ अपने अभिरक्षकों के पास ही रहें।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್ ಪ್ರತಿ ಸಂಗ್ರಹದ ಪಕ್ಕದಲ್ಲೇ ಪ್ರಯೋಗಾಲಯವನ್ನು ಸ್ಥಾಪಿಸಿ, ಪ್ರತಿಯೊಂದು ಪತ್ರವನ್ನು ಕೈಯಿಂದ ಸಂರಕ್ಷಿಸುತ್ತದೆ; ಹೀಗಾಗಿ ಗ್ರಂಥಗಳು ತಮ್ಮ ಪಾಲಕರ ಬಳಿಯೇ ಉಳಿಯುತ್ತವೆ."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "2019 की बाढ़ और 2020 के लॉकडाउन में, फाउंडेशन ने परिवारों को उनके द्वार पर पहुँचा जब उन्हें सबसे अधिक आवश्यकता थी।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        3,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "2019ರ ಪ್ರವಾಹ ಮತ್ತು 2020ರ ಲಾಕ್‌ಡೌನ್‌ನಲ್ಲಿ, ಫೌಂಡೇಶನ್ ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಬಾಗಿಲಿಗೇ ತಲುಪಿದೆ, ಅವರಿಗೆ ಅತ್ಯಂತ ಅಗತ್ಯವಿದ್ದಾಗ."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        4,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ನೇರವಿನ ಹಸ್ತ ಬೇಕಿರುವ ಜೈನ ಸಮಾಜದ ಸದಸ್ಯರಿಗಾಗಿ ನಮ್ಮ ಮುಂಬರುವ ಯೋಜನೆ: ಮಹಿಳೆಯರು ಮತ್ತು ಪುರುಷರಿಗೆ ಕೌಶಲ ಮತ್ತು ಸಣ್ಣ ಉದ್ಯಮಕ್ಕೆ ಬೆಂಬಲ, ಹಾಗೂ ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶಿಕ್ಷಣ ಸಾಲ."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "एक करुणा, तीन तरीकों से सेवा"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಒಂದು ಕರುಣೆ, ಮೂರು ರೀತಿಯ ಸೇವೆ"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपि संरक्षण ही फाउंडेशन की पहली प्रतिबद्धता है। सामुदायिक सेवा और ग्रामीण बुनियादी ढाँचा लोगों और गाँवों के प्रति समान देखभाल रखते हैं।"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಪಾಂಡುಲಿಪಿ ಸಂರಕ್ಷಣೆ ಫೌಂಡೇಶನ್‌ನ ಮೊದಲ ಬದ್ಧತೆಯಾಗಿದೆ. ಸಮುದಾಯ ಸೇವೆ ಮತ್ತು ಗ್ರಾಮೀಣ ಮೂಲಸೌಕರ್ಯ ಜನರು ಮತ್ತು ಹಳ್ಳಿಗಳಿಗೆ ಸಮಾನ ಕಾಳಜಿಯನ್ನು ನೀಡುತ್ತವೆ."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "ताड़पत्रों और हस्तलिखित पन्नों में सदियों का चिंतन, कला और विज्ञान समाया है। प्रत्येक संग्रह के बगल में स्थापित प्रयोगशालाओं में, फाउंडेशन के संरक्षक हर पत्र को हाथ से साफ़ करते हैं, उसकी मरम्मत करते हैं और उसका दस्तावेज़ बनाते हैं।"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ತಾಳೆಗರಿಗಳು ಮತ್ತು ಕೈಬರಹದ ಪುಟಗಳಲ್ಲಿ ಶತಮಾನಗಳ ಚಿಂತನೆ, ಕಲೆ ಮತ್ತು ವಿಜ್ಞಾನ ಸಂಗ್ರಹಿತವಾಗಿದೆ. ಪ್ರತಿ ಸಂಗ್ರಹದ ಪಕ್ಕದಲ್ಲಿ ಸ್ಥಾಪಿಸಲಾದ ಪ್ರಯೋಗಾಲಯಗಳಲ್ಲಿ, ಫೌಂಡೇಶನ್‌ನ ಸಂರಕ್ಷಕರು ಪ್ರತಿಯೊಂದು ಪತ್ರವನ್ನೂ ಕೈಯಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ದುರಸ್ತಿ ಮಾಡಿ ಮತ್ತು ದಾಖಲಿಸುತ್ತಾರೆ."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "आवश्यकता में परिवारों के साथ"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಅಗತ್ಯದಲ್ಲಿರುವ ಕುಟುಂಬಗಳ ಜೊತೆ"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "निःशुल्क स्वास्थ्य शिविर, स्कूल बच्चों के लिए समर्थन, और बाढ़ व लॉकडाउन के माध्यम से राहत, हर परिवार को सम्मान के साथ प्रदान की जाती है।"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಉಚಿತ ಆರೋಗ್ಯ ಶಿಬಿರಗಳು, ಶಾಲಾ ಮಕ್ಕಳಿಗೆ ಬೆಂಬಲ, ಮತ್ತು ಪ್ರವಾಹ ಹಾಗೂ ಲಾಕ್‌ಡೌನ್ ಮೂಲಕ ನೀಡುವ ಸಹಾಯ, ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೂ ಗೌರವದಿಂದ ನೀಡಲಾಗುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "hi",
+      "value": "2019 के बाढ़ के बाद ASSF के स्वयंसेवकों से एक वृद्ध महिला को राहत किट मिलती है"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        1,
+        "image",
+        "alt"
+      ],
+      "scope": "kn",
+      "value": "2019ರ ಪ್ರವಾಹದ ನಂತರ ASSF ಸ್ವಯಂಸೇವಕರಿಂದ ವೃದ್ಧ ಮಹಿಳೆಗೆ ರಿಲೀಫ್ ಕಿಟ್ ದೊರೆಯುತ್ತದೆ"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "गाँव जीवन के लिए मजबूत नींव"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಹಳ್ಳಿಯ ಜೀವನಕ್ಕಾಗಿ ಬಲವಾದ ಅಡಿಪಾಯಗಳು"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "एक सामुदायिक सभागृह, ग्रामीण शिक्षकों के लिए विश्राम स्थल और साफ़ शौचालय, प्रत्येक को समुदाय के साथ मिलकर योजना बनाई गई।"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯದ ಹಾಲ್, ಗ್ರಾಮೀಣ ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ ಮತ್ತು ಸ್ವಚ್ಛ ಶೌಚಾಲಯ, ಪ್ರತಿಯೊಂದನ್ನು ಸಮುದಾಯದೊಂದಿಗೆ ಯೋಜಿಸಿ ನಿರ್ಮಿಸಲಾಗಿದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "image",
+        "alt"
+      ],
+      "scope": "hi",
+      "value": "समुदाय भवन यरनाल, एएसएसएफ द्वारा गाँव के लिए निर्मित"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        2,
+        "image",
+        "alt"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯ ಭವನ ಯರನಾಳ, ಎಎಸ್ಸಿಎಫ್ ಮೂಲಕ ಗ್ರಾಮಕ್ಕಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "सेवा के सात वर्ष"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಸೇವೆಯ ಏಳು ವರ್ಷ"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "survey",
+        "text"
+      ],
+      "scope": "hi",
+      "value": "12,681 पांडुलिपियों में, आचार्य शांति सागर फाउंडेशन के सर्वेक्षण में 18 भंडारों में दर्ज — यही आगे का कार्य है।"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "survey",
+        "text"
+      ],
+      "scope": "kn",
+      "value": "12,681 ಹಸ್ತಪ್ರತಿಗಳಲ್ಲಿ, ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್‌ನ 18 ಸಂಗ್ರಹಾಲಯಗಳ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ದಾಖಲಾಗಿವೆ — ಇದೇ ಮುಂದಿರುವ ಕೆಲಸ."
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "आशीर्वाद और विश्वास के शब्द"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಆಶೀರ್ವಾದಗಳು ಮತ್ತು ನಂಬಿಕೆಯ ಪದಗಳು"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "पूज्य मुनियों के आशीर्वाद, और उन लोगों के शब्द जिन्होंने इस कार्य को प्रत्यक्ष रूप से देखा है।"
+    },
+    {
+      "path": [
+        "home",
+        "voices",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ಪ್ರತಿಷ್ಠಿತ ಮುನಿಗಳ ಆಶೀರ್ವಾದಗಳು, ಮತ್ತು ಈ ಕೆಲಸವನ್ನು ನೇರವಾಗಿ ಕಂಡವರುಗಳ ಮಾತುಗಳು."
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "आचार्य शांति सागर फाउंडेशन से समाचार"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್‌ನಿಂದ ಸುದ್ದಿ"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "आचार्य शांति सागर फाउंडेशन की प्रयोगशालाओं, साझेदारों और समुदाय की ताज़ा ख़बरें।"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯಗಳು, ಪಾಲುದಾರರು ಮತ್ತು ಸಮುದಾಯದ ಇತ್ತೀಚಿನ ಸುದ್ದಿ."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "इस सेवा का हिस्सा बनें"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಈ ಸೇವೆಯ ಭಾಗವಾಗಿರಿ"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियों के संरक्षक?"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಪಾಂಡುಲಿಪಿಗಳ ಸಂರಕ್ಷಕರು?"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "अपने संग्रह के सर्वेक्षण के लिए कहें। लगभग 1,000 शास्त्रों के संग्रह के लिए आचार्य शांति सागर फाउंडेशन आपके अपने परिसर में प्रयोगशाला स्थापित करता है।"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ನಿಮ್ಮ ಸಂಗ್ರಹದ ಸಮೀಕ್ಷೆಗೆ ಕೇಳಿ. ಸುಮಾರು 1,000 ಶಾಸ್ತ್ರಗಳ ಸಂಗ್ರಹಕ್ಕೆ ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್ ನಿಮ್ಮ ಸ್ವಂತ ಆವರಣದಲ್ಲೇ ಪ್ರಯೋಗಶಾಲೆಯನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "link",
+        "label"
+      ],
+      "scope": "hi",
+      "value": "सर्वेक्षण का अनुरोध करें"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        0,
+        "link",
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಸರ್ವೇಕ್ಷಣೆಗೆ ವಿನಂತಿ ಮಾಡಿ"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "संस्थागत साझेदार"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಸಂಸ್ಥಾಪಕ ಪಾಲುದಾರರು"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "संस्थागत सहयोग: अभिरक्षक संस्थाओं, अस्पतालों, विद्यालयों, सामुदायिक संगठनों और सार्वजनिक प्राधिकरणों के साथ।"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "करियर"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಕೆರಿಯರ್ಸ್"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "संरक्षक, इंटर्न और फ़ील्ड स्टाफ जो अपनी कौशल को फ़ाउंडेशन के कार्य में लाते हैं।"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        2,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಫೌಂಡೇಶನ್‌ ಕೆಲಸಕ್ಕೆ ತಮ್ಮ ಕೌಶಲ್ಯವನ್ನು ತರಿಸುವ ಸಂರಕ್ಷಕರು, ಇಂಟರ್ನ್ಸ್ ಮತ್ತು ಫೀಲ್ಡ್ ಸ್ಟಾಫ್."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "title"
+      ],
+      "scope": "hi",
+      "value": "पत्र को पुनर्स्थापित करें"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "title"
+      ],
+      "scope": "kn",
+      "value": "ಪತ್ರವನ್ನು ಪುನಃಸ್ಥಾಪಿಸಿ"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "किसी पत्र या पूरे ग्रंथ के संरक्षण का व्यय वहन करें, या फ़ाउंडेशन के कार्यक्रमों में सहयोग करें।"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಒಂದು ಪತ್ರ ಅಥವಾ ಸಂಪೂರ್ಣ ಗ್ರಂಥದ ಸಂರಕ್ಷಣೆಯ ವೆಚ್ಚ ಭರಿಸಿ, ಅಥವಾ ಫೌಂಡೇಶನ್‌ನ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಬೆಂಬಲ ನೀಡಿ."
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "link",
+        "label"
+      ],
+      "scope": "hi",
+      "value": "मिशन का समर्थन करें"
+    },
+    {
+      "path": [
+        "home",
+        "join",
+        "ways",
+        3,
+        "link",
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಮಿಷನ್‌ಗೆ ಬೆಂಬಲ ನೀಡಿ"
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "hi",
+      "value": "भंडारों, मंदिरों, मठों और परिवारों के पास कर्नाटक, महाराष्ट्र और तमिलनाडु में ऐसे पत्र हैं जो देखभाल की प्रतीक्षा में हैं। जहाँ संग्रह लगभग 1,000 शास्त्रों (70,000‑to‑1,00,000 पृष्ठ) का हो, फाउंडेशन प्रयोगशाला को उसी स्थान पर स्थापित करता है जहाँ पांडुलिपियाँ रहती हैं, उनके अभिरक्षकों की देखरेख में। फ़ोन से कुछ तस्वीरें भेजें, या फ़ोन करें।"
+    },
+    {
+      "path": [
+        "home",
+        "survey",
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಭಂಡಾರಗಳು, ಮಂದಿರಗಳು, ಮಠಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು ಕರ್ನಾಟಕ, ಮಹಾರಾಷ್ಟ್ರ ಮತ್ತು ತಮಿಳುನಾಡಿನಲ್ಲಿ ಹಸ್ತಪ್ರತಿಗಳು ಕಾಯುವಿಕೆಗೆ ಕಾಯುತ್ತಿವೆ. ಸಂಗ್ರಹವು ಸುಮಾರು 1,000 ಶಾಸ್ತ್ರಗಳಷ್ಟಿದ್ದರೆ (70,000 to 1,00,000 ಪುಟಗಳು), ಫೌಂಡೇಶನ್ ಪ್ರಯೋಗಾಲಯವನ್ನು ಪಾಂಡುಲಿಪಿಗಳು ಇರುವ ಸ್ಥಳದಲ್ಲೇ, ಅವರ ಸ್ವಂತ ಪಾಲಕರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ ಸ್ಥಾಪಿಸುತ್ತದೆ. ಫೋನ್‌ನಿಂದ ಕೆಲವು ಚಿತ್ರಗಳನ್ನು ಕಳುಹಿಸಿ, ಅಥವಾ ಕರೆ ಮಾಡಿ."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "संरक्षित जहाँ वे हैं"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಸಂರಕ್ಷಿತ ಅವರು ಇರುವ ಸ್ಥಳದಲ್ಲಿ"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "फ़ाउंडेशन प्रयोगशाला को पांडुलिपियों के साथ ले जाता है। प्रत्येक संग्रह अपने संरक्षकों के साथ रहता है, और हर पत्र को हाथ से साफ़, मरम्मत और दस्तावेज़ किया जाता है।"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ಫೌಂಡೇಶನ್ ಪ್ರಯೋಗಾಲಯವನ್ನು ಹಸ್ತಪ್ರತಿಗಳೊಂದಿಗೆ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಪ್ರತಿ ಸಂಗ್ರಹವೂ ತನ್ನ ಸಂರಕ್ಷಕರೊಂದಿಗೆ ಉಳಿಯುತ್ತದೆ, ಮತ್ತು ಪ್ರತಿ ಪತ್ರವನ್ನು ಕೈಯಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ, ಸರಿಪಡಿಸಿ ಮತ್ತು ದಾಖಲಿಸಲಾಗುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "2,695 ताड़पत्र ग्रंथ, जिनमें 3,65,520 पत्र हैं, फाउंडेशन की देखभाल में सबसे बड़े संग्रहों में से एक। हर महीने हजारों और पत्र साफ़ किए जाते हैं, उनकी मरम्मत होती है और उन्हें सुरक्षित रखा जाता है।"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, 3,65,520 ಪತ್ರಗಳನ್ನು ಹೊಂದಿವೆ, ಫೌಂಡೇಶನ್‌ರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿರುವ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಪ್ರತಿ ತಿಂಗಳು ಸಾವಿರಾರು ಹೆಚ್ಚುವರಿ ಪತ್ರಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ, ದುರಸ್ತಿ ಮಾಡಿ, ಸುರಕ್ಷಿತವಾಗಿ ಇಡಲಾಗುತ್ತದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "कारंजा लाड में पांडुलिपियों के चार ऐतिहासिक भंडार हैं। फाउंडेशन की प्रयोगशाला ने उनमें से दो का संरक्षण पूरा कर लिया है: गुरुकुल आश्रम, और 940 पांडुलिपियों तथा 76,761 पत्रों वाला बलात्कारगण मंदिर, जहाँ उसके 30 बड़े सचित्र चित्रों की अंतिम देखभाल चल रही है। अक्टूबर 2026 में फाउंडेशन ने सेनगण मंदिर के संग्रह के लिए समझौता‑पत्र (MoU) पर हस्ताक्षर किए, और वहाँ कार्य नवंबर में शुरू हुआ।"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಹಸ್ತಪ್ರತಿ ಭಂಡಾರಗಳಿವೆ. ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯವು ಅವುಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ: ಗುರುಕುಲ ಆಶ್ರಮ, ಮತ್ತು 940 ಹಸ್ತಪ್ರತಿಗಳು ಹಾಗೂ 76,761 ಪತ್ರಗಳಿರುವ ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಅಲ್ಲಿ ಅದರ 30 ದೊಡ್ಡ ಚಿತ್ರಗಳ ಅಂತಿಮ ಆರೈಕೆ ನಡೆಯುತ್ತಿದೆ. ಅಕ್ಟೋಬರ್ 2026ರಲ್ಲಿ ಫೌಂಡೇಶನ್ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣೆಗೆ ಒಡಂಬಡಿಕೆಗೆ (MoU) ಸಹಿ ಹಾಕಿದೆ, ಮತ್ತು ನವೆಂಬರ್‌ನಲ್ಲಿ ಅಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭವಾಯಿತು."
     }
   ],
   "applied": []
