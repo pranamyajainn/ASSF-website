@@ -1,6 +1,6 @@
 {
-  "revision": 13,
-  "updatedAt": "2026-12-14T06:27:53.051Z",
+  "revision": 14,
+  "updatedAt": "2026-12-18T14:07:32.911Z",
   "ops": [
     {
       "path": [
@@ -4134,6 +4134,603 @@
       ],
       "scope": "kn",
       "value": "12,681 ಹಸ್ತಪ್ರತಿಗಳಲ್ಲಿ, ಆಚಾರ್ಯ ಶಾಂತಿ ಸಾಗರ ಫೌಂಡೇಶನ್‌ನ 18 ಸಂಗ್ರಹಾಲಯಗಳ ಸಮೀಕ್ಷೆಯಲ್ಲಿ ದಾಖಲಾಗಿವೆ, ಇದೇ ಮುಂದಿರುವ ಕೆಲಸ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/pages/gallery/team-karanja.jpg",
+          "alt": "Our conservation team at Karanja Lad"
+        },
+        {
+          "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+          "alt": "Cleaning a manuscript, folio by folio"
+        },
+        {
+          "src": "/images/uploads/2026/klab2-2662b10a93.jpg",
+          "alt": "Fume extractors keep the air clean as the work goes on"
+        },
+        {
+          "src": "/images/uploads/2026/klab3-dd8f0a441a.jpg",
+          "alt": "Studying old paper under a digital microscope"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/pages/gallery/team-karanja.jpg",
+          "alt": "कारंजा लाड में हमारा संरक्षण दल"
+        },
+        {
+          "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+          "alt": "पांडुलिपि की सफाई, पृष्ठ दर पृष्ठ"
+        },
+        {
+          "src": "/images/uploads/2026/klab2-2662b10a93.jpg",
+          "alt": "फ्यूम एक्सट्रैक्टर हवा को साफ़ रखते हैं क्योंकि काम चलता रहता है।"
+        },
+        {
+          "src": "/images/uploads/2026/klab3-dd8f0a441a.jpg",
+          "alt": "डिजिटल माइक्रोस्कोप के तहत पुराना कागज़ पढ़ना"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/pages/gallery/team-karanja.jpg",
+          "alt": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಮ್ಮ ಸಂರಕ್ಷಣಾ ತಂಡ"
+        },
+        {
+          "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+          "alt": "ಪಾಂಡುಲಿಪಿಯ ಸ್ವಚ್ಛತೆ, ಪುಟದಿಂದ ಪುಟಕ್ಕೆ"
+        },
+        {
+          "src": "/images/uploads/2026/klab2-2662b10a93.jpg",
+          "alt": "ಫ್ಯೂಮ್ ಎಕ್ಸ್‌ಟ್ರಾಕ್ಟರ್‌ಗಳು ಕೆಲಸ ನಡೆಯುವಾಗ ಗಾಳಿಯನ್ನು ಸ್ವಚ್ಛವಾಗಿರಿಸುತ್ತವೆ."
+        },
+        {
+          "src": "/images/uploads/2026/klab3-dd8f0a441a.jpg",
+          "alt": "ಡಿಜಿಟಲ್ ಮೈಕ್ರೋಸ್ಕೋಪ್ ಅಡಿಯಲ್ಲಿ ಹಳೆಯ ಕಾಗದವನ್ನು ಅಧ್ಯಯನ ಮಾಡುವುದು"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/pages/gallery/munis-lab.jpg",
+          "alt": "Revered Munis at our laboratory"
+        },
+        {
+          "src": "/images/uploads/2026/kvis1-37d4977b0f.jpg",
+          "alt": "Our team receives a revered Muni's blessing"
+        },
+        {
+          "src": "/images/uploads/2026/kvis2-46fadf5768.jpg",
+          "alt": "Our conservators honoured at the temple"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/pages/gallery/munis-lab.jpg",
+          "alt": "हमारी प्रयोगशाला में पूज्य मुनि"
+        },
+        {
+          "src": "/images/uploads/2026/kvis1-37d4977b0f.jpg",
+          "alt": "हमारी टीम को एक पूजनीय मुनि का आशीर्वाद प्राप्त होता है"
+        },
+        {
+          "src": "/images/uploads/2026/kvis2-46fadf5768.jpg",
+          "alt": "हमारे संरक्षक मंदिर में सम्मानित हुए"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/pages/gallery/munis-lab.jpg",
+          "alt": "ನಮ್ಮ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪೂಜ್ಯ ಮುನಿಗಳು"
+        },
+        {
+          "src": "/images/uploads/2026/kvis1-37d4977b0f.jpg",
+          "alt": "ನಮ್ಮ ತಂಡಕ್ಕೆ ಗೌರವಾನ್ವಿತ ಮುನಿಯ ಆಶೀರ್ವಾದ ದೊರೆಯುತ್ತದೆ"
+        },
+        {
+          "src": "/images/uploads/2026/kvis2-46fadf5768.jpg",
+          "alt": "ನಮ್ಮ ಸಂರಕ್ಷಕರು ದೇವಸ್ಥಾನದಲ್ಲಿ ಗೌರವಿಸಲ್ಪಟ್ಟರು"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "name": "Inauguration of the Laboratory",
+          "sub": "July 2025",
+          "note": "The day our Shravanabelagola laboratory opened its doors.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+              "alt": "The inauguration at Shravanabelagola"
+            },
+            {
+              "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+              "alt": "Palm-leaf granthas laid out at the start"
+            },
+            {
+              "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+              "alt": "Swamiji and revered Munis at the laboratory door"
+            },
+            {
+              "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+              "alt": "A full hall for the launch of the manuscript conservation campaign"
+            },
+            {
+              "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+              "alt": "Revered Munis and Swamiji bless the beginning"
+            },
+            {
+              "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+              "alt": "Paper and palm-leaf manuscripts, introduced to the guests of the day"
+            },
+            {
+              "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+              "alt": "Swamiji tends a palm leaf with his own hands"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Visits by Revered Swamijis and Guests",
+          "sub": "2025 to 2026",
+          "note": "Revered Swamijis and guests who came to see the work.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+              "alt": "A Swamiji visits the laboratory"
+            },
+            {
+              "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+              "alt": "Swamiji with our conservation team, December 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+              "alt": "The Deputy Commissioner of Hassan at the laboratory, September 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+              "alt": "Visitors from Italy gather around the granthas, January 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit4-478e519646.jpg",
+              "alt": "A guest from Italy tries her hand at the craft"
+            },
+            {
+              "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+              "alt": "A visitor from Ireland at the conservation table, February 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+              "alt": "Visitors from Nepal watch a palm leaf being mended, January 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+              "alt": "A visit from Jain University, Bengaluru, April 2026"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Trustees' Visit",
+          "sub": "",
+          "note": "Our trustees at the laboratory, beside the conservators.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+              "alt": "Shri Ashok Patni at the laboratory"
+            },
+            {
+              "src": "/images/uploads/2026/trust1-1eb259fb58.jpg",
+              "alt": "Our trustees see the work up close, November 2025"
+            },
+            {
+              "src": "/images/uploads/2026/trust2-d65c66a0a3.jpg",
+              "alt": "Trustees and the Shravanabelagola team together"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "The Laboratory at Work",
+          "sub": "",
+          "note": "Cleaning, mending and recording, one palm leaf at a time.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+              "alt": "Conservators at work"
+            },
+            {
+              "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+              "alt": "Mending a palm leaf with Japanese tissue"
+            },
+            {
+              "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+              "alt": "Cleaning a palm leaf, line by line"
+            },
+            {
+              "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+              "alt": "Surface cleaning of a palm leaf"
+            },
+            {
+              "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+              "alt": "The laboratory at Bahubali Prakrit Bhawan"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Palm-Leaf Conservation Workshop",
+          "sub": "January 2026",
+          "note": "Three days of learning, hands on the leaf, at our Shravanabelagola laboratory.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "name": "प्रयोगशाला का उद्घाटन",
+          "sub": "जुलाई 2025",
+          "note": "जब हमारा श्रवणबेलगोला प्रयोगशाला ने अपने द्वार खोले।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+              "alt": "श्रावणबेलगोल में उद्घाटन"
+            },
+            {
+              "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+              "alt": "ताड़पत्र ग्रंथ प्रारम्भ में रखे गए"
+            },
+            {
+              "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+              "alt": "स्वामीजी और पूज्य मुनि प्रयोगशाला के द्वार पर"
+            },
+            {
+              "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+              "alt": "पांडुलिपि संरक्षण अभियान के शुभारंभ के लिए एक पूर्ण हॉल"
+            },
+            {
+              "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+              "alt": "आदरणीय मुनियों और स्वामीजी ने शुरुआत को आशीर्वाद दिया"
+            },
+            {
+              "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+              "alt": "पत्र और ताड़पत्र ग्रंथ, दिन के मेहमानों को प्रस्तुत किए गए"
+            },
+            {
+              "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+              "alt": "स्वामीजी अपने हाथों से ताड़पत्र की देखभाल करते हैं"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "आदरणीय स्वामियों और मेहमानों के दौरे",
+          "sub": "2025 से 2026",
+          "note": "काम को देखने आए पूज्य स्वामीजी और अतिथि।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+              "alt": "स्वामीजी प्रयोगशाला का दौरा करते हैं"
+            },
+            {
+              "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+              "alt": "स्वामीजी हमारे संरक्षण टीम के साथ, दिसंबर 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+              "alt": "हासन के उप आयुक्त, प्रयोगशाला, सितम्बर 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+              "alt": "इटली के आगंतुक ग्रंथों के चारों ओर इकट्ठा होते हैं, जनवरी 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit4-478e519646.jpg",
+              "alt": "इटली की एक अतिथि शिल्प को आज़माती है"
+            },
+            {
+              "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+              "alt": "आयरलैंड से एक आगंतुक संरक्षण तालिका पर, फरवरी 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+              "alt": "नेपाल के आगंतुक ताड़पत्र की मरम्मत देखते हैं, जनवरी 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+              "alt": "जैन विश्वविद्यालय, बेंगलुरु, अप्रैल 2026 की यात्रा"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "न्यासी यात्रा",
+          "sub": "",
+          "note": "हमारे न्यासी प्रयोगशाला में, संरक्षकों के बगल में।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+              "alt": "श्री अशोक पाटनी प्रयोगशाला में"
+            },
+            {
+              "src": "/images/uploads/2026/trust1-1eb259fb58.jpg",
+              "alt": "हमारे न्यासी काम को नज़दीक से देखते हैं, नवंबर 2025"
+            },
+            {
+              "src": "/images/uploads/2026/trust2-d65c66a0a3.jpg",
+              "alt": "न्यासी और श्रवणबेलगोल टीम साथ में"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "कार्यस्थल पर प्रयोगशाला",
+          "sub": "",
+          "note": "सफाई, मरम्मत और अभिलेखन, एक ताड़पत्र में एक बार।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+              "alt": "संरक्षक कार्य में"
+            },
+            {
+              "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+              "alt": "जापानी टिश्यू से ताड़पत्र की मरम्मत"
+            },
+            {
+              "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+              "alt": "ताड़पत्र की सफ़ाई, पंक्ति दर पंक्ति"
+            },
+            {
+              "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+              "alt": "ताड़पत्र की सतह सफ़ाई"
+            },
+            {
+              "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+              "alt": "बहुबली प्राकृत भवन में प्रयोगशाला"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ताड़पत्र संरक्षण कार्यशाला",
+          "sub": "जनवरी 2026",
+          "note": "तीन दिन सीखने के, ताड़पत्र पर हाथों से, हमारे श्रवणबेलगोला प्रयोगशाला में।",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "name": "ಲ್ಯಾಬೊರೇಟರಿಯ ಉದ್ಘಾಟನೆ",
+          "sub": "ಜುಲೈ 2025",
+          "note": "ಶ್ರವಣಬೆಲಗೋಳ ಪ್ರಯೋಗಶಾಲೆ ತನ್ನ ಬಾಗಿಲುಗಳನ್ನು ತೆರೆಯಿದ ದಿನ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+              "alt": "ಶ್ರಾವಣಬೆಲಗೋಲದಲ್ಲಿ ಉದ್ಘಾಟನೆ"
+            },
+            {
+              "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+              "alt": "ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು ಆರಂಭದಲ್ಲಿ ಇಡಲಾಗಿದೆ"
+            },
+            {
+              "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+              "alt": "ಸ್ವಾಮೀಜಿ ಮತ್ತು ಪೂಜ್ಯ ಮುನಿಗಳು ಪ್ರಯೋಗಶಾಲೆಯ ಬಾಗಿಲಲ್ಲಿ"
+            },
+            {
+              "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+              "alt": "ಪಾಂಡುಲಿಪಿ ಸಂರಕ್ಷಣಾ ಅಭಿಯಾನದ ಪ್ರಾರಂಭಕ್ಕಾಗಿ ಪೂರ್ಣ ಹಾಲ್"
+            },
+            {
+              "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+              "alt": "ಆದರಣೀಯ ಮುನಿಗಳು ಮತ್ತು ಸ್ವಾಮೀಜಿ ಆರಂಭವನ್ನು ಆಶೀರ್ವದಿಸಿದರು"
+            },
+            {
+              "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+              "alt": "ಪತ್ರ ಮತ್ತು ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, ದಿನದ ಅತಿಥಿಗಳಿಗೆ ಪರಿಚಯಿಸಲಾಯಿತು"
+            },
+            {
+              "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+              "alt": "ಸ್ವಾಮೀಜಿ ತನ್ನ ಕೈಗಳಿಂದ ತಾಳೆಗರಿ ಸಂರಕ್ಷಿಸುತ್ತಾರೆ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಆದರಣೀಯ ಸ್ವಾಮಿಗಳ ಮತ್ತು ಅತಿಥಿಗಳ ಭೇಟಿ",
+          "sub": "2025 ರಿಂದ 2026",
+          "note": "ಕೆಲಸವನ್ನು ನೋಡುವುದಕ್ಕಾಗಿ ಬಂದ ಪೂಜ್ಯ ಸ್ವಾಮೀಜಿ ಮತ್ತು ಅತಿಥಿಗಳು.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/swamiji-lab-caa3bf27dc.jpg",
+              "alt": "ಸ್ವಾಮೀಜಿ ಪ್ರಯೋಗಶಾಲೆಗೆ ಭೇಟಿ ನೀಡುತ್ತಾರೆ"
+            },
+            {
+              "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+              "alt": "ಸ್ವಾಮೀಜಿ ನಮ್ಮ ಸಂರಕ್ಷಣಾ ತಂಡದೊಂದಿಗೆ, ಡಿಸೆಂಬರ್ 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+              "alt": "ಹಾಸನ್‌ನ ಉಪ ಆಯುಕ್ತ, ಪ್ರಯೋಗಾಲಯ, ಸೆಪ್ಟೆಂಬರ್ 2025"
+            },
+            {
+              "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+              "alt": "ಇಟಲಿ ನಿಂದ ಬಂದವರು ಗ್ರಂಥಗಳ ಸುತ್ತ ಸೇರಿಕೊಳ್ಳುತ್ತಾರೆ, ಜನವರಿ 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit4-478e519646.jpg",
+              "alt": "ಇಟಲಿಯ ಒಂದು ಅತಿಥಿ ಕೈಗಾರಿಕೆಯನ್ನು ಪ್ರಯತ್ನಿಸುತ್ತಾಳೆ"
+            },
+            {
+              "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+              "alt": "ಐರ್ಲೆಂಡ್‌ನಿಂದ ಬಂದೊಬ್ಬ ಭೇಟಿ ದಾರರು ಸಂರಕ್ಷಣಾ ಮೇಜಿನ ಮೇಲೆ, ಫೆಬ್ರವರಿ 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+              "alt": "ನೇಪಾಳದ ಭೇಟಿ ದಾರರು ತಾಳೆಗರಿ ಮರುಸೇರಿಸುವುದನ್ನು ನೋಡುವರು, ಜನವರಿ 2026"
+            },
+            {
+              "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+              "alt": "ಜೈನ್ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಬೆಂಗಳೂರು, ಏಪ್ರಿಲ್ 2026 ರ ಭೇಟಿ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಟ್ರಸ್ಟಿ ಭೇಟಿ",
+          "sub": "",
+          "note": "ನಮ್ಮ ಟ್ರಸ್ಟಿಗಳು ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ, ಸಂರಕ್ಷಕರ ಪಕ್ಕದಲ್ಲಿ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/founder-lab-c9d1277322.jpg",
+              "alt": "ಶ್ರೀ ಅಶೋಕ್ ಪಾಟ್ನಿ ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ"
+            },
+            {
+              "src": "/images/uploads/2026/trust1-1eb259fb58.jpg",
+              "alt": "ನಮ್ಮ ಟ್ರಸ್ಟಿಗಳು ಕೆಲಸವನ್ನು ಹತ್ತಿರದಿಂದ ನೋಡುತ್ತಾರೆ, ನವೆಂಬರ್ 2025"
+            },
+            {
+              "src": "/images/uploads/2026/trust2-d65c66a0a3.jpg",
+              "alt": "ಟ್ರಸ್ಟಿ ಮತ್ತು ಶ್ರವಣಬೆಲಗೋಲ ತಂಡ ಒಟ್ಟಿಗೆ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಕೆಲಸದ ಸ್ಥಳದಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ",
+          "sub": "",
+          "note": "ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ದುರಸ್ತಿಗೊಳಿಸುವುದು ಮತ್ತು ದಾಖಲಿಸುವುದು, ಒಂದು ತಾಳೆಗರಿಯಲ್ಲಿ ಒಂದೇ ಬಾರಿ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/lab-at-work-ac08054c19.jpg",
+              "alt": "ರಕ್ಷಕರು ಕೆಲಸದಲ್ಲಿ"
+            },
+            {
+              "src": "/images/uploads/2026/hero-conservation-73c8db8417.jpg",
+              "alt": "ಜಪಾನಿ ಟಿಶ್ಯೂ ಬಳಸಿ ತಾಳೆಗರಿ ಮರುಸೇರಿಸುವುದು"
+            },
+            {
+              "src": "/images/uploads/2026/palm-swab-09a5744446.jpg",
+              "alt": "ತಾಳೆಗರಿ ಸ್ವಚ್ಛಗೊಳಿಸುವುದು, ಸಾಲು ಪ್ರತಿ ಸಾಲು"
+            },
+            {
+              "src": "/images/uploads/2026/palm-cleaning-574ec7c233.jpg",
+              "alt": "ತಾಳೆಗರಿಯ ಮೇಲ್ಮೈ ಸ್ವಚ್ಛತೆ"
+            },
+            {
+              "src": "/images/uploads/2026/lab-shravanabelagola-01cbcbf6c5.jpg",
+              "alt": "ಬಹುಬಲಿ ಪ್ರಾಕೃತ ಭವನದಲ್ಲಿ ಪ್ರಯೋಗಾಲಯ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ತಾಳೆಗರಿ ಸಂರಕ್ಷಣಾ ಕಾರ್ಯಾಗಾರ",
+          "sub": "ಜನವರಿ 2026",
+          "note": "ಮೂರು ದಿನಗಳ ಕಲಿಕೆ, ತಾಳೆಗರಿ ಮೇಲೆ ಕೈಯಿಂದ, ನಮ್ಮ ಶ್ರವಣಬೆಲಗೋಳ ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ.",
+          "photos": [],
+          "videos": []
+        }
+      ]
     }
   ],
   "applied": []
