@@ -1,6 +1,6 @@
 {
-  "revision": 14,
-  "updatedAt": "2026-12-18T14:07:32.911Z",
+  "revision": 15,
+  "updatedAt": "2026-12-18T14:09:49.430Z",
   "ops": [
     {
       "path": [
@@ -4729,6 +4729,84 @@
           "note": "ಮೂರು ದಿನಗಳ ಕಲಿಕೆ, ತಾಳೆಗರಿ ಮೇಲೆ ಕೈಯಿಂದ, ನಮ್ಮ ಶ್ರವಣಬೆಲಗೋಳ ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ.",
           "photos": [],
           "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/shop1-5825e176db.jpg",
+          "alt": "Conservators learn side by side at the workshop table"
+        },
+        {
+          "src": "/images/uploads/2026/shop2-089786ffe4.jpg",
+          "alt": "Reading the condition of a palm-leaf grantha together"
+        },
+        {
+          "src": "/images/uploads/2026/shop4-5a6396933f.jpg",
+          "alt": "A sapling planted to remember the workshop"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/shop1-5825e176db.jpg",
+          "alt": "संरक्षक कार्यशाला की मेज पर साथ‑साथ सीखते हैं"
+        },
+        {
+          "src": "/images/uploads/2026/shop2-089786ffe4.jpg",
+          "alt": "ताड़पत्र ग्रंथ की स्थिति पढ़ना"
+        },
+        {
+          "src": "/images/uploads/2026/shop4-5a6396933f.jpg",
+          "alt": "कार्यशाला की स्मृति में लगाया गया पौधा"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/shop1-5825e176db.jpg",
+          "alt": "ಸಂರಕ್ಷಕರು ಕಾರ್ಯಾಗಾರದ ಮೇಜಿನ ಮೇಲೆ ಪಕ್ಕಪಕ್ಕನೆ ಕಲಿಯುತ್ತಾರೆ"
+        },
+        {
+          "src": "/images/uploads/2026/shop2-089786ffe4.jpg",
+          "alt": "ತಾಳೆಗರಿ ಗ್ರಂಥದ ಸ್ಥಿತಿಯನ್ನು ಓದುವುದು"
+        },
+        {
+          "src": "/images/uploads/2026/shop4-5a6396933f.jpg",
+          "alt": "ಕಾರ್ಯಾಗಾರವನ್ನು ನೆನಪಿಸಲು ನೆಟ್ಟ ಮಗು"
         }
       ]
     }
