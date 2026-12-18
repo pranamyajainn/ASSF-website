@@ -1,6 +1,6 @@
 {
-  "revision": 15,
-  "updatedAt": "2026-12-18T14:09:49.430Z",
+  "revision": 16,
+  "updatedAt": "2026-12-18T14:36:16.783Z",
   "ops": [
     {
       "path": [
@@ -4807,6 +4807,270 @@
         {
           "src": "/images/uploads/2026/shop4-5a6396933f.jpg",
           "alt": "ಕಾರ್ಯಾಗಾರವನ್ನು ನೆನಪಿಸಲು ನೆಟ್ಟ ಮಗು"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+          "alt": "The inauguration at Shravanabelagola"
+        },
+        {
+          "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+          "alt": "Palm-leaf granthas laid out at the start"
+        },
+        {
+          "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+          "alt": "Swamiji and revered Munis at the laboratory door"
+        },
+        {
+          "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+          "alt": "A full hall for the launch of the manuscript conservation campaign"
+        },
+        {
+          "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+          "alt": "Revered Munis and Swamiji bless the beginning"
+        },
+        {
+          "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+          "alt": "Paper and palm-leaf manuscripts, introduced to the guests of the day"
+        },
+        {
+          "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+          "alt": "Swamiji tends a palm leaf with his own hands"
+        },
+        {
+          "src": "/images/uploads/2026/inaug6-066d65d785.jpg",
+          "alt": "Swamiji as the laboratory opens its doors"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+          "alt": "श्रावणबेलगोल में उद्घाटन"
+        },
+        {
+          "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+          "alt": "ताड़पत्र ग्रंथ प्रारम्भ में रखे गए"
+        },
+        {
+          "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+          "alt": "स्वामीजी और पूज्य मुनि प्रयोगशाला के द्वार पर"
+        },
+        {
+          "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+          "alt": "पांडुलिपि संरक्षण अभियान के शुभारंभ के लिए एक पूर्ण हॉल"
+        },
+        {
+          "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+          "alt": "आदरणीय मुनियों और स्वामीजी ने शुरुआत को आशीर्वाद दिया"
+        },
+        {
+          "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+          "alt": "पत्र और ताड़पत्र ग्रंथ, दिन के मेहमानों को प्रस्तुत किए गए"
+        },
+        {
+          "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+          "alt": "स्वामीजी अपने हाथों से ताड़पत्र की देखभाल करते हैं"
+        },
+        {
+          "src": "/images/uploads/2026/inaug6-066d65d785.jpg",
+          "alt": "स्वामीजी, प्रयोगशाला अपने द्वार खोलती है"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sbg-inauguration-0b8084d53a.jpg",
+          "alt": "ಶ್ರಾವಣಬೆಲಗೋಲದಲ್ಲಿ ಉದ್ಘಾಟನೆ"
+        },
+        {
+          "src": "/images/uploads/2026/sbg-granthas-b8727d9713.jpg",
+          "alt": "ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು ಆರಂಭದಲ್ಲಿ ಇಡಲಾಗಿದೆ"
+        },
+        {
+          "src": "/images/uploads/2026/inaug1-db370ec1ce.jpg",
+          "alt": "ಸ್ವಾಮೀಜಿ ಮತ್ತು ಪೂಜ್ಯ ಮುನಿಗಳು ಪ್ರಯೋಗಶಾಲೆಯ ಬಾಗಿಲಲ್ಲಿ"
+        },
+        {
+          "src": "/images/uploads/2026/inaug2-fe8a1bf8ac.jpg",
+          "alt": "ಪಾಂಡುಲಿಪಿ ಸಂರಕ್ಷಣಾ ಅಭಿಯಾನದ ಪ್ರಾರಂಭಕ್ಕಾಗಿ ಪೂರ್ಣ ಹಾಲ್"
+        },
+        {
+          "src": "/images/uploads/2026/inaug3-82504ee4c4.jpg",
+          "alt": "ಆದರಣೀಯ ಮುನಿಗಳು ಮತ್ತು ಸ್ವಾಮೀಜಿ ಆರಂಭವನ್ನು ಆಶೀರ್ವದಿಸಿದರು"
+        },
+        {
+          "src": "/images/uploads/2026/inaug4-95f7f5eea4.jpg",
+          "alt": "ಪತ್ರ ಮತ್ತು ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, ದಿನದ ಅತಿಥಿಗಳಿಗೆ ಪರಿಚಯಿಸಲಾಯಿತು"
+        },
+        {
+          "src": "/images/uploads/2026/inaug5-4f29ce21f2.jpg",
+          "alt": "ಸ್ವಾಮೀಜಿ ತನ್ನ ಕೈಗಳಿಂದ ತಾಳೆಗರಿ ಸಂರಕ್ಷಿಸುತ್ತಾರೆ"
+        },
+        {
+          "src": "/images/uploads/2026/inaug6-066d65d785.jpg",
+          "alt": "ಸ್ವಾಮೀಜಿ, ಪ್ರಯೋಗಶಾಲೆ ತನ್ನ ಬಾಗಿಲುಗಳನ್ನು ತೆರೆಯುತ್ತದೆ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+          "alt": "Swamiji with our conservation team, December 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+          "alt": "The Deputy Commissioner of Hassan at the laboratory, September 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+          "alt": "Visitors from Italy gather around the granthas, January 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit4-478e519646.jpg",
+          "alt": "A guest from Italy tries her hand at the craft"
+        },
+        {
+          "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+          "alt": "A visitor from Ireland at the conservation table, February 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+          "alt": "Visitors from Nepal watch a palm leaf being mended, January 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+          "alt": "A visit from Jain University, Bengaluru, April 2026"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+          "alt": "स्वामीजी हमारे संरक्षण टीम के साथ, दिसंबर 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+          "alt": "हासन के उप आयुक्त, प्रयोगशाला, सितम्बर 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+          "alt": "इटली के आगंतुक ग्रंथों के चारों ओर इकट्ठा होते हैं, जनवरी 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit4-478e519646.jpg",
+          "alt": "इटली की एक अतिथि शिल्प को आज़माती है"
+        },
+        {
+          "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+          "alt": "आयरलैंड से एक आगंतुक संरक्षण तालिका पर, फरवरी 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+          "alt": "नेपाल के आगंतुक ताड़पत्र की मरम्मत देखते हैं, जनवरी 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+          "alt": "जैन विश्वविद्यालय, बेंगलुरु, अप्रैल 2026 की यात्रा"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visit1-d3771cdb7c.jpg",
+          "alt": "ಸ್ವಾಮೀಜಿ ನಮ್ಮ ಸಂರಕ್ಷಣಾ ತಂಡದೊಂದಿಗೆ, ಡಿಸೆಂಬರ್ 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit2-74f83e3305.jpg",
+          "alt": "ಹಾಸನ್‌ನ ಉಪ ಆಯುಕ್ತ, ಪ್ರಯೋಗಾಲಯ, ಸೆಪ್ಟೆಂಬರ್ 2025"
+        },
+        {
+          "src": "/images/uploads/2026/visit3-9c43b5dce3.jpg",
+          "alt": "ಇಟಲಿ ನಿಂದ ಬಂದವರು ಗ್ರಂಥಗಳ ಸುತ್ತ ಸೇರಿಕೊಳ್ಳುತ್ತಾರೆ, ಜನವರಿ 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit4-478e519646.jpg",
+          "alt": "ಇಟಲಿಯ ಒಂದು ಅತಿಥಿ ಕೈಗಾರಿಕೆಯನ್ನು ಪ್ರಯತ್ನಿಸುತ್ತಾಳೆ"
+        },
+        {
+          "src": "/images/uploads/2026/visit5-f51df402d6.jpg",
+          "alt": "ಐರ್ಲೆಂಡ್‌ನಿಂದ ಬಂದೊಬ್ಬ ಭೇಟಿ ದಾರರು ಸಂರಕ್ಷಣಾ ಮೇಜಿನ ಮೇಲೆ, ಫೆಬ್ರವರಿ 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit6-e134e66599.jpg",
+          "alt": "ನೇಪಾಳದ ಭೇಟಿ ದಾರರು ತಾಳೆಗರಿ ಮರುಸೇರಿಸುವುದನ್ನು ನೋಡುವರು, ಜನವರಿ 2026"
+        },
+        {
+          "src": "/images/uploads/2026/visit7-2a2b6fa763.jpg",
+          "alt": "ಜೈನ್ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಬೆಂಗಳೂರು, ಏಪ್ರಿಲ್ 2026 ರ ಭೇಟಿ"
         }
       ]
     }
