@@ -1,6 +1,6 @@
 {
-  "revision": 18,
-  "updatedAt": "2026-12-18T15:05:31.945Z",
+  "revision": 19,
+  "updatedAt": "2026-12-18T15:38:32.252Z",
   "ops": [
     {
       "path": [
@@ -4905,6 +4905,860 @@
           "alt": "ತ್ರಿರಂಗದ ಕೆಳಗೆ ಒಟ್ಟಿಗೆ ನಿಂತು"
         }
       ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "name": "The Laboratory at Work",
+          "sub": "2022 to 2024",
+          "note": "Paper and palm-leaf folios, cleaned and mended by hand.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+              "alt": "A conservator at work"
+            },
+            {
+              "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+              "alt": "Cleaning a paper folio"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+              "alt": "Paper folios after conservation"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Visits and Blessings",
+          "sub": "2022 to 2024",
+          "note": "Guests at the conservation table.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+              "alt": "Visitors at the conservation table"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Completion and Handover",
+          "sub": "September 2024",
+          "note": "The collection, safe in archival boxes, back with its custodians.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+              "alt": "Conserved manuscripts in archival boxes"
+            },
+            {
+              "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+              "alt": "A conserved manuscript in its wrapper"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+              "alt": "Kumbhoj Bahubali"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Training Programme",
+          "sub": "March 2022",
+          "note": "New hands learn the patient craft of caring for manuscripts.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "name": "कार्य में प्रयोगशाला",
+          "sub": "2022 से 2024",
+          "note": "पेपर और ताड़पत्र पत्र, हाथ से साफ़ और मरम्मत किए गए।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+              "alt": "संरक्षक कार्य में"
+            },
+            {
+              "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+              "alt": "पत्र की सफ़ाई"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+              "alt": "संरक्षण के बाद पत्र"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "दर्शन और आशीर्वाद",
+          "sub": "2022 से 2024",
+          "note": "संरक्षण तालिका पर अतिथि।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+              "alt": "संरक्षण टेबल पर आगंतुक"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "समाप्ति और हस्तांतरण",
+          "sub": "सितंबर 2024",
+          "note": "संग्रह, अभिलेखीय बक्सों में सुरक्षित, अपने संरक्षकों के साथ वापस।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+              "alt": "अभिलेखीय बक्सों में संरक्षित ग्रंथ"
+            },
+            {
+              "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+              "alt": "संरक्षित ग्रंथ अपने आवरण में"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+              "alt": "कुम्भोज बहुबली"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "प्रशिक्षण कार्यक्रम",
+          "sub": "मार्च 2022",
+          "note": "नई हाथों से पांडुलिपियों की देखभाल की धैर्यपूर्ण कला सीखते हैं।",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "name": "ಕೆಲಸದಲ್ಲಿನ ಪ್ರಯೋಗಶಾಲೆ",
+          "sub": "2022 ರಿಂದ 2024",
+          "note": "ಪೇಪರ್ ಮತ್ತು ತಾಳೆಗರಿ ಪತ್ರಗಳು, ಕೈಯಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಮತ್ತು ಸರಿಪಡಿಸಲಾಗಿದೆ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/conservator-kumbhoj-25a668cab4.jpg",
+              "alt": "ಸಂರಕ್ಷಕ ಕೆಲಸದಲ್ಲಿ"
+            },
+            {
+              "src": "/images/uploads/2026/paper-cleaning-91116ec5fd.jpg",
+              "alt": "ಪತ್ರದ ಸ್ವಚ್ಛತೆ"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-folios-fd549513ff.jpg",
+              "alt": "ಸಂರಕ್ಷಣೆಯ ನಂತರ ಪತ್ರ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ದರ್ಶನೆ ಮತ್ತು ಆಶೀರ್ವಾದ",
+          "sub": "2022 ರಿಂದ 2024",
+          "note": "ಸಂರಕ್ಷಣಾ ಮೇಜಿನಲ್ಲಿರುವ ಅತಿಥಿಗಳು.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+              "alt": "ಸಂರಕ್ಷಣಾ ಟೇಬಲ್‌ನಲ್ಲಿ ಭೇಟಿ ದಾರರು"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ ಮತ್ತು ಹಸ್ತಾಂತರ",
+          "sub": "ಸೆಪ್ಟೆಂಬರ್ 2024",
+          "note": "ಸಂಗ್ರಹ, ಸಂರಕ್ಷಣಾ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಸುರಕ್ಷಿತ, ಅದರ ಸಂರಕ್ಷಕರೊಂದಿಗೆ ಹಿಂತಿರುಗಿದೆ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/boxes-shelf-8b826cd61f.jpg",
+              "alt": "ಅಭಿಲೇಖ ಬಾಕ್ಸ್‌ಗಳಲ್ಲಿ ಸಂರಕ್ಷಿತ ಗ್ರಂಥಗಳು"
+            },
+            {
+              "src": "/images/uploads/2026/paper-conserved-cf5b35a15c.jpg",
+              "alt": "ಸಂರಕ್ಷಿತ ಗ್ರಂಥ ಅದರ ಆವರಣದಲ್ಲಿ"
+            },
+            {
+              "src": "/images/uploads/2026/kumbhoj-site-b8bb539309.jpg",
+              "alt": "ಕುಂಭೋಜ್ ಬಹುಬಲಿ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ತರಬೇತಿ ಕಾರ್ಯಕ್ರಮ",
+          "sub": "ಮಾರ್ಚ್ 2022",
+          "note": "ಹೊಸ ಕೈಗಳು ಪಾಂಡುಲಿಪಿಗಳ ಸಂರಕ್ಷಣೆಯ ಸಹನಶೀಲ ಕೌಶಲ್ಯವನ್ನು ಕಲಿಯುತ್ತವೆ.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+          "alt": "Visitors at the conservation table"
+        },
+        {
+          "src": "/images/uploads/2026/kvs1-50e6efb66a.jpg",
+          "alt": "Revered Munis gather around the manuscripts, July 2024"
+        },
+        {
+          "src": "/images/uploads/2026/kvs2-bc073994ae.jpg",
+          "alt": "Visitors study the folios with our team"
+        },
+        {
+          "src": "/images/uploads/2026/kvs3-a8dc578c52.jpg",
+          "alt": "A conservator explains a treated folio"
+        },
+        {
+          "src": "/images/uploads/2026/kvs4-38d6696e39.jpg",
+          "alt": "Guests and the Kumbhoj team together"
+        },
+        {
+          "src": "/images/uploads/2026/kvs5-9e7cb04301.jpg",
+          "alt": "A moment of thanks at the laboratory"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+          "alt": "संरक्षण टेबल पर आगंतुक"
+        },
+        {
+          "src": "/images/uploads/2026/kvs1-50e6efb66a.jpg",
+          "alt": "पूज्य मुनियों ने ग्रंथों के चारों ओर इकट्ठा किया, जुलाई 2024"
+        },
+        {
+          "src": "/images/uploads/2026/kvs2-bc073994ae.jpg",
+          "alt": "आगंतुक हमारी टीम के साथ पत्रों का अध्ययन करते हैं"
+        },
+        {
+          "src": "/images/uploads/2026/kvs3-a8dc578c52.jpg",
+          "alt": "एक संरक्षक एक उपचारित पत्र की व्याख्या करता है"
+        },
+        {
+          "src": "/images/uploads/2026/kvs4-38d6696e39.jpg",
+          "alt": "मेहमान और कुंभोज टीम साथ में"
+        },
+        {
+          "src": "/images/uploads/2026/kvs5-9e7cb04301.jpg",
+          "alt": "प्रयोगशाला में एक क्षणिक धन्यवाद"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        1,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/visitors-kumbhoj-fa47aee9f7.jpg",
+          "alt": "ಸಂರಕ್ಷಣಾ ಟೇಬಲ್‌ನಲ್ಲಿ ಭೇಟಿ ದಾರರು"
+        },
+        {
+          "src": "/images/uploads/2026/kvs1-50e6efb66a.jpg",
+          "alt": "ಆದರಣೀಯ ಮುನಿಗಳು ಗ್ರಂಥಗಳ ಸುತ್ತ ಸೇರಿದ್ದಾರೆ, ಜುಲೈ 2024"
+        },
+        {
+          "src": "/images/uploads/2026/kvs2-bc073994ae.jpg",
+          "alt": "ಭೇಟಿಗರು ನಮ್ಮ ತಂಡದೊಂದಿಗೆ ಪತ್ರಗಳ ಅಧ್ಯಯನ ಮಾಡುತ್ತಾರೆ"
+        },
+        {
+          "src": "/images/uploads/2026/kvs3-a8dc578c52.jpg",
+          "alt": "ಒಂದು ಸಂರಕ್ಷಕ ಚಿಕಿತ್ಸೆ ಪಡೆದ ಪತ್ರವನ್ನು ವಿವರಿಸುತ್ತಾನೆ"
+        },
+        {
+          "src": "/images/uploads/2026/kvs4-38d6696e39.jpg",
+          "alt": "ಅತಿಥಿಗಳು ಮತ್ತು ಕುಂಭೋಜ್ ತಂಡ ಒಟ್ಟಿಗೆ"
+        },
+        {
+          "src": "/images/uploads/2026/kvs5-9e7cb04301.jpg",
+          "alt": "ಪ್ರಯೋಗಶಾಲೆಯಲ್ಲಿ ಒಂದು ಕ್ಷಣದ ಧನ್ಯವಾದ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "name": "Samudaya Bhavan, Yarnal",
+          "sub": "",
+          "note": "A community hall, dining hall, kitchen and dharamshala, on land given by three community members, ready for the village's gatherings, discourses and guests.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+              "alt": "The Bhavan under construction"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "The Bhavan Today",
+          "sub": "",
+          "note": "Ready for the village's gatherings, discourses and guests.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+              "alt": "The Samudaya Bhavan, Yarnal"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Teachers' Resting Space, Hosur",
+          "sub": "",
+          "note": "An old building turned into 14 rooms where the teachers of two schools can rest.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "Clean Sanitation",
+          "sub": "",
+          "note": "Toilet blocks for schools and villages, and public blocks at Yarnal built with the Zilla Panchayat, on land given by the Mandir Committee.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "name": "निर्माण",
+          "sub": "",
+          "note": "समुदाय द्वारा दी गई भूमि पर उभरता भवन।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+              "alt": "निर्माणाधीन भवन"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "समुदाय भवन, यरनाल",
+          "sub": "यरनाल, बेलगावी ज़िला",
+          "note": "सामुदायिक हॉल, भोजन कक्ष, रसोई और धर्मशाला, समुदाय के सदस्यों द्वारा दी गई भूमि पर।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+              "alt": "समुदाय भवन, यरनाल"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "शिक्षकों का विश्राम स्थल, होसुर",
+          "sub": "",
+          "note": "एक पुरानी इमारत को 14 कमरों में बदल दिया गया जहाँ दो स्कूलों के शिक्षक विश्राम कर सकते हैं।",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "स्वच्छ स्वच्छता",
+          "sub": "",
+          "note": "स्कूलों और गांवों के लिए शौचालय ब्लॉक्स, और यार्नाल में सार्वजनिक ब्लॉक्स ज़िला पंचायत के साथ मिलकर निर्मित, मंदिर समिति द्वारा दी गई जमीन पर।",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "name": "ನಿರ್ಮಾಣ",
+          "sub": "",
+          "note": "ಸಮುದಾಯದಿಂದ ನೀಡಿದ ಜಮೀನಿನಲ್ಲಿ ಉದಯಿಸುತ್ತಿರುವ ಭವನ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+              "alt": "ನಿರ್ಮಾಣದಲ್ಲಿರುವ ಭವನ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ",
+          "sub": "ಯರನಾಳ, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ",
+          "note": "ಸಮುದಾಯದ ಸದಸ್ಯರು ನೀಡಿದ ಜಮೀನಿನಲ್ಲಿ ಸಮುದಾಯ ಸಭಾಂಗಣ, ಭೋಜನ ಶಾಲೆ, ಅಡುಗೆಮನೆ ಮತ್ತು ಧರ್ಮಶಾಲೆ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/hero-infrastructure-cce25e31c2.jpg",
+              "alt": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೋಸೂರು",
+          "sub": "",
+          "note": "ಒಂದು ಹಳೆಯ ಕಟ್ಟಡವನ್ನು 14 ಕೊಠಡಿಗಳಾಗಿ ಪರಿವರ್ತಿಸಲಾಗಿದೆ, ಅಲ್ಲಿ ಎರಡು ಶಾಲೆಗಳ ಶಿಕ್ಷಕರು ವಿಶ್ರಾಂತಿ ಪಡೆಯಬಹುದು.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "ಸ್ವಚ್ಛ ಸ್ವಚ್ಛತೆ",
+          "sub": "",
+          "note": "ಶಾಲೆಗಳು ಮತ್ತು ಗ್ರಾಮಗಳಿಗಾಗಿ ಶೌಚಾಲಯ ಬ್ಲಾಕ್ಸ್, ಮತ್ತು ಯಾರ್ನಾಲ್‌ನಲ್ಲಿ ಸಾರ್ವಜನಿಕ ಬ್ಲಾಕ್ಸ್ ಜಿಲ್ಲಾ ಪಂಚಾಯತ್ ಜೊತೆ ನಿರ್ಮಿಸಲಾಯಿತು, ದೇವಸ್ಥಾನ ಸಮಿತಿಯಿಂದ ನೀಡಲಾದ ಜಮೀನಿನ ಮೇಲೆ.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "name"
+      ],
+      "scope": "en",
+      "value": "Infrastructure Development"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "line"
+      ],
+      "scope": "en",
+      "value": "A community hall at Yarnal, a resting space for teachers at Hosur, and clean sanitation for schools and villages."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "name": "Heart Check-up and Blood Donation, Bengaluru",
+          "sub": "17 April 2019",
+          "note": "178 heart screenings and 78 units of blood, on Mahaveer Jayanti.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+              "alt": "Blood donation, Bengaluru"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Dadagadapura, Mandya",
+          "sub": "30 June 2019",
+          "note": "1,100 people cared for in a single day.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+              "alt": "Children at the camp"
+            },
+            {
+              "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+              "alt": "The Mandya camp"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Yarnal, Belagavi",
+          "sub": "11 July 2019",
+          "note": "1,800 people cared for, and 78 cataract surgeries given free.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+              "alt": "Our camp team"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "At the Camps",
+          "sub": "2019",
+          "note": "Doctors and families, face to face.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+              "alt": "A doctor checks the youngest"
+            },
+            {
+              "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+              "alt": "A consultation at the camp"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "Flood Relief, Belagavi District",
+          "sub": "August 2019",
+          "note": "Survival kits for six villages, and help for 262 families to rebuild their homes.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "Lockdown Relief, Bengaluru",
+          "sub": "April to May 2020",
+          "note": "With 15 fellow organisations, 7,77,534 meals and 2,795 grain kits reached families across the city.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "Books and Stationery, Yarnal Schools",
+          "sub": "2019",
+          "note": "Books and stationery for 500 students, handed to every child in three village schools.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "name": "हृदय जांच और रक्तदान, बेंगलुरु",
+          "sub": "17 अप्रैल 2019",
+          "note": "178 हृदय स्क्रीनिंग और 78 रक्त इकाइयाँ, महावीर जयंती पर।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+              "alt": "रक्तदान, बेंगलुरु"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "दादागडापुरा, ಮಂಡ्य",
+          "sub": "30 जून 2019",
+          "note": "1,100 लोगों की एक ही दिन में देखभाल की गई।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+              "alt": "शिबिर में बच्चे"
+            },
+            {
+              "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+              "alt": "मंड्या शिविर"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "यार्नाल, बेलगावी",
+          "sub": "11 जुलाई 2019",
+          "note": "1,800 लोगों की देखभाल की गई, और 78 मोतियाबिंद सर्जरी मुफ्त में दी गईं।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+              "alt": "हमारी शिविर टीम"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "कैंपों पर",
+          "sub": "2019",
+          "note": "डॉक्टर और परिवार, आमने‑सामने।",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+              "alt": "एक डॉक्टर सबसे छोटे की जाँच करता है"
+            },
+            {
+              "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+              "alt": "कैंप में परामर्श"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "बाढ़ राहत, बेलगावी जिला",
+          "sub": "अगस्त 2019",
+          "note": "छह गांवों के लिए सर्वाइवल किट्स, और 262 परिवारों की मदद उनके घरों को पुनर्निर्माण करने में।",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "लॉकडाउन राहत, बेंगलुरु",
+          "sub": "अप्रैल से मई 2020",
+          "note": "15 साथी संगठनों के साथ, 7,77,534 भोजन और 2,795 अनाज किट्स ने शहर भर में परिवारों तक पहुँचाया।",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "बुक्स एंड स्टेशनरी, यार्नाल स्कूल्स",
+          "sub": "2019",
+          "note": "500 छात्रों के लिए किताबें और स्टेशनरी, तीन गाँव स्कूलों में प्रत्येक बच्चे को दी गई।",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "name": "ಹೃದಯ ಪರೀಕ್ಷೆ ಮತ್ತು ರಕ್ತ ದಾನ, ಬೆಂಗಳೂರು",
+          "sub": "17 ಏಪ್ರಿಲ್ 2019",
+          "note": "178 ಹೃದಯ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು 78 ರಕ್ತ ಘಟಕಗಳು, ಮಹಾವೀರ ಜಯಂತಿ ದಿನದಲ್ಲಿ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-blood-a26cc379b3.jpg",
+              "alt": "ರಕ್ತದಾನ, ಬೆಂಗಳೂರು"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ದಾದಾಗಡಾಪುರ, ಮಂಡ್ಯ",
+          "sub": "30 ಜೂನ್ 2019",
+          "note": "1,100 ಜನರನ್ನು ಒಂದು ದಿನದಲ್ಲಿ ನೋಡಿಕೊಳ್ಳಲಾಗಿದೆ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-mandya-f91b1c9e0f.jpg",
+              "alt": "ಕ್ಯಾಂಪಿನಲ್ಲಿ ಮಕ್ಕಳು"
+            },
+            {
+              "src": "/images/uploads/2026/camp-mandya-2-d2aeeaa763.jpg",
+              "alt": "ಮಂಡ್ಯಾ ಶಿಬಿರ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಯಾರ್ನಾಲ್, ಬೆಳಗಾವಿ",
+          "sub": "11 ಜುಲೈ 2019",
+          "note": "1,800 ಜನರಿಗೆ ಆರೈಕೆ ನೀಡಲಾಗಿದೆ, ಮತ್ತು 78 ಕಟರಾಕ್ಟ್ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗಳು ಉಚಿತವಾಗಿ ನೀಡಲಾಗಿದೆ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-banner-f755cbb3a2.jpg",
+              "alt": "ನಮ್ಮ ಶಿಬಿರ ತಂಡ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಕ್ಯಾಂಪುಗಳಲ್ಲಿ",
+          "sub": "2019",
+          "note": "ಡಾಕ್ಟರ್‌ಗಳು ಮತ್ತು ಕುಟುಂಬಗಳು, ಮುಖಾಮುಖಿಯಾಗಿ.",
+          "photos": [
+            {
+              "src": "/images/uploads/2026/camp-children-dc630553c8.jpg",
+              "alt": "ಒಬ್ಬ ವೈದ್ಯರು ಅತೀ ಚಿಕ್ಕವನನ್ನು ಪರೀಕ್ಷಿಸುತ್ತಾರೆ"
+            },
+            {
+              "src": "/images/uploads/2026/camp-consult-d795b75a34.jpg",
+              "alt": "ಕ್ಯಾಂಪಿನಲ್ಲಿ ಸಲಹೆ"
+            }
+          ],
+          "videos": []
+        },
+        {
+          "name": "ಪ್ರವಾಹ ಸಹಾಯ, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ",
+          "sub": "ಆಗಸ್ಟ್ 2019",
+          "note": "ಆರು ಗ್ರಾಮಗಳಿಗಾಗಿ ಸರ್ವೈವಲ್ ಕಿಟ್‌ಗಳು, ಮತ್ತು 262 ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಗಳನ್ನು ಪುನರ್ ನಿರ್ಮಾಣ ಮಾಡಲು ಸಹಾಯ.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "ಲಾಕ್‌ಡೌನ್ ರಿಲೀಫ್, ಬೆಂಗಳೂರು",
+          "sub": "ಏಪ್ರಿಲ್ ರಿಂದ ಮೇ 2020",
+          "note": "15 ಸಹಭಾಗಿ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ, 7,77,534 ಊಟಗಳು ಮತ್ತು 2,795 ಧಾನ್ಯ ಕಿಟ್‌ಗಳು ನಗರದಲ್ಲಿ ಕುಟುಂಬಗಳಿಗೆ ತಲುಪಿವೆ.",
+          "photos": [],
+          "videos": []
+        },
+        {
+          "name": "ಬುಕ್ಸ್ ಅಂಡ್ ಸ್ಟೇಷನರಿ, ಯಾರ್ನಾಲ್ ಶಾಲೆಗಳು",
+          "sub": "2019",
+          "note": "500 ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪುಸ್ತಕಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ, ಮೂರು ಗ್ರಾಮ ಶಾಲೆಗಳಲ್ಲಿ ಪ್ರತಿ ಮಕ್ಕಳಿಗೆ ನೀಡಲಾಗಿದೆ.",
+          "photos": [],
+          "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "name"
+      ],
+      "scope": "en",
+      "value": "Community Services"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "line"
+      ],
+      "scope": "en",
+      "value": "Five health camps that cared for more than 3,500 people, relief through floods and lockdown, and support for children through their schooling."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "line"
+      ],
+      "scope": "hi",
+      "value": "पाँच स्वास्थ्य शिविरों ने 3,500 से अधिक लोगों की देखभाल की, बाढ़ और लॉकडाउन के माध्यम से राहत प्रदान की, और बच्चों को उनकी पढ़ाई में समर्थन दिया।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "line"
+      ],
+      "scope": "kn",
+      "value": "ಐದು ಆರೋಗ್ಯ ಶಿಬಿರಗಳು 3,500 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಜನರಿಗೆ ಆರೈಕೆ ನೀಡಿದವು, ಮಳೆ ಮತ್ತು ಲಾಕ್‌ಡೌನ್ ಮೂಲಕ ನೆರವು ನೀಡಿದವು, ಮತ್ತು ಮಕ್ಕಳನ್ನು ಅವರ ಶಾಲಾ ಶಿಕ್ಷಣದಲ್ಲಿ ಬೆಂಬಲಿಸಿದವು."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "name"
+      ],
+      "scope": "hi",
+      "value": "अवसंरचना विकास"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "name"
+      ],
+      "scope": "kn",
+      "value": "ಅವಸಂರಚನಾ ಅಭಿವೃದ್ಧಿ"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "line"
+      ],
+      "scope": "hi",
+      "value": "यार्नाल में एक सामुदायिक हॉल, होसुर में शिक्षकों के लिए विश्राम स्थल, और स्कूलों व गांवों के लिए स्वच्छ स्वच्छता।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "line"
+      ],
+      "scope": "kn",
+      "value": "ಯಾರ್ನಾಲ್‌ನಲ್ಲಿ ಸಮುದಾಯ ಹಾಲ್, ಹೋಸೂರಿನಲ್ಲಿ ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಮತ್ತು ಶಾಲೆಗಳು ಹಾಗೂ ಗ್ರಾಮಗಳಿಗಾಗಿ ಸ್ವಚ್ಛ ಸ್ವಚ್ಛತೆ."
     }
   ],
   "applied": []
