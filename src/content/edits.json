@@ -1,6 +1,6 @@
 {
-  "revision": 21,
-  "updatedAt": "2026-12-18T15:47:26.586Z",
+  "revision": 22,
+  "updatedAt": "2026-12-18T15:58:30.198Z",
   "ops": [
     {
       "path": [
@@ -1121,28 +1121,6 @@
       ],
       "scope": "kn",
       "value": "ಕುಂಭೋಜ ಪೂರ್ಣ: 1,399 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು, ಸಂಪೂರ್ಣ ಡಿಜಿಟಲೀಕರಣ"
-    },
-    {
-      "path": [
-        "home",
-        "field",
-        "items",
-        2,
-        "body"
-      ],
-      "scope": "en",
-      "value": "An MoU with the Shravanabelagola Matha trust strengthens our shared care for 2,695 palm-leaf granthas."
-    },
-    {
-      "path": [
-        "home",
-        "field",
-        "items",
-        2,
-        "body"
-      ],
-      "scope": "hi",
-      "value": "श्रवणबेलगोला मठ न्यास के साथ हुए समझौता‑पत्र (MoU) से 2,695 ताड़पत्र ग्रंथों की हमारी साझा देखभाल और मज़बूत हुई है।"
     },
     {
       "path": [
@@ -4518,6 +4496,402 @@
           ]
         }
       ]
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "journey",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Alongside 15 fellow organisations, the Foundation shared 7,77,534 meal packets and 2,795 grain kits with families across the city."
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "journey",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "15 सहयोगी संस्थाओं के साथ, फाउंडेशन ने पूरे शहर के परिवारों तक 7,77,534 भोजन पैकेट और 2,795 राशन किट पहुँचाए।"
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "journey",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "15 ಸಹ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ, ಫೌಂಡೇಶನ್ ನಗರಾದ್ಯಂತ ಕುಟುಂಬಗಳಿಗೆ 7,77,534 ಊಟದ ಪೊಟ್ಟಣಗಳು ಮತ್ತು 2,795 ದಿನಸಿ ಕಿಟ್‌ಗಳನ್ನು ಹಂಚಿದೆ."
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "items"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "date": "November 2026",
+          "place": "Karanja Lad",
+          "kind": "",
+          "title": "",
+          "body": "Conservation begins on the Sengan Temple collection, the third of Karanja Lad's four historic repositories. In the same month, a revered Muni visits the Foundation's laboratory and sees the manuscripts at close hand.",
+          "image": {
+            "src": "/images/uploads/2026/muni1-f0c8201568.jpg",
+            "alt": "A revered Muni at the Foundation's Karanja Lad laboratory"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "24 October 2026",
+          "place": "Karanja Lad",
+          "kind": "Event",
+          "title": "",
+          "body": "An MoU with the Sengan Temple opens the third of Karanja Lad's four historic collections to conservation, after the Gurukul Ashram and the Balatkar Gan Mandir.",
+          "image": {
+            "src": "/images/pages/home/team-karanja.jpg",
+            "alt": "The ASSF conservation team at Karanja Lad"
+          },
+          "clip": "",
+          "length": "1 min"
+        },
+        {
+          "date": "October 2026",
+          "place": "Bengaluru",
+          "kind": "",
+          "title": "",
+          "body": "The Foundation's plans to complete the Shravanabelagola collection, and to begin at Moodbidri and Karkala, are placed before the Government of Karnataka.",
+          "image": {
+            "src": "/images/pages/home/sbg-lab-visit.jpg",
+            "alt": "Guests examining a conserved scroll at Shravanabelagola"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "16 July 2026",
+          "place": "Dhod, Rajasthan",
+          "kind": "Event",
+          "title": "",
+          "body": "Before revered Maharajs, guests and devotees, the Foundation sets up a working laboratory for the day and shows how fragile folios are cleaned, mended and safely handled.",
+          "image": {
+            "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+            "alt": "A folio being cleaned by hand at the Foundation's laboratory"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "2 June 2026",
+          "place": "Shravanabelagola",
+          "kind": "",
+          "title": "",
+          "body": "An MoU with the Shravanabelagola Matha trust strengthens a shared responsibility for 2,695 palm-leaf granthas.",
+          "image": {
+            "src": "/images/pages/home/palm-cleaning.jpg",
+            "alt": "A palm-leaf folio being cleaned at the laboratory"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "13 November 2024",
+          "place": "India Post",
+          "kind": "",
+          "title": "आचार्य श्री शांति सागर जी पर विशेष ₹5 डाक टिकट का शुभ विमोचन",
+          "body": "A commemorative stamp and first-day cover honour Acharya Shri Shanti Sagar Ji.",
+          "image": {
+            "src": "/images/pages/home/india-post-stamp.jpg",
+            "alt": "₹5 India Post commemorative stamp for Acharya Shri Shanti Sagar Ji"
+          },
+          "clip": "",
+          "length": ""
+        }
+      ]
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "items"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "date": "नवंबर 2026",
+          "place": "कारंजा लाड",
+          "kind": "",
+          "title": "",
+          "body": "सेनगण मंदिर संग्रह का संरक्षण कार्य आरंभ हुआ, जो कारंजा लाड के चार ऐतिहासिक संग्रहों में तीसरा है। इसी माह एक पूज्य मुनिराज फाउंडेशन की प्रयोगशाला में पधारे और पांडुलिपियों को निकट से देखा।",
+          "image": {
+            "src": "/images/uploads/2026/muni1-f0c8201568.jpg",
+            "alt": "फाउंडेशन की कारंजा लाड प्रयोगशाला में पूज्य मुनिराज"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "24 अक्टूबर 2026",
+          "place": "कारंजा लाड",
+          "kind": "कार्यक्रम",
+          "title": "",
+          "body": "सेनगण मंदिर के साथ हुए समझौता-पत्र (MoU) से कारंजा लाड के चार ऐतिहासिक संग्रहों में से तीसरे का संरक्षण शुरू होगा — गुरुकुल आश्रम और बलात्कारगण मंदिर के बाद।",
+          "image": {
+            "src": "/images/pages/home/team-karanja.jpg",
+            "alt": "कारंजा लाड में ASSF का संरक्षण दल"
+          },
+          "clip": "",
+          "length": "1 मिनट"
+        },
+        {
+          "date": "अक्टूबर 2026",
+          "place": "बेंगलुरु",
+          "kind": "",
+          "title": "",
+          "body": "श्रवणबेलगोला संग्रह का कार्य पूरा करने, और मूडबिद्री तथा कारकल में कार्य आरंभ करने की फाउंडेशन की योजनाएँ कर्नाटक सरकार के सामने रखी गईं।",
+          "image": {
+            "src": "/images/pages/home/sbg-lab-visit.jpg",
+            "alt": "श्रवणबेलगोला में एक संरक्षित कुंडली-पत्र (स्क्रॉल) को देखते अतिथि"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "16 जुलाई 2026",
+          "place": "धोद, राजस्थान",
+          "kind": "कार्यक्रम",
+          "title": "",
+          "body": "पूज्य महाराजों, अतिथियों और श्रद्धालुओं के समक्ष फाउंडेशन ने एक दिन के लिए कार्यशील प्रयोगशाला स्थापित की और दिखाया कि नाज़ुक पत्रों की सफ़ाई, मरम्मत और सुरक्षित देखभाल कैसे की जाती है।",
+          "image": {
+            "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+            "alt": "फाउंडेशन की प्रयोगशाला में हाथ से साफ़ किया जाता एक पत्र"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "2 जून 2026",
+          "place": "श्रवणबेलगोला",
+          "kind": "",
+          "title": "",
+          "body": "श्रवणबेलगोला मठ न्यास के साथ हुए समझौता‑पत्र (MoU) से 2,695 ताड़पत्र ग्रंथों की साझा देखभाल और मज़बूत हुई है।",
+          "image": {
+            "src": "/images/pages/home/palm-cleaning.jpg",
+            "alt": "प्रयोगशाला में साफ़ किया जा रहा ताड़पत्र का एक पत्र"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "13 नवंबर 2024",
+          "place": "भारतीय डाक",
+          "kind": "",
+          "title": "आचार्य श्री शांति सागर जी पर विशेष ₹5 डाक टिकट का शुभ विमोचन",
+          "body": "आचार्य श्री शांति सागर जी के सम्मान में एक स्मारक डाक टिकट और प्रथम दिवस आवरण जारी हुए।",
+          "image": {
+            "src": "/images/pages/home/india-post-stamp.jpg",
+            "alt": "आचार्य श्री शांति सागर जी के सम्मान में भारतीय डाक का ₹5 का स्मारक डाक टिकट"
+          },
+          "clip": "",
+          "length": ""
+        }
+      ]
+    },
+    {
+      "path": [
+        "home",
+        "field",
+        "items"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "date": "ನವೆಂಬರ್ 2026",
+          "place": "ಕಾರಂಜಾ ಲಾಡ್",
+          "kind": "",
+          "title": "",
+          "body": "ಸೇನಗಣ ಮಂದಿರ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣಾ ಕಾರ್ಯ ಆರಂಭವಾಗಿದೆ. ಇದು ಕಾರಂಜಾ ಲಾಡ್‌ನ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಮೂರನೆಯದು. ಅದೇ ತಿಂಗಳು ಪೂಜ್ಯ ಮುನಿಗಳು ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಿ ಹಸ್ತಪ್ರತಿಗಳನ್ನು ಹತ್ತಿರದಿಂದ ವೀಕ್ಷಿಸಿದರು.",
+          "image": {
+            "src": "/images/uploads/2026/muni1-f0c8201568.jpg",
+            "alt": "ಫೌಂಡೇಶನ್‌ನ ಕಾರಂಜಾ ಲಾಡ್ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಪೂಜ್ಯ ಮುನಿಗಳು"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "24 ಅಕ್ಟೋಬರ್ 2026",
+          "place": "ಕಾರಂಜಾ ಲಾಡ್",
+          "kind": "ಕಾರ್ಯಕ್ರಮ",
+          "title": "",
+          "body": "ಸೇನಗಣ ಮಂದಿರದೊಂದಿಗಿನ ಒಡಂಬಡಿಕೆ (MoU), ಗುರುಕುಲ ಆಶ್ರಮ ಮತ್ತು ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರದ ನಂತರ, ಕಾರಂಜಾ ಲಾಡ್‌ನ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಮೂರನೆಯದರ ಸಂರಕ್ಷಣೆಗೆ ದಾರಿ ತೆರೆಯುತ್ತದೆ.",
+          "image": {
+            "src": "/images/pages/home/team-karanja.jpg",
+            "alt": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ASSF ಸಂರಕ್ಷಣಾ ತಂಡ"
+          },
+          "clip": "",
+          "length": "1 ನಿಮಿಷ"
+        },
+        {
+          "date": "ಅಕ್ಟೋಬರ್ 2026",
+          "place": "ಬೆಂಗಳೂರು",
+          "kind": "",
+          "title": "",
+          "body": "ಶ್ರವಣಬೆಳಗೊಳ ಸಂಗ್ರಹದ ಕೆಲಸವನ್ನು ಪೂರ್ಣಗೊಳಿಸುವ ಮತ್ತು ಮೂಡುಬಿದಿರೆ ಹಾಗೂ ಕಾರ್ಕಳದಲ್ಲಿ ಕೆಲಸ ಆರಂಭಿಸುವ ಫೌಂಡೇಶನ್‌ನ ಯೋಜನೆಗಳನ್ನು ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಮುಂದೆ ಇಡಲಾಗಿದೆ.",
+          "image": {
+            "src": "/images/pages/home/sbg-lab-visit.jpg",
+            "alt": "ಶ್ರವಣಬೆಳಗೊಳದಲ್ಲಿ ಸಂರಕ್ಷಿತ ಸುರುಳಿಯೊಂದನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿರುವ ಅತಿಥಿಗಳು"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "16 ಜುಲೈ 2026",
+          "place": "ಧೋದ್, ರಾಜಸ್ಥಾನ",
+          "kind": "ಕಾರ್ಯಕ್ರಮ",
+          "title": "",
+          "body": "ಪೂಜ್ಯ ಮಹಾರಾಜರು, ಅತಿಥಿಗಳು ಮತ್ತು ಭಕ್ತರ ಸಮ್ಮುಖದಲ್ಲಿ ಫೌಂಡೇಶನ್ ಒಂದು ದಿನದ ಪ್ರಯೋಗಾಲಯವನ್ನು ಸ್ಥಾಪಿಸಿ, ದುರ್ಬಲ ಪತ್ರಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸುವ, ಸರಿಪಡಿಸುವ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ನಿರ್ವಹಿಸುವ ವಿಧಾನವನ್ನು ತೋರಿಸಿತು.",
+          "image": {
+            "src": "/images/uploads/2026/klab1-c48a1938f6.jpg",
+            "alt": "ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಕೈಯಿಂದ ಸ್ವಚ್ಛಗೊಳಿಸಲಾಗುತ್ತಿರುವ ಪತ್ರ"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "2 ಜೂನ್ 2026",
+          "place": "ಶ್ರವಣಬೆಳಗೊಳ",
+          "kind": "",
+          "title": "",
+          "body": "ಶ್ರವಣಬೆಳಗೊಳ ಮಠದ ಟ್ರಸ್ಟ್‌ನೊಂದಿಗಿನ ಒಡಂಬಡಿಕೆ (MoU) 2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳ ಜಂಟಿ ಆರೈಕೆಯನ್ನು ಇನ್ನಷ್ಟು ಬಲಪಡಿಸುತ್ತದೆ.",
+          "image": {
+            "src": "/images/pages/home/palm-cleaning.jpg",
+            "alt": "ಪ್ರಯೋಗಾಲಯದಲ್ಲಿ ಸ್ವಚ್ಛಗೊಳಿಸಲಾಗುತ್ತಿರುವ ತಾಳೆಗರಿಯ ಒಂದು ಪತ್ರ"
+          },
+          "clip": "",
+          "length": ""
+        },
+        {
+          "date": "13 ನವೆಂಬರ್ 2024",
+          "place": "ಭಾರತೀಯ ಅಂಚೆ",
+          "kind": "",
+          "title": "आचार्य श्री शांति सागर जी पर विशेष ₹5 डाक टिकट का शुभ विमोचन",
+          "body": "ಆಚಾರ್ಯ ಶ್ರೀ ಶಾಂತಿ ಸಾಗರ ಮಹಾರಾಜರ ಗೌರವಾರ್ಥ ಸ್ಮರಣಾರ್ಥ ಅಂಚೆಚೀಟಿ ಮತ್ತು ಪ್ರಥಮ ದಿನದ ಲಕೋಟೆ ಬಿಡುಗಡೆಯಾದವು.",
+          "image": {
+            "src": "/images/pages/home/india-post-stamp.jpg",
+            "alt": "ಆಚಾರ್ಯ ಶ್ರೀ ಶಾಂತಿ ಸಾಗರ ಮಹಾರಾಜರ ಗೌರವಾರ್ಥ ಭಾರತೀಯ ಅಂಚೆಯ ₹5ರ ಸ್ಮರಣಾರ್ಥ ಅಂಚೆಚೀಟಿ"
+          },
+          "clip": "",
+          "length": ""
+        }
+      ]
+    },
+    {
+      "path": [
+        "community",
+        "healthcare",
+        "camps",
+        2,
+        "detail"
+      ],
+      "scope": "en",
+      "value": "463 spectacles · 138 referred for free cataract surgery · 35 doctors"
+    },
+    {
+      "path": [
+        "community",
+        "healthcare",
+        "camps",
+        2,
+        "detail"
+      ],
+      "scope": "hi",
+      "value": "463 चश्मे · 138 निःशुल्क मोतियाबिंद शल्यक्रिया हेतु रेफ़र · 35 डॉक्टर"
+    },
+    {
+      "path": [
+        "community",
+        "healthcare",
+        "camps",
+        2,
+        "detail"
+      ],
+      "scope": "kn",
+      "value": "463 ಕನ್ನಡಕಗಳು · 138 ಮಂದಿ ಉಚಿತ ಕಣ್ಣಿನ ಪೊರೆ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗೆ ಶಿಫಾರಸು · 35 ವೈದ್ಯರು"
+    },
+    {
+      "path": [
+        "impact",
+        "forever",
+        "stages",
+        0,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Worn by time, torn and lying in fragments."
+    },
+    {
+      "path": [
+        "impact",
+        "forever",
+        "stages",
+        0,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "समय के साथ जीर्ण, फटी हुई और टुकड़ों में बिखरी हुई।"
+    },
+    {
+      "path": [
+        "impact",
+        "forever",
+        "stages",
+        0,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಕಾಲಕ್ರಮೇಣ ಜೀರ್ಣವಾಗಿ, ಹರಿದು, ಚೂರುಗಳಾಗಿ ಚದುರಿರುವುದು."
+    },
+    {
+      "path": [
+        "community",
+        "relief",
+        "items",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Through the lockdown, under the banner of Sakal Digambar Jain Samaj and alongside fifteen fellow organisations, we carried meals and grain to families across the city, serving everyone in need, whoever they were."
+    },
+    {
+      "path": [
+        "community",
+        "relief",
+        "items",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "लॉकडाउन के दौरान, सकल दिगंबर जैन समाज के तत्वावधान में और पंद्रह सहयोगी संस्थाओं के साथ मिलकर, हमने पूरे शहर में हर ज़रूरतमंद परिवार तक भोजन और अनाज पहुँचाया, चाहे वह कोई भी हो।"
+    },
+    {
+      "path": [
+        "community",
+        "relief",
+        "items",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಲಾಕ್‌ಡೌನ್ ಉದ್ದಕ್ಕೂ, ಸಕಲ ದಿಗಂಬರ ಜೈನ ಸಮಾಜದ ಆಶ್ರಯದಲ್ಲಿ ಹದಿನೈದು ಸಹಯೋಗಿ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ ಸೇರಿ, ನಗರದಾದ್ಯಂತ ಅಗತ್ಯವಿದ್ದ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಊಟ ಮತ್ತು ಧಾನ್ಯ ತಲುಪಿಸಿದೆವು, ಅವರು ಯಾರೇ ಆಗಿರಲಿ."
     }
   ],
   "applied": []
