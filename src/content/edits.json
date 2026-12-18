@@ -1,6 +1,6 @@
 {
-  "revision": 17,
-  "updatedAt": "2026-12-18T15:01:58.118Z",
+  "revision": 18,
+  "updatedAt": "2026-12-18T15:05:31.945Z",
   "ops": [
     {
       "path": [
@@ -4813,6 +4813,96 @@
           "note": "",
           "photos": [],
           "videos": []
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/puja1-cc0abfcf1d.jpg",
+          "alt": "Puja offerings laid out with care"
+        },
+        {
+          "src": "/images/uploads/2026/puja2-bb884dd67c.jpg",
+          "alt": "Vehicles dressed in marigold for the puja"
+        },
+        {
+          "src": "/images/uploads/2026/flag1-2c77d9efc7.jpg",
+          "alt": "Petals fall as the tricolour is unfurled"
+        },
+        {
+          "src": "/images/uploads/2026/flag2-e116c588d1.jpg",
+          "alt": "Standing together beneath the tricolour"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/puja1-cc0abfcf1d.jpg",
+          "alt": "पूजा की वस्तुएँ सावधानी से रखी गईं"
+        },
+        {
+          "src": "/images/uploads/2026/puja2-bb884dd67c.jpg",
+          "alt": "पूजा के लिए मारिगोल्ड में सजे वाहन"
+        },
+        {
+          "src": "/images/uploads/2026/flag1-2c77d9efc7.jpg",
+          "alt": "पंखुड़ियां गिरती हैं जब तिरंगा फहराया जाता है"
+        },
+        {
+          "src": "/images/uploads/2026/flag2-e116c588d1.jpg",
+          "alt": "त्रिरंग के नीचे एक साथ खड़े"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        0,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/puja1-cc0abfcf1d.jpg",
+          "alt": "ಪೂಜಾ ವಸ್ತುಗಳನ್ನು ಜಾಗ್ರತೆಯಿಂದ ವ್ಯವಸ್ಥೆ ಮಾಡಲಾಗಿದೆ"
+        },
+        {
+          "src": "/images/uploads/2026/puja2-bb884dd67c.jpg",
+          "alt": "ಪೂಜೆಗೆ ಮೆರಿಗೋಲ್ಡ್‌ನಲ್ಲಿ ಅಲಂಕರಿಸಲಾದ ವಾಹನಗಳು"
+        },
+        {
+          "src": "/images/uploads/2026/flag1-2c77d9efc7.jpg",
+          "alt": "ಪತ್ರಿಗಳು ಬೀಳುತ್ತವೆ ತ್ರಿವರ್ಣ ಧ್ವಜವನ್ನು ಹಾರಿಸುವಾಗ"
+        },
+        {
+          "src": "/images/uploads/2026/flag2-e116c588d1.jpg",
+          "alt": "ತ್ರಿರಂಗದ ಕೆಳಗೆ ಒಟ್ಟಿಗೆ ನಿಂತು"
         }
       ]
     }
