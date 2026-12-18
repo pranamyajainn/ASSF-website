@@ -1,6 +1,6 @@
 {
-  "revision": 19,
-  "updatedAt": "2026-12-18T15:38:32.252Z",
+  "revision": 20,
+  "updatedAt": "2026-12-18T15:44:15.088Z",
   "ops": [
     {
       "path": [
@@ -5699,28 +5699,6 @@
         "photos",
         "gallery",
         "folders",
-        3,
-        "line"
-      ],
-      "scope": "hi",
-      "value": "पाँच स्वास्थ्य शिविरों ने 3,500 से अधिक लोगों की देखभाल की, बाढ़ और लॉकडाउन के माध्यम से राहत प्रदान की, और बच्चों को उनकी पढ़ाई में समर्थन दिया।"
-    },
-    {
-      "path": [
-        "photos",
-        "gallery",
-        "folders",
-        3,
-        "line"
-      ],
-      "scope": "kn",
-      "value": "ಐದು ಆರೋಗ್ಯ ಶಿಬಿರಗಳು 3,500 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಜನರಿಗೆ ಆರೈಕೆ ನೀಡಿದವು, ಮಳೆ ಮತ್ತು ಲಾಕ್‌ಡೌನ್ ಮೂಲಕ ನೆರವು ನೀಡಿದವು, ಮತ್ತು ಮಕ್ಕಳನ್ನು ಅವರ ಶಾಲಾ ಶಿಕ್ಷಣದಲ್ಲಿ ಬೆಂಬಲಿಸಿದವು."
-    },
-    {
-      "path": [
-        "photos",
-        "gallery",
-        "folders",
         6,
         "name"
       ],
@@ -5743,11 +5721,718 @@
         "photos",
         "gallery",
         "folders",
+        3,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/flood-village-ea9487ea38.jpg",
+          "alt": "Relief reaches a flood-hit village"
+        },
+        {
+          "src": "/images/uploads/2026/flood-kit-f87b8b9454.jpg",
+          "alt": "A relief kit reaches an elder"
+        },
+        {
+          "src": "/images/uploads/2026/flood-sacks-aacb592671.jpg",
+          "alt": "Kits ready for families"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/flood-village-ea9487ea38.jpg",
+          "alt": "बाढ़‑पीड़ित गाँव में राहत पहुँचती है"
+        },
+        {
+          "src": "/images/uploads/2026/flood-kit-f87b8b9454.jpg",
+          "alt": "एक राहत किट बुजुर्ग तक पहुँचती है"
+        },
+        {
+          "src": "/images/uploads/2026/flood-sacks-aacb592671.jpg",
+          "alt": "परिवारों के लिए किट तैयार हैं"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        4,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/flood-village-ea9487ea38.jpg",
+          "alt": "ಮಳೆ ಪ್ರವಾಹದಿಂದ ಪ್ರಭಾವಿತ ಗ್ರಾಮಕ್ಕೆ ಸಹಾಯ ತಲುಪುತ್ತದೆ"
+        },
+        {
+          "src": "/images/uploads/2026/flood-kit-f87b8b9454.jpg",
+          "alt": "ಒಂದು ಸಹಾಯ ಕಿಟ್ ವೃದ್ಧರಿಗೆ ತಲುಪುತ್ತದೆ"
+        },
+        {
+          "src": "/images/uploads/2026/flood-sacks-aacb592671.jpg",
+          "alt": "ಕುಟುಂಬಗಳಿಗಾಗಿ ಕಿಟ್‌ಗಳು ಸಿದ್ಧವಾಗಿವೆ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/relief-2-1db69c7460.jpg",
+          "alt": "A meal at the doorstep"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kits-57ffad4767.jpg",
+          "alt": "Grain kits for families"
+        },
+        {
+          "src": "/images/uploads/2026/relief-1-41377c5645.jpg",
+          "alt": "Food packets for families"
+        },
+        {
+          "src": "/images/uploads/2026/relief-3-eb6db889d6.jpg",
+          "alt": "Volunteers in the neighbourhood"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kitchen-63e92ce9e2.jpg",
+          "alt": "Meals being prepared"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/relief-2-1db69c7460.jpg",
+          "alt": "दरवाज़े पर भोजन"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kits-57ffad4767.jpg",
+          "alt": "परिवारों के लिए अनाज किट"
+        },
+        {
+          "src": "/images/uploads/2026/relief-1-41377c5645.jpg",
+          "alt": "परिवारों के लिए भोजन पैकेट"
+        },
+        {
+          "src": "/images/uploads/2026/relief-3-eb6db889d6.jpg",
+          "alt": "पड़ोस में स्वयंसेवक"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kitchen-63e92ce9e2.jpg",
+          "alt": "भोजन तैयार हो रहा है"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        5,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/relief-2-1db69c7460.jpg",
+          "alt": "ಬಾಗಿಲಿನ ಬಳಿ ಊಟ"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kits-57ffad4767.jpg",
+          "alt": "ಕುಟುಂಬಗಳಿಗಾಗಿ ಧಾನ್ಯ ಕಿಟ್‌ಗಳು"
+        },
+        {
+          "src": "/images/uploads/2026/relief-1-41377c5645.jpg",
+          "alt": "ಕುಟುಂಬಗಳಿಗೆ ಆಹಾರ ಪ್ಯಾಕೆಟ್‌ಗಳು"
+        },
+        {
+          "src": "/images/uploads/2026/relief-3-eb6db889d6.jpg",
+          "alt": "ಪರಿಸರದಲ್ಲಿ ಸ್ವಯಂಸೇವಕರು"
+        },
+        {
+          "src": "/images/uploads/2026/covid-kitchen-63e92ce9e2.jpg",
+          "alt": "ಆಹಾರ ತಯಾರಿಸಲಾಗುತ್ತಿದೆ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/books-yarnal-2-62892398ec.jpg",
+          "alt": "Books handed over by our team"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-32ccb567aa.jpg",
+          "alt": "Schoolchildren with their new books"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-3-c11c81d323.jpg",
+          "alt": "Distribution at a village school"
+        },
+        {
+          "src": "/images/uploads/2026/education-b47f31244b.jpg",
+          "alt": "Young students and their books"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/books-yarnal-2-62892398ec.jpg",
+          "alt": "हमारी टीम द्वारा दी गई पुस्तकें"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-32ccb567aa.jpg",
+          "alt": "अपनी नई पुस्तकों के साथ स्कूली बच्चे"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-3-c11c81d323.jpg",
+          "alt": "गाँव के स्कूल में वितरण"
+        },
+        {
+          "src": "/images/uploads/2026/education-b47f31244b.jpg",
+          "alt": "युवा छात्र और उनकी पुस्तकें"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/books-yarnal-2-62892398ec.jpg",
+          "alt": "ನಮ್ಮ ತಂಡದಿಂದ ಹಸ್ತಾಂತರಿಸಲಾದ ಪುಸ್ತಕಗಳು"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-32ccb567aa.jpg",
+          "alt": "ಪಾಠಶಾಲಾ ಮಕ್ಕಳ ಹೊಸ ಪುಸ್ತಕಗಳೊಂದಿಗೆ"
+        },
+        {
+          "src": "/images/uploads/2026/books-yarnal-3-c11c81d323.jpg",
+          "alt": "ಗ್ರಾಮ ಶಾಲೆಯಲ್ಲಿ ವಿತರಣೆ"
+        },
+        {
+          "src": "/images/uploads/2026/education-b47f31244b.jpg",
+          "alt": "ಯುವ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಅವರ ಪುಸ್ತಕಗಳು"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hosur-1-e6b879e1f5.jpg",
+          "alt": "The teachers' resting space, Hosur"
+        },
+        {
+          "src": "/images/uploads/2026/hosur-2-32327d6059.jpg",
+          "alt": "The Hosur building"
+        },
+        {
+          "src": "/images/uploads/2026/quarters-room-115a0dcb18.jpg",
+          "alt": "Rooms being partitioned inside"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hosur-1-e6b879e1f5.jpg",
+          "alt": "शिक्षकों का विश्राम स्थल, होसुर"
+        },
+        {
+          "src": "/images/uploads/2026/hosur-2-32327d6059.jpg",
+          "alt": "होसुर का भवन"
+        },
+        {
+          "src": "/images/uploads/2026/quarters-room-115a0dcb18.jpg",
+          "alt": "अंदर कमरों को विभाजित किया जा रहा है"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        2,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hosur-1-e6b879e1f5.jpg",
+          "alt": "ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೋಸೂರು"
+        },
+        {
+          "src": "/images/uploads/2026/hosur-2-32327d6059.jpg",
+          "alt": "ಹೋಸೂರು ಕಟ್ಟಡ"
+        },
+        {
+          "src": "/images/uploads/2026/quarters-room-115a0dcb18.jpg",
+          "alt": "ಒಳಗೆ ಕೊಠಡಿಗಳನ್ನು ವಿಭಾಗಿಸಲಾಗುತ್ತಿದೆ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sanitation-1-1a3b161ef9.jpg",
+          "alt": "Public sanitation block, Yarnal"
+        },
+        {
+          "src": "/images/uploads/2026/toilet-block-4bb769aed7.jpg",
+          "alt": "A new toilet block"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sanitation-1-1a3b161ef9.jpg",
+          "alt": "सार्वजनिक शौचालय, यरनाल"
+        },
+        {
+          "src": "/images/uploads/2026/toilet-block-4bb769aed7.jpg",
+          "alt": "नया शौचालय"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/sanitation-1-1a3b161ef9.jpg",
+          "alt": "ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯ, ಯರನಾಳ"
+        },
+        {
+          "src": "/images/uploads/2026/toilet-block-4bb769aed7.jpg",
+          "alt": "ಒಂದು ಹೊಸ ಶೌಚಾಲಯ ಬ್ಲಾಕ್"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/ktr1-6e3810cb65.jpg",
+          "alt": "Trainees at work around the conservation table"
+        },
+        {
+          "src": "/images/uploads/2026/ktr2-a5df7c47b2.jpg",
+          "alt": "Learning to handle a palm-leaf manuscript"
+        },
+        {
+          "src": "/images/uploads/2026/ktr3-a270b24aad.jpg",
+          "alt": "Lining a fragile folio with a soft brush"
+        },
+        {
+          "src": "/images/uploads/2026/ktr4-d693c4fee7.jpg",
+          "alt": "A folio mended with a steady hand"
+        },
+        {
+          "src": "/images/uploads/2026/ktr5-0c4e96c416.jpg",
+          "alt": "Preparing the manuscripts for care"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/ktr1-6e3810cb65.jpg",
+          "alt": "संरक्षण मेज़ के आसपास काम करते प्रशिक्षु"
+        },
+        {
+          "src": "/images/uploads/2026/ktr2-a5df7c47b2.jpg",
+          "alt": "ताड़पत्र पांडुलिपि को सँभालना सीखते हुए"
+        },
+        {
+          "src": "/images/uploads/2026/ktr3-a270b24aad.jpg",
+          "alt": "नाज़ुक पत्र को एक नरम ब्रश से लाइन करना"
+        },
+        {
+          "src": "/images/uploads/2026/ktr4-d693c4fee7.jpg",
+          "alt": "एक पत्र स्थिर हाथ से मरम्मत किया गया"
+        },
+        {
+          "src": "/images/uploads/2026/ktr5-0c4e96c416.jpg",
+          "alt": "संरक्षण के लिए पांडुलिपियों की तैयारी"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        3,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/ktr1-6e3810cb65.jpg",
+          "alt": "ಸಂರಕ್ಷಣಾ ಮೇಜಿನ ಸುತ್ತಲೂ ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ತರಬೇತಿಗಾರರು"
+        },
+        {
+          "src": "/images/uploads/2026/ktr2-a5df7c47b2.jpg",
+          "alt": "ತಾಳೆಗರಿ ಹಸ್ತಪ್ರತಿಯನ್ನು ನಿರ್ವಹಿಸಲು ಕಲಿಯುತ್ತಿರುವ ತರಬೇತಿ"
+        },
+        {
+          "src": "/images/uploads/2026/ktr3-a270b24aad.jpg",
+          "alt": "ನಾಜುಕ್ ಪತ್ರವನ್ನು ಮೃದು ಬ್ರಶ್‌ನಿಂದ ಲೈನಿಂಗ್ ಮಾಡುವುದು"
+        },
+        {
+          "src": "/images/uploads/2026/ktr4-d693c4fee7.jpg",
+          "alt": "ಸ್ಥಿರ ಕೈಯಿಂದ ಸರಿಪಡಿಸಲಾದ ಪತ್ರ"
+        },
+        {
+          "src": "/images/uploads/2026/ktr5-0c4e96c416.jpg",
+          "alt": "ಸಂರಕ್ಷಣೆಗಾಗಿ ಹಸ್ತಪ್ರತಿಗಳ ಸಿದ್ಧತೆ"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
         6,
         "line"
       ],
       "scope": "hi",
-      "value": "यार्नाल में एक सामुदायिक हॉल, होसुर में शिक्षकों के लिए विश्राम स्थल, और स्कूलों व गांवों के लिए स्वच्छ स्वच्छता।"
+      "value": "यरनाल में सामुदायिक भवन, होसुर में शिक्षकों के लिए विश्राम स्थल, और स्कूलों व गाँवों के लिए स्वच्छ शौचालय।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "name"
+      ],
+      "scope": "hi",
+      "value": "समुदाय भवन, यरनाल"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "समुदाय के तीन सदस्यों द्वारा दी गई भूमि पर सामुदायिक हॉल, भोजन कक्ष, रसोई और धर्मशाला, जो गाँव की सभाओं, प्रवचनों और अतिथियों के लिए तैयार हैं।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "name"
+      ],
+      "scope": "hi",
+      "value": "स्वच्छ शौचालय"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "स्कूलों और गाँवों के लिए शौचालय, और यरनाल में मंदिर समिति द्वारा दी गई भूमि पर ज़िला पंचायत के साथ मिलकर बने सार्वजनिक शौचालय।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        4,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "छह गाँवों के लिए किट, और 262 परिवारों को घर फिर से बनाने में मदद।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        5,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "15 साथी संगठनों के साथ मिलकर 7,77,534 भोजन और 2,795 अनाज किट शहर भर के परिवारों तक पहुँचाए गए।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "name"
+      ],
+      "scope": "hi",
+      "value": "पुस्तकें और स्टेशनरी, यरनाल के स्कूल"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "500 विद्यार्थियों के लिए पुस्तकें और स्टेशनरी, तीन गाँवों के स्कूलों में हर बच्चे को दी गईं।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        4,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಆರು ಗ್ರಾಮಗಳಿಗಾಗಿ ಕಿಟ್‌ಗಳು, ಮತ್ತು 262 ಕುಟುಂಬಗಳಿಗೆ ಅವರ ಮನೆಗಳನ್ನು ಮರುನಿರ್ಮಿಸಲು ಸಹಾಯ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        6,
+        "name"
+      ],
+      "scope": "kn",
+      "value": "ಪುಸ್ತಕಗಳು ಮತ್ತು ಸ್ಟೇಷನರಿ, ಯಾರ್ನಾಲ್ ಶಾಲೆಗಳು"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯದ ಮೂವರು ಸದಸ್ಯರು ನೀಡಿದ ಭೂಮಿಯಲ್ಲಿ ಸಮುದಾಯ ಸಭಾಂಗಣ, ಭೋಜನ ಕೋಣೆ, ಅಡುಗೆಮನೆ ಮತ್ತು ಧರ್ಮಶಾಲೆ, ಗ್ರಾಮದ ಸಭೆಗಳು, ಪ್ರವಚನಗಳು ಮತ್ತು ಅತಿಥಿಗಳಿಗಾಗಿ ಸಿದ್ಧ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "line"
+      ],
+      "scope": "hi",
+      "value": "3,500 से अधिक लोगों की देखभाल करने वाले पाँच स्वास्थ्य शिविर, बाढ़ और लॉकडाउन में राहत, और बच्चों की पढ़ाई में सहयोग।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "subs",
+        3,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "नए हाथ पांडुलिपियों की देखभाल की धैर्यपूर्ण कला सीखते हैं।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "line"
+      ],
+      "scope": "kn",
+      "value": "3,500 ಕ್ಕೂ ಹೆಚ್ಚು ಜನರಿಗೆ ಆರೈಕೆ ನೀಡಿದ ಐದು ಆರೋಗ್ಯ ಶಿಬಿರಗಳು, ಪ್ರವಾಹ ಮತ್ತು ಲಾಕ್‌ಡೌನ್ ಸಮಯದಲ್ಲಿ ನೆರವು, ಮತ್ತು ಮಕ್ಕಳ ಶಾಲಾ ಶಿಕ್ಷಣಕ್ಕೆ ಬೆಂಬಲ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        3,
+        "subs",
+        5,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "15 ಸಹಭಾಗಿ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ, 7,77,534 ಊಟಗಳು ಮತ್ತು 2,795 ಧಾನ್ಯ ಕಿಟ್‌ಗಳು ನಗರದ ಕುಟುಂಬಗಳನ್ನು ತಲುಪಿದವು."
     },
     {
       "path": [
@@ -5758,7 +6443,99 @@
         "line"
       ],
       "scope": "kn",
-      "value": "ಯಾರ್ನಾಲ್‌ನಲ್ಲಿ ಸಮುದಾಯ ಹಾಲ್, ಹೋಸೂರಿನಲ್ಲಿ ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಮತ್ತು ಶಾಲೆಗಳು ಹಾಗೂ ಗ್ರಾಮಗಳಿಗಾಗಿ ಸ್ವಚ್ಛ ಸ್ವಚ್ಛತೆ."
+      "value": "ಯರನಾಳದಲ್ಲಿ ಸಮುದಾಯ ಭವನ, ಹೋಸೂರಿನಲ್ಲಿ ಶಿಕ್ಷಕರಿಗಾಗಿ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಮತ್ತು ಶಾಲೆಗಳು ಹಾಗೂ ಗ್ರಾಮಗಳಿಗಾಗಿ ಸ್ವಚ್ಛ ಶೌಚಾಲಯಗಳು."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "name"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        3,
+        "name"
+      ],
+      "scope": "kn",
+      "value": "ಸ್ವಚ್ಛ ಶೌಚಾಲಯಗಳು"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hero-infrastructure-8ed2a77c6b.jpg",
+          "alt": "The Samudaya Bhavan, Yarnal"
+        },
+        {
+          "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+          "alt": "The Bhavan under construction"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hero-infrastructure-8ed2a77c6b.jpg",
+          "alt": "समुदाय भवन, यरनाल"
+        },
+        {
+          "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+          "alt": "निर्माणाधीन भवन"
+        }
+      ]
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        6,
+        "subs",
+        0,
+        "photos"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "src": "/images/uploads/2026/hero-infrastructure-8ed2a77c6b.jpg",
+          "alt": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ"
+        },
+        {
+          "src": "/images/uploads/2026/yarnal-build-181369f968.jpg",
+          "alt": "ನಿರ್ಮಾಣದಲ್ಲಿರುವ ಭವನ"
+        }
+      ]
     }
   ],
   "applied": []
