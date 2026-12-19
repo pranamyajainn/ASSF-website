@@ -1,40 +1,7 @@
 {
-  "revision": 23,
-  "updatedAt": "2026-12-18T16:01:41.843Z",
+  "revision": 24,
+  "updatedAt": "2026-12-19T04:46:42.032Z",
   "ops": [
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        6,
-        "note"
-      ],
-      "scope": "en",
-      "value": "Samudaya Bhavan and community hall, Yarnal; teachers' resting space, Hosur"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        6,
-        "note"
-      ],
-      "scope": "hi",
-      "value": "समुदाय भवन और सामुदायिक हॉल, यरनाल; शिक्षकों का विश्राम स्थान, होसूर"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        6,
-        "note"
-      ],
-      "scope": "kn",
-      "value": "ಸಮುದಾಯ ಭವನ ಮತ್ತು ಸಮುದಾಯ ಸಭಾಂಗಣ, ಯರನಾಳ; ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೊಸೂರು"
-    },
     {
       "path": [
         "home",
@@ -354,78 +321,12 @@
       "path": [
         "home",
         "ledger",
-        "metrics",
-        0,
-        "value"
-      ],
-      "scope": "all",
-      "value": "2,560"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "metrics",
-        0,
-        "note"
-      ],
-      "scope": "en",
-      "value": "Kumbhoj 1,399 · Karanja Lad 1,161, including archival books"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "metrics",
-        0,
-        "note"
-      ],
-      "scope": "hi",
-      "value": "कुंभोज 1,399 · कारंजा लाड 1,161, including archival books"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "metrics",
-        0,
-        "note"
-      ],
-      "scope": "kn",
-      "value": "ಕುಂಭೋಜ 1,399 · ಕಾರಂಜಾ ಲಾಡ್ 1,161, including archival books"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
         "figures",
         0,
         "label"
       ],
       "scope": "en",
       "value": "Folios conserved by hand"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        0,
-        "value"
-      ],
-      "scope": "all",
-      "value": "2,49,896+"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        0,
-        "note"
-      ],
-      "scope": "en",
-      "value": "Kumbhoj 1,06,277 · Karanja Lad 1,05,029 · Shravanabelagola 38,590"
     },
     {
       "path": [
@@ -454,55 +355,11 @@
         "home",
         "ledger",
         "figures",
-        0,
-        "note"
-      ],
-      "scope": "hi",
-      "value": "कुंभोज 1,06,277 · कारंजा लाड 1,05,029 · श्रवणबेलगोला 38,590"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        0,
-        "note"
-      ],
-      "scope": "kn",
-      "value": "ಕುಂಭೋಜ 1,06,277 · ಕಾರಂಜಾ ಲಾಡ್ 1,05,029 · ಶ್ರವಣಬೆಲಗೋಲ 38,590"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
         1,
         "label"
       ],
       "scope": "en",
       "value": "Manuscripts and archival books conserved"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        1,
-        "value"
-      ],
-      "scope": "all",
-      "value": "2,560"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        1,
-        "note"
-      ],
-      "scope": "en",
-      "value": "Kumbhoj 1,399 · Karanja Lad 1,161"
     },
     {
       "path": [
@@ -525,28 +382,6 @@
       ],
       "scope": "kn",
       "value": "ಸಂರಕ್ಷಿಸಲಾದ ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        1,
-        "note"
-      ],
-      "scope": "hi",
-      "value": "कुंभोज 1,399 · कारंजा लाड 1,161"
-    },
-    {
-      "path": [
-        "home",
-        "ledger",
-        "figures",
-        1,
-        "note"
-      ],
-      "scope": "kn",
-      "value": "ಕುಂಭೋಜ 1,399 · ಕಾರಂಜಾ ಲಾಡ್ 1,161"
     },
     {
       "path": [
@@ -1088,42 +923,6 @@
     },
     {
       "path": [
-        "about",
-        "journey",
-        "years",
-        3,
-        "manuscripts",
-        0
-      ],
-      "scope": "en",
-      "value": "Kumbhoj completed: 1,399 manuscripts and archival books, fully digitised"
-    },
-    {
-      "path": [
-        "about",
-        "journey",
-        "years",
-        3,
-        "manuscripts",
-        0
-      ],
-      "scope": "hi",
-      "value": "कुंभोज पूर्ण: 1,399 पांडुलिपियाँ और अभिलेखीय पुस्तकें, पूरी तरह डिजिटल"
-    },
-    {
-      "path": [
-        "about",
-        "journey",
-        "years",
-        3,
-        "manuscripts",
-        0
-      ],
-      "scope": "kn",
-      "value": "ಕುಂಭೋಜ ಪೂರ್ಣ: 1,399 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು, ಸಂಪೂರ್ಣ ಡಿಜಿಟಲೀಕರಣ"
-    },
-    {
-      "path": [
         "home",
         "hero",
         "banners",
@@ -1381,17 +1180,6 @@
       ],
       "scope": "en",
       "value": "2,695 palm-leaf granthas holding 3,65,520 folios, among the largest collections in the Foundation's care. Every month, thousands more folios are cleaned, mended and safely housed."
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "en",
-      "value": "Karanja Lad holds four historic manuscript repositories. The Foundation's laboratory has completed two of them: the Gurukul Ashram, and the Balatkar Gan Mandir with its 940 manuscripts and 76,761 folios, where its 30 large illustrated paintings are now receiving their final care. In October 2026, the Foundation signed an MoU for the Sengan Temple collection, and work there began in November."
     },
     {
       "path": [
@@ -2288,28 +2076,6 @@
       ],
       "scope": "kn",
       "value": "2,695 ತಾಳೆಗರಿ ಗ್ರಂಥಗಳು, 3,65,520 ಪತ್ರಗಳನ್ನು ಹೊಂದಿವೆ, ಫೌಂಡೇಶನ್‌ರ ಸಂರಕ್ಷಣೆಯಲ್ಲಿರುವ ಅತಿದೊಡ್ಡ ಸಂಗ್ರಹಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ. ಪ್ರತಿ ತಿಂಗಳು ಸಾವಿರಾರು ಹೆಚ್ಚುವರಿ ಪತ್ರಗಳನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸಿ, ದುರಸ್ತಿ ಮಾಡಿ, ಸುರಕ್ಷಿತವಾಗಿ ಇಡಲಾಗುತ್ತದೆ."
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "hi",
-      "value": "कारंजा लाड में पांडुलिपियों के चार ऐतिहासिक भंडार हैं। फाउंडेशन की प्रयोगशाला ने उनमें से दो का संरक्षण पूरा कर लिया है: गुरुकुल आश्रम, और 940 पांडुलिपियों तथा 76,761 पत्रों वाला बलात्कारगण मंदिर, जहाँ उसके 30 बड़े सचित्र चित्रों की अंतिम देखभाल चल रही है। अक्टूबर 2026 में फाउंडेशन ने सेनगण मंदिर के संग्रह के लिए समझौता‑पत्र (MoU) पर हस्ताक्षर किए, और वहाँ कार्य नवंबर में शुरू हुआ।"
-    },
-    {
-      "path": [
-        "home",
-        "liveSites",
-        "sites",
-        1,
-        "body"
-      ],
-      "scope": "kn",
-      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಹಸ್ತಪ್ರತಿ ಭಂಡಾರಗಳಿವೆ. ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯವು ಅವುಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ: ಗುರುಕುಲ ಆಶ್ರಮ, ಮತ್ತು 940 ಹಸ್ತಪ್ರತಿಗಳು ಹಾಗೂ 76,761 ಪತ್ರಗಳಿರುವ ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಅಲ್ಲಿ ಅದರ 30 ದೊಡ್ಡ ಚಿತ್ರಗಳ ಅಂತಿಮ ಆರೈಕೆ ನಡೆಯುತ್ತಿದೆ. ಅಕ್ಟೋಬರ್ 2026ರಲ್ಲಿ ಫೌಂಡೇಶನ್ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣೆಗೆ ಒಡಂಬಡಿಕೆಗೆ (MoU) ಸಹಿ ಹಾಕಿದೆ, ಮತ್ತು ನವೆಂಬರ್‌ನಲ್ಲಿ ಅಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭವಾಯಿತು."
     },
     {
       "path": [
@@ -4851,6 +4617,1174 @@
           },
           "clip": "",
           "length": ""
+        }
+      ]
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "fact"
+      ],
+      "scope": "en",
+      "value": "2,62,121 folios conserved at Kumbhoj, Karanja Lad and Shravanabelagola"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "fact"
+      ],
+      "scope": "en",
+      "value": "2,62,121 folios conserved at Kumbhoj, Karanja Lad and Shravanabelagola"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,405 · Karanja Lad 1,170 · Shravanabelagola 423, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        1,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,11,195 · Karanja Lad 1,05,825 · Shravanabelagola 45,101, assessed, treated and rehoused folio by folio."
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,11,195 · Karanja Lad 1,05,825 · Shravanabelagola 45,101"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Kumbhoj 1,405 · Karanja Lad 1,170 · Shravanabelagola 423"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "en",
+      "value": "Samudaya Bhavan, Yarnal; teachers' resting space, Hosur"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "progress",
+        "done"
+      ],
+      "scope": "all",
+      "value": 423
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "progress",
+        "label"
+      ],
+      "scope": "en",
+      "value": "423 granthas · 45,101 folios conserved, as of 10 December 2026"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "en",
+      "value": "Karanja Lad holds four historic manuscript repositories. The Foundation's laboratory has completed two of them: the Gurukul Ashram, and the Balatkar Gan Mandir with its 949 manuscripts and 77,524 folios, where its 30 large illustrated paintings are now receiving their final care. In October 2026, the Foundation signed an MoU for the Sengan Temple collection, and work there began in November."
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "fact"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज, कारंजा लाड और श्रवणबेलगोला में 2,62,121 पत्रों का संरक्षण"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "fact"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज, कारंजा लाड और श्रवणबेलगोला में 2,62,121 पत्रों का संरक्षण"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,405 · कारंजा लाड 1,170 · श्रवणबेलगोला 423, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        1,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,11,195 · कारंजा लाड 1,05,825 · श्रवणबेलगोला 45,101, पत्र-दर-पत्र आकलन, उपचार और पुनः संग्रहण।"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,11,195 · कारंजा लाड 1,05,825 · श्रवणबेलगोला 45,101"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज 1,405 · कारंजा लाड 1,170 · श्रवणबेलगोला 423"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "समुदाय भवन, यरनाल; शिक्षकों का विश्राम स्थान, होसूर"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "progress",
+        "label"
+      ],
+      "scope": "hi",
+      "value": "423 ग्रंथ · 45,101 पत्रों का संरक्षण, 10 दिसंबर 2026 तक"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "hi",
+      "value": "कारंजा लाड में पांडुलिपियों के चार ऐतिहासिक भंडार हैं। फाउंडेशन की प्रयोगशाला ने उनमें से दो का संरक्षण पूरा कर लिया है: गुरुकुल आश्रम, और 949 पांडुलिपियों तथा 77,524 पत्रों वाला बलात्कारगण मंदिर, जहाँ उसके 30 बड़े सचित्र चित्रों की अंतिम देखभाल चल रही है। अक्टूबर 2026 में फाउंडेशन ने सेनगण मंदिर के संग्रह के लिए समझौता‑पत्र (MoU) पर हस्ताक्षर किए, और वहाँ कार्य नवंबर में शुरू हुआ।"
+    },
+    {
+      "path": [
+        "home",
+        "hero",
+        "banners",
+        2,
+        "fact"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ, ಕಾರಂಜಾ ಲಾಡ್ ಮತ್ತು ಶ್ರವಣಬೆಳಗೊಳದಲ್ಲಿ 2,62,121 ಪತ್ರಗಳ ಸಂರಕ್ಷಣೆ"
+    },
+    {
+      "path": [
+        "home",
+        "pillarsIntro",
+        "cards",
+        0,
+        "fact"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ, ಕಾರಂಜಾ ಲಾಡ್ ಮತ್ತು ಶ್ರವಣಬೆಳಗೊಳದಲ್ಲಿ 2,62,121 ಪತ್ರಗಳ ಸಂರಕ್ಷಣೆ"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        0,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,405 · ಕಾರಂಜಾ ಲಾಡ್ 1,170 · ಶ್ರವಣಬೆಳಗೊಳ 423, including archival books"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "metrics",
+        1,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,11,195 · ಕಾರಂಜಾ ಲಾಡ್ 1,05,825 · ಶ್ರವಣಬೆಳಗೊಳ 45,101, ಪತ್ರ ಪತ್ರವಾಗಿ ಮೌಲ್ಯಮಾಪನ, ಉಪಚಾರ ಮತ್ತು ಪುನರ್‌ಸಂಗ್ರಹ."
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        0,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,11,195 · ಕಾರಂಜಾ ಲಾಡ್ 1,05,825 · ಶ್ರವಣಬೆಲಗೋಲ 45,101"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        1,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ 1,405 · ಕಾರಂಜಾ ಲಾಡ್ 1,170 · ಶ್ರವಣಬೆಳಗೊಳ 423"
+    },
+    {
+      "path": [
+        "home",
+        "ledger",
+        "figures",
+        6,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "ಸಮುದಾಯ ಭವನ, ಯರನಾಳ; ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ, ಹೊಸೂರು"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        0,
+        "progress",
+        "label"
+      ],
+      "scope": "kn",
+      "value": "423 ಗ್ರಂಥಗಳು · 45,101 ಪತ್ರಗಳ ಸಂರಕ್ಷಣೆ, 10 ಡಿಸೆಂಬರ್ 2026ರ ವರೆಗೆ"
+    },
+    {
+      "path": [
+        "home",
+        "liveSites",
+        "sites",
+        1,
+        "body"
+      ],
+      "scope": "kn",
+      "value": "ಕಾರಂಜಾ ಲಾಡ್‌ನಲ್ಲಿ ನಾಲ್ಕು ಐತಿಹಾಸಿಕ ಹಸ್ತಪ್ರತಿ ಭಂಡಾರಗಳಿವೆ. ಫೌಂಡೇಶನ್‌ನ ಪ್ರಯೋಗಾಲಯವು ಅವುಗಳಲ್ಲಿ ಎರಡರ ಸಂರಕ್ಷಣೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿದೆ: ಗುರುಕುಲ ಆಶ್ರಮ, ಮತ್ತು 949 ಹಸ್ತಪ್ರತಿಗಳು ಹಾಗೂ 77,524 ಪತ್ರಗಳಿರುವ ಬಲಾತ್ಕಾರಗಣ ಮಂದಿರ, ಅಲ್ಲಿ ಅದರ 30 ದೊಡ್ಡ ಚಿತ್ರಗಳ ಅಂತಿಮ ಆರೈಕೆ ನಡೆಯುತ್ತಿದೆ. ಅಕ್ಟೋಬರ್ 2026ರಲ್ಲಿ ಫೌಂಡೇಶನ್ ಸೇನಗಣ ಮಂದಿರದ ಸಂಗ್ರಹದ ಸಂರಕ್ಷಣೆಗೆ ಒಡಂಬಡಿಕೆಗೆ (MoU) ಸಹಿ ಹಾಕಿದೆ, ಮತ್ತು ನವೆಂಬರ್‌ನಲ್ಲಿ ಅಲ್ಲಿ ಕೆಲಸ ಪ್ರಾರಂಭವಾಯಿತು."
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "en",
+      "value": "Kumbhoj completed: 1,405 manuscripts and archival books, every manuscript digitised"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "figures",
+        3,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "en",
+      "value": "manuscripts and archival books already safe in our care"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "hi",
+      "value": "कुंभोज पूर्ण: 1,405 पांडुलिपियाँ और अभिलेखीय पुस्तकें, सभी पांडुलिपियाँ डिजिटल"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ और अभिलेखीय पुस्तकें, जो हमारी देखरेख में पहले से सुरक्षित हैं"
+    },
+    {
+      "path": [
+        "about",
+        "journey",
+        "years",
+        3,
+        "manuscripts",
+        0
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ ಪೂರ್ಣ: 1,405 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳು, ಎಲ್ಲಾ ಹಸ್ತಪ್ರತಿಗಳ ಡಿಜಿಟಲೀಕರಣ"
+    },
+    {
+      "path": [
+        "about",
+        "ahead",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಈಗಾಗಲೇ ನಮ್ಮ ಆರೈಕೆಯಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರುವ ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "conservation",
+        "pageHero",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "conservation",
+        "pageHero",
+        "figures",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "conservation",
+        "pageHero",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "en",
+      "value": "manuscripts and archival books returned to health"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        0,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "1,405 manuscripts and archival books · 1,11,195 folios · every manuscript digitised"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "221 manuscripts and archival books · 28,301 folios"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "949 manuscripts · 77,524 folios"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        3,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "45,101 folios conserved by December 2026, of 3,65,520 in the collection"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "figures",
+        3,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "en",
+      "value": "manuscripts and archival books already safe in our care"
+    },
+    {
+      "path": [
+        "conservation",
+        "pageHero",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ और अभिलेखीय पुस्तकें फिर से स्वस्थ"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        0,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "1,405 पांडुलिपियाँ और अभिलेखीय पुस्तकें · 1,11,195 पत्र · सभी पांडुलिपियों का डिजिटलीकरण"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "221 पांडुलिपियाँ और अभिलेखीय पुस्तकें · 28,301 पत्र"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "949 पांडुलिपियाँ · 77,524 पत्र"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        3,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "दिसंबर 2026 तक 45,101 पत्र संरक्षित, संग्रह के 3,65,520 पत्रों में से"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ और अभिलेखीय पुस्तकें पहले से हमारी देखभाल में सुरक्षित"
+    },
+    {
+      "path": [
+        "conservation",
+        "pageHero",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಮತ್ತೆ ಸುಸ್ಥಿತಿಗೆ ಬಂದ ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        0,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "1,405 ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು · 1,11,195 ಪತ್ರಗಳು · ಎಲ್ಲಾ ಹಸ್ತಪ್ರತಿಗಳು ಡಿಜಿಟಲೀಕರಣಗೊಂಡಿವೆ"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "221 ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು · 28,301 ಪತ್ರಗಳು"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "949 ಹಸ್ತಪ್ರತಿಗಳು · 77,524 ಪತ್ರಗಳು"
+    },
+    {
+      "path": [
+        "conservation",
+        "sites",
+        "items",
+        3,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "ಸಂಗ್ರಹದ 3,65,520 ಪತ್ರಗಳಲ್ಲಿ 45,101 ಪತ್ರಗಳು ಡಿಸೆಂಬರ್ 2026ರೊಳಗೆ ಸಂರಕ್ಷಿತ"
+    },
+    {
+      "path": [
+        "conservation",
+        "why",
+        "figures",
+        3,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಈಗಾಗಲೇ ನಮ್ಮ ಆರೈಕೆಯಲ್ಲಿ ಸುರಕ್ಷಿತವಾದ ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "en",
+      "value": "3,20,000+"
+    },
+    {
+      "path": [
+        "impact",
+        "beyond",
+        "cards",
+        1,
+        "stats",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "4"
+    },
+    {
+      "path": [
+        "impact",
+        "forever",
+        "survey",
+        "safe"
+      ],
+      "scope": "all",
+      "value": "2,62,121"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "en",
+      "value": "manuscripts and archival books"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "figures",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "87,443"
+    },
+    {
+      "path": [
+        "impact",
+        "streams",
+        0,
+        "stats",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "impact",
+        "streams",
+        1,
+        "stats",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2"
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "hi",
+      "value": "3,20,000+"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ और अभिलेखीय पुस्तकें"
+    },
+    {
+      "path": [
+        "impact",
+        "ahead",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "kn",
+      "value": "3,20,000+"
+    },
+    {
+      "path": [
+        "impact",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "donate",
+        "goes",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "donate",
+        "goes",
+        "figures",
+        1,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,998"
+    },
+    {
+      "path": [
+        "donate",
+        "goes",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "en",
+      "value": "manuscripts and archival books returned to health"
+    },
+    {
+      "path": [
+        "donate",
+        "goes",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पांडुलिपियाँ और अभिलेखीय पुस्तकें, जो फिर से स्वस्थ हुईं"
+    },
+    {
+      "path": [
+        "donate",
+        "goes",
+        "figures",
+        1,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಮತ್ತೆ ಆರೋಗ್ಯ ಪಡೆದ ಹಸ್ತಪ್ರತಿಗಳು ಮತ್ತು ದಾಖಲೆ ಪುಸ್ತಕಗಳು"
+    },
+    {
+      "path": [
+        "careers",
+        "pageHero",
+        "figures",
+        3,
+        "value"
+      ],
+      "scope": "all",
+      "value": "2,62,121+"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "note"
+      ],
+      "scope": "en",
+      "value": "949 manuscripts and 77,524 folios, with its painted pages in their final care."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "line"
+      ],
+      "scope": "en",
+      "value": "Our first laboratory at Kumbhoj Bahubali, Kolhapur, where 1,405 manuscripts and archival books were brought back to health."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "note"
+      ],
+      "scope": "kn",
+      "value": "949 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು 77,524 ಪತ್ರಗಳು, ಅವುಗಳ ಬಣ್ಣಿಸಿದ ಪುಟಗಳ ಅಂತಿಮ ಸಂರಕ್ಷಣೆಯಲ್ಲಿ."
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "line"
+      ],
+      "scope": "kn",
+      "value": "ಕುಂಭೋಜ್ ಬಹುಬಲಿ, ಕೊಲ್ಹಾಪುರ್‌ನಲ್ಲಿ ನಮ್ಮ ಮೊದಲ ಪ್ರಯೋಗಾಲಯ, ಅಲ್ಲಿ 1,405 ಪಾಂಡುಲಿಪಿಗಳು ಮತ್ತು ಸಂಗ್ರಹ ಪುಸ್ತಕಗಳನ್ನು ಪುನಃ ಆರೋಗ್ಯಕರವಾಗಿಸಲಾಯಿತು."
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "Closing report · February 2022 to September 2024 · 1,405 objects · 1,11,195 folios"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "en",
+      "value": "Closing report · 949 manuscripts · 77,524 folios"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "समापन रिपोर्ट · फ़रवरी 2022 से सितंबर 2024 · 1,405 वस्तुएँ · 1,11,195 पत्र"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "hi",
+      "value": "समापन रिपोर्ट · 949 पांडुलिपियाँ · 77,524 पत्र"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        1,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "ಸಮಾರೋಪ ವರದಿ · ಫೆಬ್ರವರಿ 2022 ರಿಂದ ಸೆಪ್ಟೆಂಬರ್ 2024 · 1,405 ವಸ್ತುಗಳು · 1,11,195 ಪತ್ರಗಳು"
+    },
+    {
+      "path": [
+        "reports",
+        "list",
+        "items",
+        2,
+        "facts"
+      ],
+      "scope": "kn",
+      "value": "ಸಮಾರೋಪ ವರದಿ · 949 ಹಸ್ತಪ್ರತಿಗಳು · 77,524 ಪತ್ರಗಳು"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        2,
+        "line"
+      ],
+      "scope": "hi",
+      "value": "कुंभोज बहुबली, कोल्हापुर में हमारी पहली प्रयोगशाला, जहाँ 1,405 पांडुलिपियाँ और अभिलेखीय पुस्तकें पुनः स्वस्थ की गईं।"
+    },
+    {
+      "path": [
+        "photos",
+        "gallery",
+        "folders",
+        1,
+        "subs",
+        1,
+        "note"
+      ],
+      "scope": "hi",
+      "value": "949 पांडुलिपियाँ और 77,524 पत्र, उनके रंगीन पृष्ठों की अंतिम देखभाल में।"
+    },
+    {
+      "path": [
+        "rural",
+        "pageHero",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "4"
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "items"
+      ],
+      "scope": "en",
+      "value": [
+        {
+          "place": "Hosur, Belagavi district",
+          "title": "A Place for Teachers to Rest",
+          "body": "Teachers of a rural Kannada-medium school and an industrial training centre travel in from distant towns. We turned an old building into a 14-room resting space, so the people who teach 419 students have a place of their own to rest.",
+          "images": [
+            {
+              "src": "/images/pages/rural/hosur-1.jpg",
+              "alt": "The teachers' resting space at Hosur"
+            },
+            {
+              "src": "/images/pages/rural/quarters-room.jpg",
+              "alt": "Rooms being partitioned inside the building"
+            }
+          ]
+        },
+        {
+          "place": "Schools and villages",
+          "title": "Clean Sanitation for All",
+          "body": "We build toilet blocks for schools and village communities, with special care for women and children. At Yarnal, when residents asked, we worked with the Zilla Panchayat to build public blocks with running water and proper drainage, on land given by the Shri Chandraprabhu Digambar Jain Mandir Committee.",
+          "images": [
+            {
+              "src": "/images/pages/rural/toilet-block.jpg",
+              "alt": "A newly built toilet block"
+            },
+            {
+              "src": "/images/pages/rural/sanitation-1.jpg",
+              "alt": "The public sanitation block at Yarnal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "items"
+      ],
+      "scope": "hi",
+      "value": [
+        {
+          "place": "होसूर, बेलगावी ज़िला",
+          "title": "शिक्षकों के विश्राम के लिए एक स्थान",
+          "body": "एक ग्रामीण कन्नड़-माध्यम विद्यालय और एक औद्योगिक प्रशिक्षण केंद्र के शिक्षक दूर के कस्बों से आते हैं। हमने एक पुराने भवन को 14 कमरों वाले विश्राम-स्थल में बदला, ताकि 419 विद्यार्थियों को पढ़ाने वालों के पास विश्राम के लिए अपनी जगह हो।",
+          "images": [
+            {
+              "src": "/images/pages/rural/hosur-1.jpg",
+              "alt": "होसूर में शिक्षकों का विश्राम-स्थल"
+            },
+            {
+              "src": "/images/pages/rural/quarters-room.jpg",
+              "alt": "भवन के भीतर कमरों का विभाजन होते हुए"
+            }
+          ]
+        },
+        {
+          "place": "विद्यालय और गाँव",
+          "title": "सबके लिए स्वच्छता",
+          "body": "हम विद्यालयों और ग्राम समुदायों के लिए शौचालय खंड बनाते हैं, महिलाओं और बच्चों का विशेष ध्यान रखते हुए। यरनाल में निवासियों के अनुरोध पर हमने ज़िला पंचायत के साथ मिलकर बहते पानी और उचित जल-निकासी वाले सार्वजनिक शौचालय खंड बनाए, श्री चंद्रप्रभु दिगंबर जैन मंदिर समिति द्वारा दी गई भूमि पर।",
+          "images": [
+            {
+              "src": "/images/pages/rural/toilet-block.jpg",
+              "alt": "नया बना एक शौचालय खंड"
+            },
+            {
+              "src": "/images/pages/rural/sanitation-1.jpg",
+              "alt": "यरनाल का सार्वजनिक शौचालय खंड"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": [
+        "rural",
+        "projects",
+        "items"
+      ],
+      "scope": "kn",
+      "value": [
+        {
+          "place": "ಹೊಸೂರು, ಬೆಳಗಾವಿ ಜಿಲ್ಲೆ",
+          "title": "ಶಿಕ್ಷಕರು ವಿಶ್ರಮಿಸಲು ಒಂದು ಸ್ಥಳ",
+          "body": "ಒಂದು ಗ್ರಾಮೀಣ ಕನ್ನಡ ಮಾಧ್ಯಮ ಶಾಲೆ ಮತ್ತು ಒಂದು ಕೈಗಾರಿಕಾ ತರಬೇತಿ ಕೇಂದ್ರದ ಶಿಕ್ಷಕರು ದೂರದ ಪಟ್ಟಣಗಳಿಂದ ಬರುತ್ತಾರೆ. ನಾವು ಒಂದು ಹಳೆಯ ಕಟ್ಟಡವನ್ನು 14 ಕೊಠಡಿಗಳ ವಿಶ್ರಾಂತಿ ಸ್ಥಳವನ್ನಾಗಿ ಮಾರ್ಪಡಿಸಿದೆವು; ಹೀಗೆ 419 ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕಲಿಸುವವರಿಗೆ ವಿಶ್ರಮಿಸಲು ತಮ್ಮದೇ ಆದ ಸ್ಥಳ ದೊರಕಿತು.",
+          "images": [
+            {
+              "src": "/images/pages/rural/hosur-1.jpg",
+              "alt": "ಹೊಸೂರಿನಲ್ಲಿ ಶಿಕ್ಷಕರ ವಿಶ್ರಾಂತಿ ಸ್ಥಳ"
+            },
+            {
+              "src": "/images/pages/rural/quarters-room.jpg",
+              "alt": "ಕಟ್ಟಡದೊಳಗೆ ಕೊಠಡಿಗಳನ್ನು ವಿಭಜಿಸುತ್ತಿರುವುದು"
+            }
+          ]
+        },
+        {
+          "place": "ಶಾಲೆಗಳು ಮತ್ತು ಹಳ್ಳಿಗಳು",
+          "title": "ಎಲ್ಲರಿಗೂ ಸ್ವಚ್ಛ ನೈರ್ಮಲ್ಯ",
+          "body": "ನಾವು ಶಾಲೆಗಳು ಮತ್ತು ಹಳ್ಳಿಯ ಸಮುದಾಯಗಳಿಗಾಗಿ ಶೌಚಾಲಯ ಘಟಕಗಳನ್ನು ಕಟ್ಟುತ್ತೇವೆ, ಮಹಿಳೆಯರು ಮತ್ತು ಮಕ್ಕಳ ಬಗ್ಗೆ ವಿಶೇಷ ಕಾಳಜಿಯೊಂದಿಗೆ. ಯರನಾಳದಲ್ಲಿ ನಿವಾಸಿಗಳು ಕೇಳಿದಾಗ, ಜಿಲ್ಲಾ ಪಂಚಾಯತ್‌ನೊಂದಿಗೆ ಸೇರಿ ಹರಿಯುವ ನೀರು ಮತ್ತು ಸರಿಯಾದ ಚರಂಡಿ ವ್ಯವಸ್ಥೆಯಿರುವ ಸಾರ್ವಜನಿಕ ಘಟಕಗಳನ್ನು ಕಟ್ಟಿದೆವು — ಶ್ರೀ ಚಂದ್ರಪ್ರಭು ದಿಗಂಬರ ಜೈನ ಮಂದಿರ ಸಮಿತಿ ನೀಡಿದ ಜಮೀನಿನಲ್ಲಿ.",
+          "images": [
+            {
+              "src": "/images/pages/rural/toilet-block.jpg",
+              "alt": "ಹೊಸದಾಗಿ ಕಟ್ಟಿದ ಶೌಚಾಲಯ ಘಟಕ"
+            },
+            {
+              "src": "/images/pages/rural/sanitation-1.jpg",
+              "alt": "ಯರನಾಳದ ಸಾರ್ವಜನಿಕ ಶೌಚಾಲಯ ಘಟಕ"
+            }
+          ]
         }
       ]
     }
