@@ -1,6 +1,6 @@
 {
-  "revision": 24,
-  "updatedAt": "2026-12-19T04:46:42.032Z",
+  "revision": 25,
+  "updatedAt": "2026-12-29T11:12:38.581Z",
   "ops": [
     {
       "path": [
@@ -5787,6 +5787,203 @@
           ]
         }
       ]
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "heading"
+      ],
+      "scope": "en",
+      "value": "Remaining Positions"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "lede"
+      ],
+      "scope": "en",
+      "value": "Our team is growing. 17 of our 31 positions are now filled, and we are looking for 14 more people to join our laboratories in Karanja Lad and Shravanabelagola. Remuneration depends on qualifications and experience."
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        0,
+        "openings"
+      ],
+      "scope": "en",
+      "value": "2 open · 2 of 4 filled"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        1,
+        "openings"
+      ],
+      "scope": "en",
+      "value": "2 open · 5 of 7 filled"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        2,
+        "openings"
+      ],
+      "scope": "en",
+      "value": "10 open · 10 of 20 filled"
+    },
+    {
+      "path": [
+        "careers",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "en",
+      "value": "positions still open"
+    },
+    {
+      "path": [
+        "careers",
+        "pageHero",
+        "figures",
+        0,
+        "value"
+      ],
+      "scope": "all",
+      "value": "14"
+    },
+    {
+      "path": [
+        "careers",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "hi",
+      "value": "पद अभी खाली हैं"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "heading"
+      ],
+      "scope": "hi",
+      "value": "बाकी पद"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "lede"
+      ],
+      "scope": "hi",
+      "value": "हमारी टीम बढ़ रही है। हमारे 31 पदों में से 17 भर चुके हैं, और अब कारंजा लाड और श्रवणबेलगोला की हमारी प्रयोगशालाओं के लिए हमें 14 और साथियों की तलाश है। पारिश्रमिक योग्यता और अनुभव पर निर्भर है।"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        0,
+        "openings"
+      ],
+      "scope": "hi",
+      "value": "2 पद खाली · 4 में से 2 भरे"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        1,
+        "openings"
+      ],
+      "scope": "hi",
+      "value": "2 पद खाली · 7 में से 5 भरे"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        2,
+        "openings"
+      ],
+      "scope": "hi",
+      "value": "10 पद खाली · 20 में से 10 भरे"
+    },
+    {
+      "path": [
+        "careers",
+        "pageHero",
+        "figures",
+        0,
+        "label"
+      ],
+      "scope": "kn",
+      "value": "ಹುದ್ದೆಗಳು ಇನ್ನೂ ಖಾಲಿ ಇವೆ"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "heading"
+      ],
+      "scope": "kn",
+      "value": "ಉಳಿದಿರುವ ಹುದ್ದೆಗಳು"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "lede"
+      ],
+      "scope": "kn",
+      "value": "ನಮ್ಮ ತಂಡ ಬೆಳೆಯುತ್ತಿದೆ. ನಮ್ಮ 31 ಹುದ್ದೆಗಳಲ್ಲಿ 17 ಈಗಾಗಲೇ ಭರ್ತಿಯಾಗಿವೆ. ಕಾರಂಜಾ ಲಾಡ್ ಮತ್ತು ಶ್ರವಣಬೆಳಗೊಳದ ನಮ್ಮ ಪ್ರಯೋಗಾಲಯಗಳಿಗೆ ಇನ್ನೂ 14 ಜನರನ್ನು ಹುಡುಕುತ್ತಿದ್ದೇವೆ. ವೇತನವು ವಿದ್ಯಾರ್ಹತೆ ಮತ್ತು ಅನುಭವವನ್ನು ಅವಲಂಬಿಸಿದೆ."
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        0,
+        "openings"
+      ],
+      "scope": "kn",
+      "value": "2 ಹುದ್ದೆ ಖಾಲಿ · 4ರಲ್ಲಿ 2 ಭರ್ತಿ"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        1,
+        "openings"
+      ],
+      "scope": "kn",
+      "value": "2 ಹುದ್ದೆ ಖಾಲಿ · 7ರಲ್ಲಿ 5 ಭರ್ತಿ"
+    },
+    {
+      "path": [
+        "careers",
+        "openings",
+        "items",
+        2,
+        "openings"
+      ],
+      "scope": "kn",
+      "value": "10 ಹುದ್ದೆ ಖಾಲಿ · 20ರಲ್ಲಿ 10 ಭರ್ತಿ"
     }
   ],
   "applied": []
